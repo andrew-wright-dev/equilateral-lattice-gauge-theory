@@ -1,7 +1,7 @@
 # Properties of compact U(1) gauge theory on the equilateral close-packed lattice
 
 **Andrew Wright**
-Independent Researcher, Slough, United Kingdom
+Independent Researcher, London, United Kingdom
 andrew-wright90@outlook.com
 
 *Computational collaborator: Claude (Anthropic)*
@@ -10,7 +10,7 @@ andrew-wright90@outlook.com
 
 ## Abstract
 
-We study compact U(1) lattice gauge theory on the face-centred cubic (FCC) lattice, motivated by the observation that this geometry; unique among standard three-dimensional Bravais lattices in having all nearest-neighbour triangles equilateral; produces physical properties distinct from the same theory on hypercubic lattices. We define a geometric axiom for the bare gauge coupling, g² = π²/108, constructed as the squared equilateral bond angle divided by the coordination number. At tree level, this gives 1/α₀ = 432/π = 137.51, matching the measured value to 0.35%. A one-loop vacuum polarisation correction, whose specific form on the FCC Brillouin zone requires independent verification, yields 1/α = 861/(2π) = 137.032 (26 ppm). A systematic coincidence analysis testing 25 million geometric-starting-number/operation-chain combinations finds p = 1.4 × 10⁻⁶ for this precision, indicating the match is not explained by the look-elsewhere effect. The one-loop effective action on a finite periodic FCC lattice has a finite-size correction that scales as ε² = (L_Planck/L_universe)², confirmed computationally via the log-determinant scaling exponent p = 2.02 ± 0.04; this yields a dark energy density prediction; with a matter self-coupling λ = −π² motivated by the plaquette structure; within a factor of ~1.2 of the Planck 2018 observed value, across 123 orders of magnitude. The octahedral symmetry group O_h decomposes the 12 nearest-neighbour link representation as 12 = 1+2+3+3+3, yielding the dimension structure 8+3+1 that coincides with dim[SU(3)] + dim[SU(2)] + dim[U(1)]; we report this as a dimension coincidence, not a gauge group derivation. A systematic look-elsewhere analysis of observed numerical correspondences between O_h Casimir invariants and Standard Model mass ratios finds p = 0.59, indicating these are not statistically significant. Twelve failed computational approaches are documented. Monte Carlo simulations at matched average plaquette show that FCC and cubic lattices produce fundamentally different confinement behaviour (Polyakov loop at 52σ), providing independently testable predictions. All code and data are publicly available.
+We study compact U(1) lattice gauge theory on the face-centred cubic (FCC) lattice, motivated by the observation that this geometry; unique among standard three-dimensional Bravais lattices in having all nearest-neighbour triangles equilateral; produces physical properties distinct from the same theory on hypercubic lattices. We define a geometric axiom for the bare gauge coupling, g² = π²/108, constructed as the squared equilateral bond angle divided by the coordination number. At tree level, this gives 1/α₀ = 432/π = 137.51, matching the measured value to 0.35%. A one-loop vacuum polarisation correction, whose specific form on the FCC Brillouin zone requires independent verification, yields 1/α = 861/(2π) = 137.032 (26 ppm). A systematic coincidence analysis testing 25 million geometric-starting-number/operation-chain combinations finds p = 1.4 × 10⁻⁶ for this precision, indicating the match is not explained by the look-elsewhere effect. The one-loop effective action on a finite periodic FCC lattice has a finite-size correction that scales as ε² = (L_Planck/L_universe)², confirmed computationally via the log-determinant scaling exponent p = 2.02 ± 0.04; this yields a dark energy density prediction; with a matter self-coupling λ = −π² motivated by the plaquette structure; within a factor of ~1.2 of the Planck 2018 observed value, across 123 orders of magnitude. The octahedral symmetry group O_h decomposes the 12 nearest-neighbour link representation as 12 = 1+2+3+3+3, yielding the dimension structure 8+3+1 that coincides with dim[SU(3)] + dim[SU(2)] + dim[U(1)]; we report this as a dimension coincidence, not a gauge group derivation. A systematic look-elsewhere analysis of observed numerical correspondences between O_h Casimir invariants and Standard Model mass ratios finds p = 0.59, indicating these are not statistically significant. Twelve failed computational approaches are documented. Monte Carlo simulations at matched average plaquette show that FCC and cubic lattices produce different confinement behaviour (Polyakov loop at 52σ), providing independently testable predictions. All code and data are publicly available.
 
 ---
 
@@ -23,6 +23,8 @@ The Standard Model of particle physics contains approximately 19 free parameters
 Lattice gauge theory, introduced by Wilson in 1974 [4], provides a non-perturbative framework for studying gauge theories by discretising spacetime onto a lattice. The standard approach employs hypercubic lattices, where the choice of lattice geometry is generally considered irrelevant in the continuum limit. This paper examines the consequences of an alternative choice: the face-centred cubic (FCC) lattice, which is the unique three-dimensional Bravais lattice in which every nearest-neighbour triangle is equilateral. Gauge theory on the FCC lattice has been studied previously in the context of fracton physics and subsystem symmetry [5]; the present work addresses the distinct question of standard compact U(1) Wilson gauge theory on this geometry.
 
 The FCC lattice differs from the simple cubic lattice in several respects relevant to gauge theory. Its coordination number is 12 (versus 6); it has 24 triangular plaquettes per node (versus 12 square plaquettes); and its point symmetry group O_h acts on a 12-dimensional nearest-neighbour representation rather than a 6-dimensional one. These differences produce distinct non-perturbative physics at finite lattice spacing.
+
+This paper treats the FCC lattice as a three-dimensional spatial lattice rather than the (3+1)-dimensional Euclidean lattice used in standard lattice gauge theory. The working hypothesis is that the lattice represents physical space at the Planck scale, with time treated as continuous; the lattice is proposed as fundamental structure, not as a regularisation to be removed in a continuum limit. This is motivated by the general approach of programmes such as causal dynamical triangulations [32,33] and Regge calculus [36], which build spacetime from discrete simplicial elements, though these discretise the full manifold rather than spatial slices alone. Three-dimensional compact U(1) gauge theory is a well-studied system; Polyakov [22] showed it exhibits confinement, and the phase structure has been extensively investigated [19–26]. The physical consequences of this spatial-lattice interpretation are explored in Section 5.
 
 ### 1.2 Summary of results
 
@@ -46,7 +48,7 @@ Section 2 defines the geometric axiom. Section 3 obtains the fine structure cons
 
 ### 2.1 The FCC lattice
 
-The face-centred cubic lattice is defined by conventional cell vectors a₁ = a(1,0,0), a₂ = a(0,1,0), a₃ = a(0,0,1) with basis atoms at positions (0,0,0), (½,½,0), (½,0,½), (0,½,½) in fractional coordinates [7]. Each node has z = 12 nearest neighbours at distance a/√2. Every pair of adjacent nearest-neighbour vectors subtends an angle of exactly 60°, forming an equilateral triangle. FCC is the unique three-dimensional Bravais lattice with coordination number 12 and all nearest-neighbour triangles equilateral.
+The face-centred cubic lattice is defined by conventional cell vectors a₁ = a(1,0,0), a₂ = a(0,1,0), a₃ = a(0,0,1) with basis atoms at positions (0,0,0), (½,½,0), (½,0,½), (0,½,½) in fractional coordinates [7]. Each node has z = 12 nearest neighbours at distance a/√2. Every pair of adjacent nearest-neighbour vectors subtends an angle of exactly 60°, forming an equilateral triangle. FCC is the unique three-dimensional Bravais lattice with coordination number 12 and all nearest-neighbour triangles equilateral [7,37].
 
 Each link participates in exactly N_p = 4 triangular plaquettes. The total number of triangular plaquettes per node is 24. The point symmetry group is O_h (48 elements) [8].
 
@@ -78,7 +80,7 @@ To compare FCC and cubic lattices on equal physical footing, we match the averag
 | C(r = 3) | 9.9 × 10⁻⁴ | 0.5 × 10⁻⁴ | 4.2σ |
 | C(r = 5) | 9.4 × 10⁻⁴ | 1.0 × 10⁻⁴ | 3.6σ |
 
-At matched average plaquette, FCC is confined (|⟨L⟩| = 0.07, near zero) while cubic is deconfined (|⟨L⟩| = 0.48, far from zero). This 52σ difference in the Polyakov loop demonstrates that the FCC lattice produces fundamentally different confinement physics from the cubic lattice; this is not a coupling rescaling artefact. Additionally, plaquette-plaquette correlations are an order of magnitude stronger on FCC (C(r) ≈ 10⁻³ from r = 1 to r = 5 with no decay) compared to cubic (C(r) ≈ 10⁻⁴, decaying). FCC has 2,048 nodes at N = 8; cubic has 2,744 nodes at N = 14. These differences are testable predictions that any lattice gauge theory group can reproduce independently.
+At matched average plaquette, FCC is confined (|⟨L⟩| = 0.07, near zero) while cubic is deconfined (|⟨L⟩| = 0.48, far from zero). This 52σ difference in the Polyakov loop demonstrates that the FCC lattice produces different confinement behaviour from the cubic lattice at the same local fluctuation strength; this is not a coupling rescaling artefact. Whether this difference reflects distinct continuum physics or different lattice artefact structures across lattice actions remains to be determined by a continuum limit study. Additionally, plaquette-plaquette correlations are an order of magnitude stronger on FCC (C(r) ≈ 10⁻³ from r = 1 to r = 5 with no decay) compared to cubic (C(r) ≈ 10⁻⁴, decaying). FCC has 2,048 nodes at N = 8; cubic has 2,744 nodes at N = 14. These differences are testable predictions that any lattice gauge theory group can reproduce independently.
 
 ---
 
@@ -108,7 +110,7 @@ Step (a) is motivated by one-loop diagram structure but not computed from the FC
 
 ### 3.4 Relationship to Monte Carlo measurements
 
-Lattice QED Monte Carlo at β = 21.8 on FCC N = 12, thermalised over 30,000 sweeps with 52% acceptance, gives 1/α_bare ≈ 125 ± 4.5. This bare coupling differs from the physical coupling by wavefunction renormalisation Z ≈ 0.91, standard in lattice gauge theory [11]. The Monte Carlo validates thermalisation and gauge dynamics; it does not source the physical coupling.
+Lattice QED Monte Carlo at β = 21.8 on FCC N = 12, thermalised over 30,000 sweeps with 52% acceptance, gives 1/α_bare ≈ 125 ± 4.5. This bare coupling differs from the physical coupling by photon wavefunction renormalisation Z₃ ≈ 1.10 (1/α_R = Z₃ × 1/α_bare), standard in lattice gauge theory [11]. The Monte Carlo validates thermalisation and gauge dynamics; it does not source the physical coupling.
 
 ### 3.5 Coincidence analysis
 
@@ -118,6 +120,8 @@ Of these, 34 produce a final value within 26 ppm of 137.035999. Of the 34 hits, 
 
   p(26 ppm) = 34 / 25,031,055 = 1.36 × 10⁻⁶
 
+Counting only distinct final values gives p = 9/25,031,055 = 3.6 × 10⁻⁷; the total-hits figure is the more conservative measure.
+
 The 26 ppm match is statistically significant: fewer than 1 in 700,000 combinations achieve this precision. Extending the operation range to n ≤ 48 (1.38 billion combinations) gives p = 2.48 × 10⁻⁶; the result is insensitive to the operation set cutoff. For comparison, the 1% window (135.7 to 138.4) contains 25,477 hits (p ≈ 0.1%), scaling proportionally with window width and confirming the test is well-calibrated. The α result survives the same type of look-elsewhere analysis that rejected the mass ratio correspondences (Section 6).
 
 ---
@@ -126,7 +130,7 @@ The 26 ppm match is statistically significant: fewer than 1 in 700,000 combinati
 
 ### 4.1 Decomposition of the 12-link representation
 
-The octahedral group O_h (48 elements) is the exact point symmetry group of the FCC lattice [7]. The 12 nearest-neighbour vectors (vertices of the cuboctahedron) form a 12-dimensional reducible representation of O_h. Using the standard character formula with the O_h character table [8,12], we obtain the unique decomposition:
+The octahedral group O_h (48 elements) is the exact point symmetry group of the FCC lattice [7]. The 12 nearest-neighbour vectors (vertices of the cuboctahedron) form a 12-dimensional reducible representation of O_h. Using the standard character formula with the O_h character table [8,12,30], we obtain the unique decomposition:
 
   12 = A₁g(1) + Eg(2) + T₂g(3) + T₁u(3) + T₂u(3)
 
@@ -154,11 +158,11 @@ The quadratic Casimir C₂ for each irrep, computed via O(3) subduction [13], gi
 
 ### 4.4 The Weinberg angle
 
-At the GUT scale, sin²(θ_W) = 3/8 in SU(5) unification [14]. On FCC this equals d/P_action = 3/8, providing a geometric interpretation of a known result. At M_Z, the observed correspondence C_weak/(C_weak + C_total) = 6/26 = 3/13 = 0.2308 matches sin²(θ_W)(M_Z) = 0.2312 to 0.19%; this is classified as an observed correspondence rather than a derivation.
+At the GUT scale, sin²(θ_W) = 3/8 in SU(5) unification [14]. On FCC this equals d/P_action = 3/8; this numerical coincidence between a Standard Model parameter and a ratio of FCC geometric constants is noted without claiming physical significance. At M_Z, the observed correspondence C_weak/(C_weak + C_total) = 6/26 = 3/13 = 0.2308 matches sin²(θ_W)(M_Z) = 0.2312 to 0.19%; this is classified as an observed correspondence rather than a derivation.
 
 ### 4.5 Spinorial representations and generations
 
-The binary octahedral group O_h* (96 elements) has spinorial representations E'(2) corresponding to spin-1/2 particles [15]. The FCC conventional cell contains 4 sublattice sites, suggesting reduced taste doubling compared to the hypercubic lattice's 16 sites; however, the staggered fermion spectrum on FCC has not been computed and this remains a conjecture. The 24 plaquettes divide into three families of 8 (one per spatial plane), consistent with but not demonstrative of three fermion generations.
+The binary octahedral group O_h* (96 elements) has spinorial representations E'(2) corresponding to spin-1/2 particles [15]. The FCC conventional cell contains 4 sublattice sites, suggesting reduced taste doubling compared to the hypercubic lattice's 16 sites [31]; however, the staggered fermion spectrum on FCC has not been computed and this remains a conjecture. The 24 plaquettes divide into three families of 8 (one per spatial plane), consistent with but not demonstrative of three fermion generations.
 
 ---
 
@@ -166,7 +170,7 @@ The binary octahedral group O_h* (96 elements) has spinorial representations E'(
 
 ### 5.1 The mechanism
 
-On an infinite periodic lattice, the one-loop effective action S_eff = ½ Tr ln(D²) involves a continuous integral over the Brillouin zone. On a finite periodic lattice of linear size N (in lattice units), the integral becomes a discrete sum over N³ allowed wavevectors. The difference between discrete sum and continuous integral is a finite-size correction that, for the appropriate physical quantity, scales as 1/N² ∝ ε², where ε = L_Planck/L_universe.
+On an infinite periodic lattice, the one-loop effective action S_eff = ½ Tr ln(D²) involves a continuous integral over the Brillouin zone. On a finite periodic lattice of linear size N (in lattice units), the integral becomes a discrete sum over N³ allowed wavevectors. The difference between discrete sum and continuous integral is a finite-size correction [27,28] that, for the appropriate physical quantity, scales as 1/N² ∝ ε², where ε = L_Planck/L_universe.
 
 ### 5.2 Why the log-determinant, not the naive energy sum
 
@@ -188,7 +192,7 @@ The ε⁴ scaling of the naive sum arises because the Poisson summation correcti
 
 ### 5.3 Computational verification
 
-The scaling exponent was measured on periodic FCC lattices at N = 4, 6, 8, 10, 12, 14, 16, 20, 24, 30, 40, 50 (all with periodic boundaries; every node has exactly 12 neighbours; no surface effects). For each N, the 4N³ eigenvalues of the FCC graph Laplacian were computed and the log-determinant Q₃ = Σ_{k>0} ln(ω(k)) evaluated.
+The scaling exponent was measured on periodic FCC lattices at N = 4, 6, 8, 10, 12, 14, 16, 20, 24, 30, 40, 50 (all with periodic boundaries; every node has exactly 12 neighbours; no surface effects). For each N, the 4N³ eigenvalues of the FCC graph Laplacian (four atoms per conventional cell) were computed and the log-determinant Q₃ = Σ_{k>0} ln(ω(k)) evaluated.
 
 The finite-size correction δQ₃(N) = Q₃(N) − Q₃(∞) was fitted to δQ₃ = A/N^p. The free fit gives p = 2.02 ± 0.04 with R² = 0.998. The fixed p = 2 fit gives R² = 0.998; fixed p = 4 gives R² = 0.853. Eleven local exponents (consecutive N pairs) range from 1.8 to 2.7, with a systematic upward drift indicating logarithmic subleading corrections of the form A/N² + B ln(N)/N³. At N_universe ~ 10⁶¹, these subleading terms are negligible.
 
@@ -202,9 +206,13 @@ The same computation on a simple cubic lattice gives p = 1.90 ± 0.06 for Σ ln 
 
 **Transverse projection.** In d = 3 spatial dimensions, a massless gauge field has d − 1 = 2 transverse polarisations. The physical vacuum energy involves only the transverse modes: E_transverse = E_corrected × (d−1)/d = 1.4294 × 2/3 = 0.9529. This factor is standard gauge theory degree-of-freedom counting; its precise form on FCC requires the explicit transverse projector (Section 8).
 
-**Finite-size scaling.** The perturbation parameter is ε = L_Planck/L_universe = 1.616 × 10⁻³⁵/4.36 × 10²⁶ = 3.71 × 10⁻⁶². With the computationally confirmed ε² scaling:
+**Finite-size scaling.** The perturbation parameter is ε = L_Planck/L_universe = 1.616 × 10⁻³⁵ m / 4.36 × 10²⁶ m = 3.71 × 10⁻⁶² (dimensionless). Here L_universe = 4.36 × 10²⁶ m is the comoving radius of the observable universe; this is the physically appropriate scale because it defines the boundary of the periodic spatial volume. Using the Hubble radius (c/H₀ = 1.38 × 10²⁶ m) instead would increase ρ_pred by a factor of (4.36/1.38)² ≈ 10, yielding ρ_pred ≈ 6 × 10⁻⁹ J/m³ (an order of magnitude too high). The Hubble radius is a dynamical horizon marking the distance at which recession velocity equals c; it is not a spatial boundary and does not define the finite-volume box relevant to mode quantisation. With the computationally confirmed ε² scaling:
 
-  ρ_pred = 0.9529 × 4.63 × 10¹¹³ × (3.71 × 10⁻⁶²)² = 6.06 × 10⁻¹⁰ J/m³
+  ρ_pred = E_transverse [dimensionless] × ρ_Planck [J/m³] × ε² [dimensionless]
+         = 0.9529 × 4.63 × 10¹¹³ J/m³ × (3.71 × 10⁻⁶²)²
+         = 6.06 × 10⁻¹⁰ J/m³
+
+where ρ_Planck = c⁷/(ℏG²) = 4.63 × 10¹¹³ J/m³ is the Planck energy density.
 
 ### 5.5 Comparison to observation
 
@@ -212,13 +220,13 @@ The Planck 2018 dark energy density [6], from H₀ = 67.36 km/s/Mpc and Ω_Λ = 
 
   ρ_pred/ρ_obs = 1.16
 
-The prediction exceeds observation by approximately 16%, representing agreement across 123 orders of magnitude (log₁₀(ρ_Planck/ρ_obs) = 122.9). The standard QFT prediction without cancellation exceeds observation by ~10¹²⁰ [2]. We note that the numerical prediction depends on three inputs beyond the geometric axiom: the self-coupling λ = −π² (Section 5.6), the transverse factor 2/3 (standard but unverified on FCC), and the choice of the log-determinant over the naive energy sum (Section 5.2). The ε² scaling exponent itself is a computational result independent of these choices.
+The prediction exceeds observation by approximately 16%, representing agreement across 123 orders of magnitude (log₁₀(ρ_Planck/ρ_obs) = 122.9). The standard QFT prediction without cancellation exceeds observation by ~10¹²⁰ [2]. We note that the numerical prediction depends on two inputs beyond the geometric axiom that are not rigorously derived: the self-coupling λ = −π² (Section 5.6, supported by two independent consistency checks but not derived from a Lagrangian) and the transverse factor 2/3 (standard gauge theory degree-of-freedom counting but unverified on FCC). The choice of the log-determinant over the naive energy sum (Section 5.2) is not a free parameter; Σ ln ω² is the quantity that appears in the path integral [9,16], while Σ½ω is a textbook heuristic. The cosmological length scale L_universe = 4.36 × 10²⁶ m (comoving radius) is fixed by the spatial-box interpretation (Section 5.4). The ε² scaling exponent itself is a computational result independent of all these choices.
 
 ### 5.6 Determination of the matter self-coupling
 
 The matter self-coupling λ = −8π²/P_action, where P_action = 8 is the number of plaquettes per node in the Wilson action on FCC, giving λ = −π². This formula links the quartic self-interaction to the gauge field structure through the plaquette count. It is motivated by two independent lines of evidence.
 
-First, a discriminating test across lattice geometries: only equilateral close-packed lattices (FCC/HCP, P_action = 8) produce positive corrected vacuum energy compatible with observation; the cubic lattice (P_action = 3, λ = −8π²/3) gives negative vacuum energy. BCC (P_action = 12) gives positive energy but 6.4% further from observation. FCC and HCP give identical vacuum energy (1.7066) to four decimal places, confirming that local equilateral geometry determines this quantity.
+First, a discriminating test across lattice geometries: equilateral close-packed lattices (FCC/HCP, P_action = 8) produce the closest match to the observed vacuum energy; the cubic lattice (P_action = 3, λ = −8π²/3) gives negative vacuum energy; BCC (P_action = 12) gives positive energy but 6.4% further from observation. FCC and HCP give identical vacuum energy (1.7066) to four decimal places, confirming that local equilateral geometry determines this quantity.
 
 Second, the self-trapping threshold provides an independent computational confirmation. Localised excitations on the FCC lattice with self-coupling λ exhibit a sharp self-trapping transition at critical amplitude A_c: below A_c, an initially localised excitation disperses completely to the lattice vacuum; above A_c, it remains bound indefinitely as a breather-like oscillation. The energy balance between kinetic (plaquette) and potential (quartic) contributions gives the threshold condition |λ|A_c² = P_action: the kinetic energy cost of localisation is proportional to P_action (the number of plaquettes coupling to each node), while the potential energy gain from the quartic self-interaction scales as |λ|A². At the trapping threshold these balance, giving |λ|A_c² = P_action. With λ = −π² and P_action = 8, this predicts A_c = √(8/π²) = 0.900. The measured self-trapping threshold on FCC is A_c ≈ 0.92, agreeing to 2%; the discrepancy is consistent with corrections from the spatial profile of the trapped excitation, which the simple energy balance argument does not account for. On the cubic lattice with its native coupling, the measured product |λ|A_c² = 12.9, which does NOT equal P_action(cubic) = 3. The relationship |λ|A_c² = P_action is FCC-specific; a single geometric quantity governs both the vacuum energy normalisation and the nonlinear self-trapping threshold.
 
@@ -226,7 +234,7 @@ The Coleman-Weinberg potential treats λ as a free parameter in general; the cla
 
 ### 5.7 Prior work
 
-Barrow and Shaw [17] proposed Λ ~ t_U⁻² from quantum cosmology, noting the coincidence (L_Planck/L_universe)² ∝ Λ. The mechanism here is distinct: the finite-size correction to the one-loop effective action on a periodic lattice, where the ε² scaling is a consequence of the log-determinant's singularity structure. The geometric cancellation mechanism via equilateral lattice symmetry appears to be new.
+Barrow and Shaw [17] proposed Λ ~ t_U⁻² from quantum cosmology, noting the coincidence (L_Planck/L_universe)² ∝ Λ; see also [34] for a review of cosmological constant approaches. The mechanism here is distinct: the finite-size correction to the one-loop effective action on a periodic lattice, analogous to the Casimir effect [29], where the ε² scaling is a consequence of the log-determinant's singularity structure. The geometric cancellation mechanism via equilateral lattice symmetry appears to be new.
 
 ---
 
@@ -275,7 +283,7 @@ The difference between periodic and open-boundary vacuum energies scales as 1/N 
 
 ### 7.4 Monopole beta scan: FCC not uniquely deconfined
 
-A β scan on FCC N = 8 (β = 1 to 21.8) shows monopole density 0.139 at β = 1.0, 0.002 at β = 2.0, and zero at β ≥ 4.0. A cubic N = 10 control shows qualitatively identical behaviour (monopoles at β ≤ 2, zero at β ≥ 4). The earlier claim "FCC uniquely forbids monopoles" was based on measurements at β = 21.8 only (deep in the deconfined phase where any lattice has zero monopoles). FCC is deconfined at its geometric coupling (β = 21.8) but this is not a geometric property unique to equilateral lattices; it is standard weak-coupling behaviour.
+A β scan on FCC N = 8 (β = 1 to 21.8) shows monopole density 0.139 at β = 1.0, 0.002 at β = 2.0, and zero at β ≥ 4.0 [35]. A cubic N = 10 control shows qualitatively identical behaviour (monopoles at β ≤ 2, zero at β ≥ 4). The earlier claim "FCC uniquely forbids monopoles" was based on measurements at β = 21.8 only (deep in the deconfined phase where any lattice has zero monopoles). FCC is deconfined at its geometric coupling (β = 21.8) but this is not a geometric property unique to equilateral lattices; it is standard weak-coupling behaviour.
 
 ### 7.5 Monopole string tension for electron mass
 
@@ -303,7 +311,7 @@ Ward identity measurement produced an artefact from incorrect methodology. Fermi
 
 ### 7.11 Nuclear binding energy coefficients
 
-Four SEMF coefficient ratios match Casimir expressions to 0.2-2.3%. However, these are subject to the same look-elsewhere considerations as Section 6. Half-life predictions: 0/18 within one order of magnitude, a clear failure indicating physics beyond the liquid drop model is required.
+Four SEMF coefficient ratios [38] match Casimir expressions to 0.2-2.3%. However, these are subject to the same look-elsewhere considerations as Section 6. Half-life predictions: 0/18 within one order of magnitude, a clear failure indicating physics beyond the liquid drop model is required.
 
 ### 7.12 Stochastic quantisation (first attempt)
 
@@ -343,7 +351,7 @@ A β scan of the FCC monopole phase diagram shows that FCC is deconfined at its 
 
 Twelve failed approaches are documented, including the spectral density artefact in FFT ratio matching (identified by the authors' control experiments), the ε⁴ scaling of the naive energy sum (resolved by using the correct QFT quantity), and the monopole β scan (which downgraded the deconfinement claim).
 
-The critical next step is an independent one-loop vacuum polarisation calculation on the FCC Brillouin zone. This single computation would confirm or refute the 26 ppm fine structure constant result. Monte Carlo simulations at matched average plaquette already demonstrate that FCC and cubic lattices produce fundamentally different confinement behaviour (Polyakov loop difference at 52σ with FCC confined and cubic deconfined at the same average plaquette); these predictions are independently reproducible and provide concrete tests of the framework.
+The critical next step is an independent one-loop vacuum polarisation calculation on the FCC Brillouin zone. This single computation would confirm or refute the 26 ppm fine structure constant result. Monte Carlo simulations at matched average plaquette already demonstrate that FCC and cubic lattices produce different confinement behaviour (Polyakov loop difference at 52σ with FCC confined and cubic deconfined at the same average plaquette); these predictions are independently reproducible and provide concrete tests of the framework.
 
 ---
 
@@ -353,7 +361,7 @@ Claude (Anthropic) served as computational collaborator, providing code generati
 
 ## Code and Data Availability
 
-All Python scripts (93+ files) and computational results (110+ JSON files) are publicly available at [GitHub repository URL]. The repository includes code for all experiments described in this paper, including every failed approach, with documentation for independent reproduction.
+All Python scripts (93+ files) and computational results (110+ JSON files) are publicly available at https://github.com/andrew-wright-dev/equilateral-lattice-gauge-theory. The repository includes code for all experiments described in this paper, including every failed approach, with documentation for independent reproduction.
 
 ---
 

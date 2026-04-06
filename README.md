@@ -48,6 +48,6 @@ docs/       Paper draft (Markdown)
 
 ## Author
 
-Andrew Wright — Independent Researcher, Slough, United Kingdom
+Andrew Wright — Independent Researcher, London, United Kingdom
 
 Computational collaborator: Claude (Anthropic)
