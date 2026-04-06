@@ -1,0 +1,60 @@
+{
+  "metadata": {
+    "date": "2026-04-05T15:04:22.714506",
+    "lattice": "Cubic",
+    "N": 10,
+    "n_therm": 5000,
+    "n_configs": 100,
+    "meas_interval": 20
+  },
+  "results": [
+    {
+      "beta": 0.5,
+      "avg_plaq": 0.24520163507823287,
+      "std_plaq": 0.014068997688051844,
+      "monopole_density": 0.34151,
+      "std_mono_density": 0.016652624417790717,
+      "acceptance": 0.6569165,
+      "N_cubes": 1000,
+      "N_links": 3000,
+      "N_plaq": 3000,
+      "elapsed": 375.5268769264221
+    },
+    {
+      "beta": 1.0,
+      "avg_plaq": 0.47538509693528774,
+      "std_plaq": 0.013267806816129801,
+      "monopole_density": 0.19553,
+      "std_mono_density": 0.014203841029805986,
+      "acceptance": 0.5141735,
+      "N_cubes": 1000,
+      "N_links": 3000,
+      "N_plaq": 3000,
+      "elapsed": 373.0786430835724
+    },
+    {
+      "beta": 2.0,
+      "avg_plaq": 0.8099866533955492,
+      "std_plaq": 0.00596366825278673,
+      "monopole_density": 0.0033599999999999997,
+      "std_mono_density": 0.0025120509548972134,
+      "acceptance": 0.49672716666666666,
+      "N_cubes": 1000,
+      "N_links": 3000,
+      "N_plaq": 3000,
+      "elapsed": 373.5050299167633
+    },
+    {
+      "beta": 4.0,
+      "avg_plaq": 0.9125854305879144,
+      "std_plaq": 0.002770577739779164,
+      "monopole_density": 0.0,
+      "std_mono_density": 0.0,
+      "acceptance": 0.5259378333333333,
+      "N_cubes": 1000,
+      "N_links": 3000,
+      "N_plaq": 3000,
+      "elapsed": 373.3872079849243
+    }
+  ]
+}

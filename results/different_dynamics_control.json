@@ -1,0 +1,591 @@
+{
+  "metadata": {
+    "date": "2026-03-31T00:36:01.057217",
+    "test_type": "different_dynamics_control",
+    "lattice": "cubic_N10",
+    "n_nodes": 1000,
+    "elapsed_minutes": 0.2
+  },
+  "tests": [
+    {
+      "test": "BASELINE",
+      "description": "phi-4 + phi-6, O(2), lam=-6.875",
+      "dynamics": "phi4_baseline",
+      "n_components": 2,
+      "n_ok": 3,
+      "n_total": 3,
+      "avg_modes": 109.0,
+      "ratios": {
+        "down/up": {
+          "found_in": 3,
+          "out_of": 3,
+          "avg_error": 0.0002564743210115606,
+          "best_error": 2.704160810234523e-05
+        },
+        "Higgs/W": {
+          "found_in": 3,
+          "out_of": 3,
+          "avg_error": 0.00011813481169252781,
+          "best_error": 1.880794710176791e-05
+        },
+        "bottom/charm": {
+          "found_in": 3,
+          "out_of": 3,
+          "avg_error": 0.0016992163161534313,
+          "best_error": 0.00015978593002530334
+        },
+        "inv_muon/pion": {
+          "found_in": 3,
+          "out_of": 3,
+          "avg_error": 7.985742871662345e-05,
+          "best_error": 2.244903583187679e-05
+        }
+      },
+      "n_ratios_found": 4,
+      "runs": [
+        {
+          "seed": 1001,
+          "status": "ok",
+          "n_modes": 107,
+          "n_matches": 4,
+          "matches": {
+            "down/up": {
+              "target": 2.136,
+              "measured": 2.134972811311408,
+              "error": 0.00048089358080148566
+            },
+            "Higgs/W": {
+              "target": 1.556,
+              "measured": 1.5562029677596543,
+              "error": 0.00013044200491916887
+            },
+            "bottom/charm": {
+              "target": 3.266,
+              "measured": 3.253065112118365,
+              "error": 0.003960467814340136
+            },
+            "inv_muon/pion": {
+              "target": 1.321,
+              "measured": 1.3210958439957063,
+              "error": 7.25541224121049e-05
+            }
+          },
+          "spacing": {
+            "n_modes": 107,
+            "freq_min": 0.19360244034606552,
+            "freq_max": 0.7154772233510638,
+            "max_ratio": 3.6956002314441077,
+            "spacing_cv": 0.5445278213628528,
+            "has_structure": true
+          },
+          "time_seconds": 1.7
+        },
+        {
+          "seed": 3003,
+          "status": "ok",
+          "n_modes": 111,
+          "n_matches": 4,
+          "matches": {
+            "down/up": {
+              "target": 2.136,
+              "measured": 2.1360577608749067,
+              "error": 2.704160810234523e-05
+            },
+            "Higgs/W": {
+              "target": 1.556,
+              "measured": 1.5559707348343097,
+              "error": 1.880794710176791e-05
+            },
+            "bottom/charm": {
+              "target": 3.266,
+              "measured": 3.2665218608474627,
+              "error": 0.00015978593002530334
+            },
+            "inv_muon/pion": {
+              "target": 1.321,
+              "measured": 1.3208090241820363,
+              "error": 0.00014456912790588864
+            }
+          },
+          "spacing": {
+            "n_modes": 111,
+            "freq_min": 0.191682699758373,
+            "freq_max": 0.7415485588043346,
+            "max_ratio": 3.8686253884106336,
+            "spacing_cv": 0.6137274236040919,
+            "has_structure": true
+          },
+          "time_seconds": 1.7
+        },
+        {
+          "seed": 2002,
+          "status": "ok",
+          "n_modes": 109,
+          "n_matches": 4,
+          "matches": {
+            "down/up": {
+              "target": 2.136,
+              "measured": 2.1354414621144566,
+              "error": 0.00026148777413085087
+            },
+            "Higgs/W": {
+              "target": 1.556,
+              "measured": 1.555680779624364,
+              "error": 0.0002051544830566467
+            },
+            "bottom/charm": {
+              "target": 3.266,
+              "measured": 3.269192172736574,
+              "error": 0.0009773952040948546
+            },
+            "inv_muon/pion": {
+              "target": 1.321,
+              "measured": 1.320970344823666,
+              "error": 2.244903583187679e-05
+            }
+          },
+          "spacing": {
+            "n_modes": 109,
+            "freq_min": 0.18323460444551426,
+            "freq_max": 0.7404178953431291,
+            "max_ratio": 4.040819132301487,
+            "spacing_cv": 0.5203064976647638,
+            "has_structure": true
+          },
+          "time_seconds": 1.8
+        }
+      ]
+    },
+    {
+      "test": "1_PHI3",
+      "description": "phi-3: lam*|u|*u (quadratic NL), O(2)",
+      "dynamics": "phi3",
+      "n_components": 2,
+      "n_ok": 3,
+      "n_total": 3,
+      "avg_modes": 92.66666666666667,
+      "ratios": {
+        "down/up": {
+          "found_in": 3,
+          "out_of": 3,
+          "avg_error": 0.00028143959519443126,
+          "best_error": 0.00015373649601942531
+        },
+        "Higgs/W": {
+          "found_in": 3,
+          "out_of": 3,
+          "avg_error": 3.1488923918654346e-05,
+          "best_error": 2.219995218732009e-05
+        },
+        "bottom/charm": {
+          "found_in": 0,
+          "out_of": 3
+        },
+        "inv_muon/pion": {
+          "found_in": 3,
+          "out_of": 3,
+          "avg_error": 0.00026354558908820287,
+          "best_error": 5.219188304905224e-05
+        }
+      },
+      "n_ratios_found": 3,
+      "runs": [
+        {
+          "seed": 1001,
+          "status": "ok",
+          "n_modes": 97,
+          "n_matches": 3,
+          "matches": {
+            "down/up": {
+              "target": 2.136,
+              "measured": 2.1370725780787594,
+              "error": 0.0005021432952992826
+            },
+            "Higgs/W": {
+              "target": 1.556,
+              "measured": 1.5559612221782442,
+              "error": 2.492147927755489e-05
+            },
+            "inv_muon/pion": {
+              "target": 1.321,
+              "measured": 1.3207272183694507,
+              "error": 0.00020649631381470377
+            }
+          },
+          "spacing": {
+            "n_modes": 97,
+            "freq_min": 0.25857519629233305,
+            "freq_max": 0.7193506227947751,
+            "max_ratio": 2.7819784461519306,
+            "spacing_cv": 0.3852097965982439,
+            "has_structure": true
+          },
+          "time_seconds": 1.7
+        },
+        {
+          "seed": 2002,
+          "status": "ok",
+          "n_modes": 89,
+          "n_matches": 3,
+          "matches": {
+            "down/up": {
+              "target": 2.136,
+              "measured": 2.1363283811554976,
+              "error": 0.00015373649601942531
+            },
+            "Higgs/W": {
+              "target": 1.556,
+              "measured": 1.5559654568743966,
+              "error": 2.219995218732009e-05
+            },
+            "inv_muon/pion": {
+              "target": 1.321,
+              "measured": 1.3210689454775078,
+              "error": 5.219188304905224e-05
+            }
+          },
+          "spacing": {
+            "n_modes": 89,
+            "freq_min": 0.2524640656094945,
+            "freq_max": 0.7278960849751193,
+            "max_ratio": 2.8831670884244245,
+            "spacing_cv": 0.46113953246639106,
+            "has_structure": true
+          },
+          "time_seconds": 1.7
+        },
+        {
+          "seed": 3003,
+          "status": "ok",
+          "n_modes": 92,
+          "n_matches": 3,
+          "matches": {
+            "down/up": {
+              "target": 2.136,
+              "measured": 2.1364025056917493,
+              "error": 0.00018843899426458587
+            },
+            "Higgs/W": {
+              "target": 1.556,
+              "measured": 1.5559263306505071,
+              "error": 4.734534029108806e-05
+            },
+            "inv_muon/pion": {
+              "target": 1.321,
+              "measured": 1.3202972959385004,
+              "error": 0.0005319485704008525
+            }
+          },
+          "spacing": {
+            "n_modes": 92,
+            "freq_min": 0.25676850888711306,
+            "freq_max": 0.7324625401342963,
+            "max_ratio": 2.8526182720339732,
+            "spacing_cv": 0.4590637060009375,
+            "has_structure": true
+          },
+          "time_seconds": 1.7
+        }
+      ]
+    },
+    {
+      "test": "2_DUFFING",
+      "description": "Duffing: -w^2*u - beta*u^3 + L@u, O(2)",
+      "dynamics": "duffing",
+      "n_components": 2,
+      "n_ok": 3,
+      "n_total": 3,
+      "avg_modes": 75.33333333333333,
+      "ratios": {
+        "down/up": {
+          "found_in": 3,
+          "out_of": 3,
+          "avg_error": 0.0005804162041546377,
+          "best_error": 0.0002976780981545287
+        },
+        "Higgs/W": {
+          "found_in": 3,
+          "out_of": 3,
+          "avg_error": 0.00014999910615964165,
+          "best_error": 8.238163352291876e-05
+        },
+        "bottom/charm": {
+          "found_in": 3,
+          "out_of": 3,
+          "avg_error": 0.0027280387284651098,
+          "best_error": 0.0023205438647197745
+        },
+        "inv_muon/pion": {
+          "found_in": 3,
+          "out_of": 3,
+          "avg_error": 0.00015473886737452439,
+          "best_error": 2.2686866664371314e-05
+        }
+      },
+      "n_ratios_found": 4,
+      "runs": [
+        {
+          "seed": 2002,
+          "status": "ok",
+          "n_modes": 76,
+          "n_matches": 4,
+          "matches": {
+            "down/up": {
+              "target": 2.136,
+              "measured": 2.136635840417658,
+              "error": 0.0002976780981545287
+            },
+            "Higgs/W": {
+              "target": 1.556,
+              "measured": 1.5561281858217617,
+              "error": 8.238163352291876e-05
+            },
+            "bottom/charm": {
+              "target": 3.266,
+              "measured": 3.256542265893767,
+              "error": 0.0028958157091956405
+            },
+            "inv_muon/pion": {
+              "target": 1.321,
+              "measured": 1.3206610201907532,
+              "error": 0.00025660848542528213
+            }
+          },
+          "spacing": {
+            "n_modes": 76,
+            "freq_min": 0.17115891189441737,
+            "freq_max": 0.5803453021503789,
+            "max_ratio": 3.3906811846781078,
+            "spacing_cv": 0.8056786409580247,
+            "has_structure": true
+          },
+          "time_seconds": 1.8
+        },
+        {
+          "seed": 3003,
+          "status": "ok",
+          "n_modes": 75,
+          "n_matches": 4,
+          "matches": {
+            "down/up": {
+              "target": 2.136,
+              "measured": 2.137027814622389,
+              "error": 0.00048118662096852403
+            },
+            "Higgs/W": {
+              "target": 1.556,
+              "measured": 1.5558462057074371,
+              "error": 9.883951964196865e-05
+            },
+            "bottom/charm": {
+              "target": 3.266,
+              "measured": 3.273578896262175,
+              "error": 0.0023205438647197745
+            },
+            "inv_muon/pion": {
+              "target": 1.321,
+              "measured": 1.3210299693508636,
+              "error": 2.2686866664371314e-05
+            }
+          },
+          "spacing": {
+            "n_modes": 75,
+            "freq_min": 0.17205823370284767,
+            "freq_max": 0.5807629123231471,
+            "max_ratio": 3.3753857622771535,
+            "spacing_cv": 0.8984590158324542,
+            "has_structure": true
+          },
+          "time_seconds": 1.8
+        },
+        {
+          "seed": 1001,
+          "status": "ok",
+          "n_modes": 75,
+          "n_matches": 4,
+          "matches": {
+            "down/up": {
+              "target": 2.136,
+              "measured": 2.133944348003824,
+              "error": 0.0009623838933408603
+            },
+            "Higgs/W": {
+              "target": 1.556,
+              "measured": 1.5564182157132287,
+              "error": 0.0002687761653140375
+            },
+            "bottom/charm": {
+              "target": 3.266,
+              "measured": 3.2563073069069066,
+              "error": 0.002967756611479913
+            },
+            "inv_muon/pion": {
+              "target": 1.321,
+              "measured": 1.3212442809712948,
+              "error": 0.00018492125003391973
+            }
+          },
+          "spacing": {
+            "n_modes": 75,
+            "freq_min": 0.17145841525880576,
+            "freq_max": 0.5813753972709842,
+            "max_ratio": 3.390766188952781,
+            "spacing_cv": 0.8363207906099484,
+            "has_structure": true
+          },
+          "time_seconds": 1.8
+        }
+      ]
+    },
+    {
+      "test": "3_SINE_GORDON",
+      "description": "Sine-Gordon: L@u - sin(u), scalar",
+      "dynamics": "sine_gordon",
+      "n_components": 1,
+      "n_ok": 3,
+      "n_total": 3,
+      "avg_modes": 44.333333333333336,
+      "ratios": {
+        "down/up": {
+          "found_in": 3,
+          "out_of": 3,
+          "avg_error": 0.0015476853442966366,
+          "best_error": 7.744715711419925e-05
+        },
+        "Higgs/W": {
+          "found_in": 3,
+          "out_of": 3,
+          "avg_error": 0.0005741357599395378,
+          "best_error": 0.0002653866777957597
+        },
+        "bottom/charm": {
+          "found_in": 3,
+          "out_of": 3,
+          "avg_error": 0.013684782425165113,
+          "best_error": 8.54387585032776e-05
+        },
+        "inv_muon/pion": {
+          "found_in": 3,
+          "out_of": 3,
+          "avg_error": 0.0006330480390475793,
+          "best_error": 0.00010131567145728086
+        }
+      },
+      "n_ratios_found": 4,
+      "runs": [
+        {
+          "seed": 1001,
+          "status": "ok",
+          "n_modes": 47,
+          "n_matches": 4,
+          "matches": {
+            "down/up": {
+              "target": 2.136,
+              "measured": 2.1283404379866364,
+              "error": 0.0035859372721740203
+            },
+            "Higgs/W": {
+              "target": 1.556,
+              "measured": 1.5549889719708294,
+              "error": 0.0006497609441970663
+            },
+            "bottom/charm": {
+              "target": 3.266,
+              "measured": 3.2710696661071257,
+              "error": 0.0015522553910366412
+            },
+            "inv_muon/pion": {
+              "target": 1.321,
+              "measured": 1.3194708014701806,
+              "error": 0.0011576067598935385
+            }
+          },
+          "spacing": {
+            "n_modes": 47,
+            "freq_min": 0.15525538585390583,
+            "freq_max": 0.5693451928219693,
+            "max_ratio": 3.6671526059502946,
+            "spacing_cv": 1.252604336891595,
+            "has_structure": true
+          },
+          "time_seconds": 0.8
+        },
+        {
+          "seed": 2002,
+          "status": "ok",
+          "n_modes": 45,
+          "n_matches": 4,
+          "matches": {
+            "down/up": {
+              "target": 2.136,
+              "measured": 2.1380925785452933,
+              "error": 0.0009796716036016904
+            },
+            "Higgs/W": {
+              "target": 1.556,
+              "measured": 1.5564129416706503,
+              "error": 0.0002653866777957597
+            },
+            "bottom/charm": {
+              "target": 3.266,
+              "measured": 3.2662790429852717,
+              "error": 8.54387585032776e-05
+            },
+            "inv_muon/pion": {
+              "target": 1.321,
+              "measured": 1.3201542671530688,
+              "error": 0.0006402216857919184
+            }
+          },
+          "spacing": {
+            "n_modes": 45,
+            "freq_min": 0.15509557795271892,
+            "freq_max": 0.5686737500234748,
+            "max_ratio": 3.6666019594500345,
+            "spacing_cv": 1.0322785903154221,
+            "has_structure": true
+          },
+          "time_seconds": 0.8
+        },
+        {
+          "seed": 3003,
+          "status": "ok",
+          "n_modes": 41,
+          "n_matches": 4,
+          "matches": {
+            "down/up": {
+              "target": 2.136,
+              "measured": 2.136165427127596,
+              "error": 7.744715711419925e-05
+            },
+            "Higgs/W": {
+              "target": 1.556,
+              "measured": 1.557256096027577,
+              "error": 0.0008072596578257873
+            },
+            "bottom/charm": {
+              "target": 3.266,
+              "measured": 3.1372652108906296,
+              "error": 0.03941665312595542
+            },
+            "inv_muon/pion": {
+              "target": 1.321,
+              "measured": 1.3208661619980049,
+              "error": 0.00010131567145728086
+            }
+          },
+          "spacing": {
+            "n_modes": 41,
+            "freq_min": 0.18127694048921172,
+            "freq_max": 0.5687138389334949,
+            "max_ratio": 3.1372652108906296,
+            "spacing_cv": 0.9463375993916016,
+            "has_structure": true
+          },
+          "time_seconds": 0.8
+        }
+      ]
+    }
+  ],
+  "verdict": "DYNAMICS_DEPENDENT"
+}

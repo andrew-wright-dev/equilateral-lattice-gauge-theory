@@ -1,0 +1,495 @@
+{
+  "metadata": {
+    "date": "2026-04-03T11:00:09.255536"
+  },
+  "lattices": {
+    "FCC": {
+      "lambda": -9.869604401089358,
+      "abs_lambda": 9.869604401089358,
+      "mu": 0.00717789410988317,
+      "P_action": 8,
+      "coord": 12,
+      "Nn": 4000,
+      "predicted_Ac": 0.9003163161571061,
+      "measured_Ac": 0.92,
+      "product": 8.353633165082034,
+      "ratio_to_P": 1.0442041456352542,
+      "trials": [
+        {
+          "amplitude": 0.2,
+          "status": "ok",
+          "frac_centre": 0.0038288472053866897,
+          "frac_near_r2": 0.04250152289410164,
+          "r50": 4.47213595499958,
+          "max_u": 0.012677407272918998,
+          "localised": false
+        },
+        {
+          "amplitude": 0.3,
+          "status": "ok",
+          "frac_centre": 0.003476842253875412,
+          "frac_near_r2": 0.047538672130012206,
+          "r50": 4.301162633521313,
+          "max_u": 0.02012066133180443,
+          "localised": false
+        },
+        {
+          "amplitude": 0.4,
+          "status": "ok",
+          "frac_centre": 0.0026880764803488186,
+          "frac_near_r2": 0.05759432987797976,
+          "r50": 4.301162633521313,
+          "max_u": 0.02879281046759281,
+          "localised": false
+        },
+        {
+          "amplitude": 0.5,
+          "status": "ok",
+          "frac_centre": 0.0012741156215053883,
+          "frac_near_r2": 0.07694752641379295,
+          "r50": 3.9370039370059056,
+          "max_u": 0.0388996347501633,
+          "localised": false
+        },
+        {
+          "amplitude": 0.6,
+          "status": "ok",
+          "frac_centre": 2.3610173605021442e-06,
+          "frac_near_r2": 0.11353980859158846,
+          "r50": 3.6742346141747673,
+          "max_u": 0.05044138895744594,
+          "localised": false
+        },
+        {
+          "amplitude": 0.7,
+          "status": "ok",
+          "frac_centre": 0.004185885100701266,
+          "frac_near_r2": 0.1851662205069856,
+          "r50": 3.0,
+          "max_u": 0.06310923455585683,
+          "localised": false
+        },
+        {
+          "amplitude": 0.8,
+          "status": "ok",
+          "frac_centre": 0.03698254525351324,
+          "frac_near_r2": 0.3561626127966096,
+          "r50": 2.345207879911715,
+          "max_u": 0.12610370782708386,
+          "localised": false
+        },
+        {
+          "amplitude": 0.82,
+          "status": "ok",
+          "frac_centre": 0.05505052096659157,
+          "frac_near_r2": 0.41447339077396267,
+          "r50": 2.1213203435596424,
+          "max_u": 0.15605429172152455,
+          "localised": false
+        },
+        {
+          "amplitude": 0.84,
+          "status": "ok",
+          "frac_centre": 0.0833700334445849,
+          "frac_near_r2": 0.4745385364383204,
+          "r50": 2.0,
+          "max_u": 0.18834170673781508,
+          "localised": false
+        },
+        {
+          "amplitude": 0.86,
+          "status": "ok",
+          "frac_centre": 0.12506399721358946,
+          "frac_near_r2": 0.49843445162849825,
+          "r50": 2.0,
+          "max_u": 0.20973386022866675,
+          "localised": false
+        },
+        {
+          "amplitude": 0.88,
+          "status": "ok",
+          "frac_centre": 0.11361097653233357,
+          "frac_near_r2": 0.2997695431648733,
+          "r50": 3.9370039370059056,
+          "max_u": 0.14951232601704484,
+          "localised": false
+        },
+        {
+          "amplitude": 0.9,
+          "status": "ok",
+          "frac_centre": 0.21529634662516173,
+          "frac_near_r2": 0.49398511233226794,
+          "r50": 2.1213203435596424,
+          "max_u": 0.22441433644618425,
+          "localised": false
+        },
+        {
+          "amplitude": 0.9,
+          "status": "ok",
+          "frac_centre": 0.21529634662516173,
+          "frac_near_r2": 0.49398511233226794,
+          "r50": 2.1213203435596424,
+          "max_u": 0.22441433644618425,
+          "localised": false
+        },
+        {
+          "amplitude": 0.92,
+          "status": "ok",
+          "frac_centre": 0.6179082795109953,
+          "frac_near_r2": 0.874314082765949,
+          "r50": 0.0,
+          "max_u": 0.6858633020434386,
+          "localised": true
+        },
+        {
+          "amplitude": 0.94,
+          "status": "ok",
+          "frac_centre": 0.052351205131138556,
+          "frac_near_r2": 0.1025202862614252,
+          "r50": 4.358898943540674,
+          "max_u": 0.06957207677104664,
+          "localised": false
+        },
+        {
+          "amplitude": 1.0,
+          "status": "ok",
+          "frac_centre": 0.3445290610128639,
+          "frac_near_r2": 0.4747597935486786,
+          "r50": 2.5495097567963922,
+          "max_u": 0.21704114456750714,
+          "localised": false
+        }
+      ]
+    },
+    "Cubic": {
+      "lambda": -26.318945069571622,
+      "abs_lambda": 26.318945069571622,
+      "mu": 0.019141050959688453,
+      "P_action": 3,
+      "coord": 6,
+      "Nn": 1000,
+      "predicted_Ac": 0.3376186185589148,
+      "measured_Ac": 0.7,
+      "product": 12.896283084090093,
+      "ratio_to_P": 4.2987610280300315,
+      "trials": [
+        {
+          "amplitude": 0.2,
+          "status": "ok",
+          "frac_centre": 0.0059298611315347785,
+          "frac_near_r2": 0.02425056636350183,
+          "r50": 5.0,
+          "max_u": 0.029657489643366747,
+          "localised": false
+        },
+        {
+          "amplitude": 0.24,
+          "status": "ok",
+          "frac_centre": 0.001530576336572229,
+          "frac_near_r2": 0.0191238763244462,
+          "r50": 5.0,
+          "max_u": 0.036639475194488395,
+          "localised": false
+        },
+        {
+          "amplitude": 0.28,
+          "status": "ok",
+          "frac_centre": 2.214036798731914e-05,
+          "frac_near_r2": 0.017837355747311483,
+          "r50": 5.0,
+          "max_u": 0.04308163660347891,
+          "localised": false
+        },
+        {
+          "amplitude": 0.3,
+          "status": "ok",
+          "frac_centre": 0.0008014508206356718,
+          "frac_near_r2": 0.019020392315482516,
+          "r50": 5.0,
+          "max_u": 0.045766772448688584,
+          "localised": false
+        },
+        {
+          "amplitude": 0.32,
+          "status": "ok",
+          "frac_centre": 0.0027620158431819644,
+          "frac_near_r2": 0.02146121639441456,
+          "r50": 5.0,
+          "max_u": 0.04786250486775372,
+          "localised": false
+        },
+        {
+          "amplitude": 0.34,
+          "status": "ok",
+          "frac_centre": 0.005912891297733351,
+          "frac_near_r2": 0.02502615005467661,
+          "r50": 5.0,
+          "max_u": 0.04916822278863212,
+          "localised": false
+        },
+        {
+          "amplitude": 0.36,
+          "status": "ok",
+          "frac_centre": 0.010119886584224497,
+          "frac_near_r2": 0.029406179154927308,
+          "r50": 5.0,
+          "max_u": 0.049474968904713146,
+          "localised": false
+        },
+        {
+          "amplitude": 0.38,
+          "status": "ok",
+          "frac_centre": 0.0150569467574338,
+          "frac_near_r2": 0.03409327344089903,
+          "r50": 5.0,
+          "max_u": 0.04858519792796361,
+          "localised": false
+        },
+        {
+          "amplitude": 0.4,
+          "status": "ok",
+          "frac_centre": 0.02017332470593118,
+          "frac_near_r2": 0.03839485309789256,
+          "r50": 5.196152422706632,
+          "max_u": 0.04634350661678144,
+          "localised": false
+        },
+        {
+          "amplitude": 0.42,
+          "status": "ok",
+          "frac_centre": 0.02470610271943875,
+          "frac_near_r2": 0.04152070570366453,
+          "r50": 5.196152422706632,
+          "max_u": 0.04850004796607457,
+          "localised": false
+        },
+        {
+          "amplitude": 0.46,
+          "status": "ok",
+          "frac_centre": 0.028610329895305462,
+          "frac_near_r2": 0.041811456394056076,
+          "r50": 5.656854249492381,
+          "max_u": 0.05660090525759916,
+          "localised": false
+        },
+        {
+          "amplitude": 0.5,
+          "status": "ok",
+          "frac_centre": 0.022958309417934725,
+          "frac_near_r2": 0.03496750188461037,
+          "r50": 5.656854249492381,
+          "max_u": 0.0547275234617441,
+          "localised": false
+        },
+        {
+          "amplitude": 0.5,
+          "status": "ok",
+          "frac_centre": 0.022958309417934725,
+          "frac_near_r2": 0.03496750188461037,
+          "r50": 5.656854249492381,
+          "max_u": 0.0547275234617441,
+          "localised": false
+        },
+        {
+          "amplitude": 0.6,
+          "status": "ok",
+          "frac_centre": 0.009767938168162108,
+          "frac_near_r2": 0.012587874210098498,
+          "r50": 5.477225575051661,
+          "max_u": 0.1079852164213737,
+          "localised": false
+        },
+        {
+          "amplitude": 0.7,
+          "status": "ok",
+          "frac_centre": 0.6927874274951746,
+          "frac_near_r2": 0.8734005742272448,
+          "r50": 0.0,
+          "max_u": 0.37207908974050913,
+          "localised": true
+        },
+        {
+          "amplitude": 0.8,
+          "status": "ok",
+          "frac_centre": 0.4867698110226651,
+          "frac_near_r2": 0.5887141798928753,
+          "r50": 1.0,
+          "max_u": 0.1264275129256071,
+          "localised": true
+        },
+        {
+          "amplitude": 0.9,
+          "status": "ok",
+          "frac_centre": 0.7358667891904053,
+          "frac_near_r2": 0.7419339126892094,
+          "r50": 0.0,
+          "max_u": 0.16560528989156276,
+          "localised": true
+        },
+        {
+          "amplitude": 1.0,
+          "status": "ok",
+          "frac_centre": 0.8568511519594479,
+          "frac_near_r2": 0.8989387520945696,
+          "r50": 0.0,
+          "max_u": 0.2541986939051833,
+          "localised": true
+        }
+      ]
+    },
+    "BCC": {
+      "lambda": -6.579736267392906,
+      "abs_lambda": 6.579736267392906,
+      "mu": 0.004785262739922113,
+      "P_action": 12,
+      "coord": 8,
+      "Nn": 2000,
+      "predicted_Ac": 1.3504744742356591,
+      "measured_Ac": null,
+      "product": null,
+      "ratio_to_P": null,
+      "trials": [
+        {
+          "amplitude": 0.2,
+          "status": "ok",
+          "frac_centre": 0.007992921507797679,
+          "frac_near_r2": 0.025880005369086214,
+          "r50": 4.58257569495584,
+          "max_u": 0.013761462199642733,
+          "localised": false
+        },
+        {
+          "amplitude": 0.3,
+          "status": "ok",
+          "frac_centre": 0.014494451312067606,
+          "frac_near_r2": 0.029906089105937304,
+          "r50": 4.58257569495584,
+          "max_u": 0.021011155947139426,
+          "localised": false
+        },
+        {
+          "amplitude": 0.4,
+          "status": "ok",
+          "frac_centre": 0.02584016979868485,
+          "frac_near_r2": 0.041410300766441435,
+          "r50": 4.55521678957215,
+          "max_u": 0.03842800812260969,
+          "localised": false
+        },
+        {
+          "amplitude": 0.5,
+          "status": "ok",
+          "frac_centre": 0.041819340921859835,
+          "frac_near_r2": 0.06293728080195599,
+          "r50": 4.330127018922194,
+          "max_u": 0.06413278569685331,
+          "localised": false
+        },
+        {
+          "amplitude": 0.6,
+          "status": "ok",
+          "frac_centre": 0.05889696051690752,
+          "frac_near_r2": 0.0914732527723727,
+          "r50": 4.242640687119285,
+          "max_u": 0.09791542729306343,
+          "localised": false
+        },
+        {
+          "amplitude": 0.7,
+          "status": "ok",
+          "frac_centre": 0.0709026175357088,
+          "frac_near_r2": 0.11783258371674817,
+          "r50": 4.0,
+          "max_u": 0.13565644241003644,
+          "localised": false
+        },
+        {
+          "amplitude": 0.8,
+          "status": "ok",
+          "frac_centre": 0.07199112321587404,
+          "frac_near_r2": 0.13143138515258537,
+          "r50": 4.0,
+          "max_u": 0.16694298577429031,
+          "localised": false
+        },
+        {
+          "amplitude": 0.9,
+          "status": "ok",
+          "frac_centre": 0.058744921387980265,
+          "frac_near_r2": 0.12474877382373421,
+          "r50": 4.242640687119285,
+          "max_u": 0.17463003018095513,
+          "localised": false
+        },
+        {
+          "amplitude": 1.0,
+          "status": "ok",
+          "frac_centre": 0.03214142094213388,
+          "frac_near_r2": 0.09550553202073005,
+          "r50": 4.9749371855331,
+          "max_u": 0.14013061726133388,
+          "localised": false
+        },
+        {
+          "amplitude": 1.0,
+          "status": "ok",
+          "frac_centre": 0.03214142094213388,
+          "frac_near_r2": 0.09550553202073005,
+          "r50": 4.9749371855331,
+          "max_u": 0.14013061726133388,
+          "localised": false
+        },
+        {
+          "amplitude": 1.1,
+          "status": "ok",
+          "frac_centre": 0.00480503638930197,
+          "frac_near_r2": 0.05414953655349882,
+          "r50": 5.361902647381804,
+          "max_u": 0.07439989274952767,
+          "localised": false
+        },
+        {
+          "amplitude": 1.2,
+          "status": "ok",
+          "frac_centre": 0.004571701746672208,
+          "frac_near_r2": 0.03411191033705944,
+          "r50": 5.385164807134504,
+          "max_u": 0.05753230134265636,
+          "localised": false
+        },
+        {
+          "amplitude": 1.3,
+          "status": "ok",
+          "frac_centre": 0.015213386329266469,
+          "frac_near_r2": 0.027264719546315135,
+          "r50": 5.172040216394301,
+          "max_u": 0.1131045718863094,
+          "localised": false
+        },
+        {
+          "amplitude": 1.4,
+          "status": "ok",
+          "frac_centre": 0.01865953378555125,
+          "frac_near_r2": 0.040098096553943516,
+          "r50": 4.242640687119285,
+          "max_u": 0.12991505064780642,
+          "localised": false
+        },
+        {
+          "amplitude": 1.5,
+          "status": "ok",
+          "frac_centre": 0.0001312186718442905,
+          "frac_near_r2": 0.013628166585034076,
+          "r50": 4.769696007084728,
+          "max_u": 0.06802434524096895,
+          "localised": false
+        }
+      ]
+    }
+  },
+  "verdict": {
+    "FCC_match": true,
+    "Cubic_match": false,
+    "universal": false
+  }
+}

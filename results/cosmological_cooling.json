@@ -1,0 +1,568 @@
+{
+  "metadata": {
+    "date": "2026-04-03T10:38:26.083764",
+    "lambda": -9.869604401089358,
+    "mu": 0.00717789410988317,
+    "dt": 0.005,
+    "c_sq": 1.0,
+    "N_cells": 10,
+    "damping_schedule": [
+      [
+        0,
+        10000,
+        0.001,
+        "hot"
+      ],
+      [
+        10000,
+        30000,
+        0.01,
+        "cooling"
+      ],
+      [
+        30000,
+        60000,
+        0.05,
+        "cold"
+      ],
+      [
+        60000,
+        100000,
+        0.1,
+        "freezeout"
+      ]
+    ]
+  },
+  "step1": {
+    "initial_amplitude": 1.0,
+    "E_per_node_initial": -2.4662047845873585,
+    "E_total_initial": -9864.819138349434,
+    "PE_per_node": -2.466204784587359
+  },
+  "step2": {
+    "snapshots": [
+      {
+        "step": 0,
+        "phase": "hot",
+        "damping": 0.001,
+        "avg_amp": 0.9997534393373256,
+        "max_amp": 0.9997534393373255,
+        "E_per_node": -2.462558153718045,
+        "frac_above_0.1": 100.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 2000,
+        "phase": "hot",
+        "damping": 0.001,
+        "avg_amp": 0.41472292736886607,
+        "max_amp": 0.4147229273688689,
+        "E_per_node": 0.03700245691789432,
+        "frac_above_0.1": 100.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 4000,
+        "phase": "hot",
+        "damping": 0.001,
+        "avg_amp": 0.11155591575466442,
+        "max_amp": 0.11155591575466774,
+        "E_per_node": 0.01215497374315613,
+        "frac_above_0.1": 100.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 6000,
+        "phase": "hot",
+        "damping": 0.001,
+        "avg_amp": 0.13433457765331658,
+        "max_amp": 0.13433457765331805,
+        "E_per_node": -0.0008009233943537533,
+        "frac_above_0.1": 100.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 8000,
+        "phase": "hot",
+        "damping": 0.001,
+        "avg_amp": 0.045746934312742266,
+        "max_amp": 0.04574693431274619,
+        "E_per_node": 1.2537145066881771e-05,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 10000,
+        "phase": "cooling",
+        "damping": 0.01,
+        "avg_amp": 0.03569462504754777,
+        "max_amp": 0.035694625047547904,
+        "E_per_node": 2.4611546579515217e-06,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 12000,
+        "phase": "cooling",
+        "damping": 0.01,
+        "avg_amp": 0.03219536273871936,
+        "max_amp": 0.03219536273871948,
+        "E_per_node": -2.637245338468778e-06,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 14000,
+        "phase": "cooling",
+        "damping": 0.01,
+        "avg_amp": 0.030654457162050112,
+        "max_amp": 0.030654457162050206,
+        "E_per_node": -2.1685362867647663e-06,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 16000,
+        "phase": "cooling",
+        "damping": 0.01,
+        "avg_amp": 0.029316374136090003,
+        "max_amp": 0.029316374136090045,
+        "E_per_node": -1.8147245807743969e-06,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 18000,
+        "phase": "cooling",
+        "damping": 0.01,
+        "avg_amp": 0.028140106732378656,
+        "max_amp": 0.02814010673237869,
+        "E_per_node": -1.5410679227065454e-06,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 20000,
+        "phase": "cooling",
+        "damping": 0.01,
+        "avg_amp": 0.027095404552518063,
+        "max_amp": 0.02709540455251806,
+        "E_per_node": -1.3250382496617735e-06,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 22000,
+        "phase": "cooling",
+        "damping": 0.01,
+        "avg_amp": 0.026159394874434895,
+        "max_amp": 0.02615939487443503,
+        "E_per_node": -1.1515058777693843e-06,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 24000,
+        "phase": "cooling",
+        "damping": 0.01,
+        "avg_amp": 0.02531441750930363,
+        "max_amp": 0.025314417509303733,
+        "E_per_node": -1.0100027369772419e-06,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 26000,
+        "phase": "cooling",
+        "damping": 0.01,
+        "avg_amp": 0.024546589356125418,
+        "max_amp": 0.024546589356125487,
+        "E_per_node": -8.930983501989621e-07,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 28000,
+        "phase": "cooling",
+        "damping": 0.01,
+        "avg_amp": 0.02384482460841646,
+        "max_amp": 0.02384482460841663,
+        "E_per_node": -7.953998037215646e-07,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 30000,
+        "phase": "cold",
+        "damping": 0.05,
+        "avg_amp": 0.02320016127406762,
+        "max_amp": 0.023200161274067647,
+        "E_per_node": -7.130675102043201e-07,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 32000,
+        "phase": "cold",
+        "damping": 0.05,
+        "avg_amp": 0.023073467407946333,
+        "max_amp": 0.023073467407946354,
+        "E_per_node": -6.992708767754549e-07,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 34000,
+        "phase": "cold",
+        "damping": 0.05,
+        "avg_amp": 0.022953158579649167,
+        "max_amp": 0.022953158579649188,
+        "E_per_node": -6.848008499067847e-07,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 36000,
+        "phase": "cold",
+        "damping": 0.05,
+        "avg_amp": 0.022834712452030927,
+        "max_amp": 0.022834712452030927,
+        "E_per_node": -6.707753843331637e-07,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 38000,
+        "phase": "cold",
+        "damping": 0.05,
+        "avg_amp": 0.022718081447207918,
+        "max_amp": 0.022718081447207966,
+        "E_per_node": -6.571764532104515e-07,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 40000,
+        "phase": "cold",
+        "damping": 0.05,
+        "avg_amp": 0.022603219671516437,
+        "max_amp": 0.022603219671516468,
+        "E_per_node": -6.43986934270925e-07,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 42000,
+        "phase": "cold",
+        "damping": 0.05,
+        "avg_amp": 0.022490082839630082,
+        "max_amp": 0.022490082839630093,
+        "E_per_node": -6.311905558964075e-07,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 44000,
+        "phase": "cold",
+        "damping": 0.05,
+        "avg_amp": 0.0223786282028128,
+        "max_amp": 0.022378628202812806,
+        "E_per_node": -6.187718469030784e-07,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 46000,
+        "phase": "cold",
+        "damping": 0.05,
+        "avg_amp": 0.022268814481031313,
+        "max_amp": 0.02226881448103132,
+        "E_per_node": -6.067160897503231e-07,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 48000,
+        "phase": "cold",
+        "damping": 0.05,
+        "avg_amp": 0.022160601798702845,
+        "max_amp": 0.02216060179870285,
+        "E_per_node": -5.950092769108682e-07,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 50000,
+        "phase": "cold",
+        "damping": 0.05,
+        "avg_amp": 0.02205395162387018,
+        "max_amp": 0.022053951623870194,
+        "E_per_node": -5.836380701596436e-07,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 52000,
+        "phase": "cold",
+        "damping": 0.05,
+        "avg_amp": 0.021948826710518142,
+        "max_amp": 0.02194882671051815,
+        "E_per_node": -5.725897625628226e-07,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 54000,
+        "phase": "cold",
+        "damping": 0.05,
+        "avg_amp": 0.0218451910439374,
+        "max_amp": 0.021845191043937416,
+        "E_per_node": -5.618522429539812e-07,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 56000,
+        "phase": "cold",
+        "damping": 0.05,
+        "avg_amp": 0.02174300978886149,
+        "max_amp": 0.02174300978886149,
+        "E_per_node": -5.514139627264339e-07,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 58000,
+        "phase": "cold",
+        "damping": 0.05,
+        "avg_amp": 0.021642249240277755,
+        "max_amp": 0.021642249240277786,
+        "E_per_node": -5.412639047732016e-07,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 60000,
+        "phase": "freezeout",
+        "damping": 0.1,
+        "avg_amp": 0.021542879243946565,
+        "max_amp": 0.02154287924394659,
+        "E_per_node": -5.31396545927286e-07,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 62000,
+        "phase": "freezeout",
+        "damping": 0.1,
+        "avg_amp": 0.021493510058847483,
+        "max_amp": 0.021493510058847497,
+        "E_per_node": -5.265736647262283e-07,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 64000,
+        "phase": "freezeout",
+        "damping": 0.1,
+        "avg_amp": 0.021444675907037778,
+        "max_amp": 0.021444675907037792,
+        "E_per_node": -5.218044147941712e-07,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 66000,
+        "phase": "freezeout",
+        "damping": 0.1,
+        "avg_amp": 0.021396173116526623,
+        "max_amp": 0.021396173116526623,
+        "E_per_node": -5.170996669572931e-07,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 68000,
+        "phase": "freezeout",
+        "damping": 0.1,
+        "avg_amp": 0.02134799795675032,
+        "max_amp": 0.02134799795675034,
+        "E_per_node": -5.124582632797532e-07,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 70000,
+        "phase": "freezeout",
+        "damping": 0.1,
+        "avg_amp": 0.021300146755683463,
+        "max_amp": 0.02130014675568352,
+        "E_per_node": -5.078790716890264e-07,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 72000,
+        "phase": "freezeout",
+        "damping": 0.1,
+        "avg_amp": 0.021252615898659486,
+        "max_amp": 0.021252615898659503,
+        "E_per_node": -5.033609852938512e-07,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 74000,
+        "phase": "freezeout",
+        "damping": 0.1,
+        "avg_amp": 0.021205401827226716,
+        "max_amp": 0.02120540182722672,
+        "E_per_node": -4.989029217085795e-07,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 76000,
+        "phase": "freezeout",
+        "damping": 0.1,
+        "avg_amp": 0.021158501038030294,
+        "max_amp": 0.0211585010380303,
+        "E_per_node": -4.945038224110177e-07,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 78000,
+        "phase": "freezeout",
+        "damping": 0.1,
+        "avg_amp": 0.021111910081717193,
+        "max_amp": 0.02111191008171719,
+        "E_per_node": -4.901626521095392e-07,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 80000,
+        "phase": "freezeout",
+        "damping": 0.1,
+        "avg_amp": 0.021065625561870752,
+        "max_amp": 0.02106562556187076,
+        "E_per_node": -4.858783981337112e-07,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 82000,
+        "phase": "freezeout",
+        "damping": 0.1,
+        "avg_amp": 0.02101964413397269,
+        "max_amp": 0.021019644133972688,
+        "E_per_node": -4.81650069849131e-07,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 84000,
+        "phase": "freezeout",
+        "damping": 0.1,
+        "avg_amp": 0.02097396250438985,
+        "max_amp": 0.02097396250438986,
+        "E_per_node": -4.77476698077054e-07,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 86000,
+        "phase": "freezeout",
+        "damping": 0.1,
+        "avg_amp": 0.02092857742937574,
+        "max_amp": 0.02092857742937574,
+        "E_per_node": -4.73357334543549e-07,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 88000,
+        "phase": "freezeout",
+        "damping": 0.1,
+        "avg_amp": 0.02088348571410814,
+        "max_amp": 0.020883485714108165,
+        "E_per_node": -4.692910513432848e-07,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 90000,
+        "phase": "freezeout",
+        "damping": 0.1,
+        "avg_amp": 0.020838684211748074,
+        "max_amp": 0.020838684211748094,
+        "E_per_node": -4.6527694040768136e-07,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 92000,
+        "phase": "freezeout",
+        "damping": 0.1,
+        "avg_amp": 0.020794169822509923,
+        "max_amp": 0.020794169822509926,
+        "E_per_node": -4.6131411301040213e-07,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 94000,
+        "phase": "freezeout",
+        "damping": 0.1,
+        "avg_amp": 0.020749939492764633,
+        "max_amp": 0.02074993949276464,
+        "E_per_node": -4.5740169926267823e-07,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 96000,
+        "phase": "freezeout",
+        "damping": 0.1,
+        "avg_amp": 0.020705990214159174,
+        "max_amp": 0.020705990214159205,
+        "E_per_node": -4.5353884764639294e-07,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      },
+      {
+        "step": 98000,
+        "phase": "freezeout",
+        "damping": 0.1,
+        "avg_amp": 0.02066231902275744,
+        "max_amp": 0.020662319022757447,
+        "E_per_node": -4.4972472454511257e-07,
+        "frac_above_0.1": 0.0,
+        "frac_above_0.01": 100.0
+      }
+    ],
+    "elapsed_s": 4.9
+  },
+  "step3": {
+    "E_per_node_final": -4.4596038506031946e-07,
+    "E_vac_target": 1.7066,
+    "ratio_to_Evac": -2.61315120743185e-07,
+    "uniformity": 2.096550667481113e-12,
+    "max_amplitude": 0.02061894462793616,
+    "above_trapping": false,
+    "autocorr_dist1": 0,
+    "autocorr_dist5": 0
+  },
+  "step4": {
+    "threshold_step": 28,
+    "threshold_damping": 0.001,
+    "threshold_phase": "hot"
+  },
+  "step5": {
+    "E_total_initial": -9864.819138349434,
+    "E_total_final": -0.001783841540241278,
+    "energy_removed_by_damping": 49.3287046061654,
+    "fraction_retained": 1.8082861076556418e-07
+  }
+}

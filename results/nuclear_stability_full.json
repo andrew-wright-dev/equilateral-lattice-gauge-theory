@@ -1,0 +1,1107 @@
+{
+  "metadata": {
+    "date": "2026-04-04T07:40:25.388932"
+  },
+  "step3": {
+    "stability": [
+      {
+        "Z": 1,
+        "symbol": "H",
+        "n_predicted": 2,
+        "n_observed": 2,
+        "predicted_A": [
+          1,
+          2
+        ]
+      },
+      {
+        "Z": 2,
+        "symbol": "He",
+        "n_predicted": 3,
+        "n_observed": 2,
+        "predicted_A": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "Z": 3,
+        "symbol": "Li",
+        "n_predicted": 2,
+        "n_observed": 2,
+        "predicted_A": [
+          6,
+          7
+        ]
+      },
+      {
+        "Z": 4,
+        "symbol": "Be",
+        "n_predicted": 2,
+        "n_observed": 1,
+        "predicted_A": [
+          8,
+          9
+        ]
+      },
+      {
+        "Z": 5,
+        "symbol": "B",
+        "n_predicted": 2,
+        "n_observed": 2,
+        "predicted_A": [
+          10,
+          11
+        ]
+      },
+      {
+        "Z": 6,
+        "symbol": "C",
+        "n_predicted": 3,
+        "n_observed": 2,
+        "predicted_A": [
+          12,
+          13,
+          14
+        ]
+      },
+      {
+        "Z": 7,
+        "symbol": "N",
+        "n_predicted": 1,
+        "n_observed": 2,
+        "predicted_A": [
+          15
+        ]
+      },
+      {
+        "Z": 8,
+        "symbol": "O",
+        "n_predicted": 3,
+        "n_observed": 3,
+        "predicted_A": [
+          16,
+          17,
+          18
+        ]
+      },
+      {
+        "Z": 9,
+        "symbol": "F",
+        "n_predicted": 1,
+        "n_observed": 1,
+        "predicted_A": [
+          19
+        ]
+      },
+      {
+        "Z": 10,
+        "symbol": "Ne",
+        "n_predicted": 3,
+        "n_observed": 3,
+        "predicted_A": [
+          20,
+          21,
+          22
+        ]
+      },
+      {
+        "Z": 11,
+        "symbol": "Na",
+        "n_predicted": 1,
+        "n_observed": 1,
+        "predicted_A": [
+          23
+        ]
+      },
+      {
+        "Z": 12,
+        "symbol": "Mg",
+        "n_predicted": 3,
+        "n_observed": 3,
+        "predicted_A": [
+          24,
+          25,
+          26
+        ]
+      },
+      {
+        "Z": 13,
+        "symbol": "Al",
+        "n_predicted": 1,
+        "n_observed": 1,
+        "predicted_A": [
+          27
+        ]
+      },
+      {
+        "Z": 14,
+        "symbol": "Si",
+        "n_predicted": 4,
+        "n_observed": 3,
+        "predicted_A": [
+          28,
+          29,
+          30,
+          32
+        ]
+      },
+      {
+        "Z": 15,
+        "symbol": "P",
+        "n_predicted": 1,
+        "n_observed": 1,
+        "predicted_A": [
+          31
+        ]
+      },
+      {
+        "Z": 16,
+        "symbol": "S",
+        "n_predicted": 5,
+        "n_observed": 4,
+        "predicted_A": [
+          32,
+          33,
+          34,
+          35,
+          36
+        ]
+      },
+      {
+        "Z": 17,
+        "symbol": "Cl",
+        "n_predicted": 1,
+        "n_observed": 2,
+        "predicted_A": [
+          37
+        ]
+      },
+      {
+        "Z": 18,
+        "symbol": "Ar",
+        "n_predicted": 4,
+        "n_observed": 3,
+        "predicted_A": [
+          36,
+          38,
+          39,
+          40
+        ]
+      },
+      {
+        "Z": 19,
+        "symbol": "K",
+        "n_predicted": 1,
+        "n_observed": 3,
+        "predicted_A": [
+          41
+        ]
+      },
+      {
+        "Z": 20,
+        "symbol": "Ca",
+        "n_predicted": 3,
+        "n_observed": 5,
+        "predicted_A": [
+          42,
+          43,
+          44
+        ]
+      },
+      {
+        "Z": 21,
+        "symbol": "Sc",
+        "n_predicted": 1,
+        "n_observed": 1,
+        "predicted_A": [
+          45
+        ]
+      },
+      {
+        "Z": 22,
+        "symbol": "Ti",
+        "n_predicted": 4,
+        "n_observed": 5,
+        "predicted_A": [
+          46,
+          47,
+          48,
+          50
+        ]
+      },
+      {
+        "Z": 23,
+        "symbol": "V",
+        "n_predicted": 1,
+        "n_observed": 1,
+        "predicted_A": [
+          49
+        ]
+      },
+      {
+        "Z": 24,
+        "symbol": "Cr",
+        "n_predicted": 5,
+        "n_observed": 4,
+        "predicted_A": [
+          50,
+          51,
+          52,
+          53,
+          54
+        ]
+      },
+      {
+        "Z": 25,
+        "symbol": "Mn",
+        "n_predicted": 1,
+        "n_observed": 1,
+        "predicted_A": [
+          55
+        ]
+      },
+      {
+        "Z": 26,
+        "symbol": "Fe",
+        "n_predicted": 4,
+        "n_observed": 4,
+        "predicted_A": [
+          54,
+          56,
+          57,
+          58
+        ]
+      },
+      {
+        "Z": 27,
+        "symbol": "Co",
+        "n_predicted": 1,
+        "n_observed": 1,
+        "predicted_A": [
+          59
+        ]
+      },
+      {
+        "Z": 28,
+        "symbol": "Ni",
+        "n_predicted": 4,
+        "n_observed": 5,
+        "predicted_A": [
+          60,
+          61,
+          62,
+          64
+        ]
+      },
+      {
+        "Z": 29,
+        "symbol": "Cu",
+        "n_predicted": 1,
+        "n_observed": 2,
+        "predicted_A": [
+          63
+        ]
+      },
+      {
+        "Z": 30,
+        "symbol": "Zn",
+        "n_predicted": 5,
+        "n_observed": 5,
+        "predicted_A": [
+          64,
+          65,
+          66,
+          67,
+          68
+        ]
+      },
+      {
+        "Z": 31,
+        "symbol": "Ga",
+        "n_predicted": 1,
+        "n_observed": 2,
+        "predicted_A": [
+          69
+        ]
+      },
+      {
+        "Z": 32,
+        "symbol": "Ge",
+        "n_predicted": 5,
+        "n_observed": 4,
+        "predicted_A": [
+          68,
+          70,
+          71,
+          72,
+          74
+        ]
+      },
+      {
+        "Z": 33,
+        "symbol": "As",
+        "n_predicted": 1,
+        "n_observed": 1,
+        "predicted_A": [
+          73
+        ]
+      },
+      {
+        "Z": 34,
+        "symbol": "Se",
+        "n_predicted": 4,
+        "n_observed": 5,
+        "predicted_A": [
+          74,
+          75,
+          76,
+          78
+        ]
+      },
+      {
+        "Z": 35,
+        "symbol": "Br",
+        "n_predicted": 2,
+        "n_observed": 2,
+        "predicted_A": [
+          77,
+          79
+        ]
+      },
+      {
+        "Z": 36,
+        "symbol": "Kr",
+        "n_predicted": 5,
+        "n_observed": 5,
+        "predicted_A": [
+          78,
+          80,
+          81,
+          82,
+          84
+        ]
+      },
+      {
+        "Z": 37,
+        "symbol": "Rb",
+        "n_predicted": 1,
+        "n_observed": 1,
+        "predicted_A": [
+          83
+        ]
+      },
+      {
+        "Z": 38,
+        "symbol": "Sr",
+        "n_predicted": 5,
+        "n_observed": 4,
+        "predicted_A": [
+          82,
+          84,
+          85,
+          86,
+          88
+        ]
+      },
+      {
+        "Z": 39,
+        "symbol": "Y",
+        "n_predicted": 2,
+        "n_observed": 1,
+        "predicted_A": [
+          87,
+          89
+        ]
+      },
+      {
+        "Z": 40,
+        "symbol": "Zr",
+        "n_predicted": 5,
+        "n_observed": 4,
+        "predicted_A": [
+          88,
+          90,
+          91,
+          92,
+          94
+        ]
+      },
+      {
+        "Z": 41,
+        "symbol": "Nb",
+        "n_predicted": 1,
+        "n_observed": 1,
+        "predicted_A": [
+          93
+        ]
+      },
+      {
+        "Z": 42,
+        "symbol": "Mo",
+        "n_predicted": 5,
+        "n_observed": 6,
+        "predicted_A": [
+          92,
+          94,
+          95,
+          96,
+          98
+        ]
+      },
+      {
+        "Z": 43,
+        "symbol": "Tc",
+        "n_predicted": 2,
+        "n_observed": 0,
+        "predicted_A": [
+          97,
+          99
+        ]
+      },
+      {
+        "Z": 44,
+        "symbol": "Ru",
+        "n_predicted": 5,
+        "n_observed": 7,
+        "predicted_A": [
+          98,
+          100,
+          101,
+          102,
+          104
+        ]
+      },
+      {
+        "Z": 45,
+        "symbol": "Rh",
+        "n_predicted": 1,
+        "n_observed": 1,
+        "predicted_A": [
+          103
+        ]
+      },
+      {
+        "Z": 46,
+        "symbol": "Pd",
+        "n_predicted": 5,
+        "n_observed": 6,
+        "predicted_A": [
+          102,
+          104,
+          105,
+          106,
+          108
+        ]
+      },
+      {
+        "Z": 47,
+        "symbol": "Ag",
+        "n_predicted": 2,
+        "n_observed": 2,
+        "predicted_A": [
+          107,
+          109
+        ]
+      },
+      {
+        "Z": 48,
+        "symbol": "Cd",
+        "n_predicted": 5,
+        "n_observed": 6,
+        "predicted_A": [
+          108,
+          110,
+          111,
+          112,
+          114
+        ]
+      },
+      {
+        "Z": 49,
+        "symbol": "In",
+        "n_predicted": 1,
+        "n_observed": 1,
+        "predicted_A": [
+          113
+        ]
+      },
+      {
+        "Z": 50,
+        "symbol": "Sn",
+        "n_predicted": 5,
+        "n_observed": 10,
+        "predicted_A": [
+          112,
+          114,
+          115,
+          116,
+          118
+        ]
+      },
+      {
+        "Z": 51,
+        "symbol": "Sb",
+        "n_predicted": 2,
+        "n_observed": 2,
+        "predicted_A": [
+          117,
+          119
+        ]
+      },
+      {
+        "Z": 52,
+        "symbol": "Te",
+        "n_predicted": 5,
+        "n_observed": 6,
+        "predicted_A": [
+          118,
+          120,
+          121,
+          122,
+          124
+        ]
+      },
+      {
+        "Z": 53,
+        "symbol": "I",
+        "n_predicted": 1,
+        "n_observed": 1,
+        "predicted_A": [
+          123
+        ]
+      },
+      {
+        "Z": 54,
+        "symbol": "Xe",
+        "n_predicted": 7,
+        "n_observed": 7,
+        "predicted_A": [
+          122,
+          124,
+          125,
+          126,
+          127,
+          128,
+          130
+        ]
+      },
+      {
+        "Z": 55,
+        "symbol": "Cs",
+        "n_predicted": 1,
+        "n_observed": 1,
+        "predicted_A": [
+          129
+        ]
+      },
+      {
+        "Z": 56,
+        "symbol": "Ba",
+        "n_predicted": 5,
+        "n_observed": 6,
+        "predicted_A": [
+          128,
+          130,
+          131,
+          132,
+          134
+        ]
+      },
+      {
+        "Z": 57,
+        "symbol": "La",
+        "n_predicted": 2,
+        "n_observed": 1,
+        "predicted_A": [
+          133,
+          135
+        ]
+      },
+      {
+        "Z": 58,
+        "symbol": "Ce",
+        "n_predicted": 6,
+        "n_observed": 4,
+        "predicted_A": [
+          132,
+          134,
+          136,
+          137,
+          138,
+          140
+        ]
+      },
+      {
+        "Z": 59,
+        "symbol": "Pr",
+        "n_predicted": 1,
+        "n_observed": 1,
+        "predicted_A": [
+          139
+        ]
+      },
+      {
+        "Z": 60,
+        "symbol": "Nd",
+        "n_predicted": 6,
+        "n_observed": 5,
+        "predicted_A": [
+          138,
+          140,
+          141,
+          142,
+          144,
+          146
+        ]
+      },
+      {
+        "Z": 61,
+        "symbol": "Pm",
+        "n_predicted": 2,
+        "n_observed": 0,
+        "predicted_A": [
+          143,
+          145
+        ]
+      },
+      {
+        "Z": 62,
+        "symbol": "Sm",
+        "n_predicted": 5,
+        "n_observed": 5,
+        "predicted_A": [
+          144,
+          146,
+          147,
+          148,
+          150
+        ]
+      },
+      {
+        "Z": 63,
+        "symbol": "Eu",
+        "n_predicted": 1,
+        "n_observed": 1,
+        "predicted_A": [
+          149
+        ]
+      },
+      {
+        "Z": 64,
+        "symbol": "Gd",
+        "n_predicted": 7,
+        "n_observed": 6,
+        "predicted_A": [
+          148,
+          150,
+          151,
+          152,
+          153,
+          154,
+          156
+        ]
+      },
+      {
+        "Z": 65,
+        "symbol": "Tb",
+        "n_predicted": 1,
+        "n_observed": 1,
+        "predicted_A": [
+          155
+        ]
+      },
+      {
+        "Z": 66,
+        "symbol": "Dy",
+        "n_predicted": 7,
+        "n_observed": 7,
+        "predicted_A": [
+          154,
+          156,
+          157,
+          158,
+          159,
+          160,
+          162
+        ]
+      },
+      {
+        "Z": 67,
+        "symbol": "Ho",
+        "n_predicted": 1,
+        "n_observed": 1,
+        "predicted_A": [
+          161
+        ]
+      },
+      {
+        "Z": 68,
+        "symbol": "Er",
+        "n_predicted": 6,
+        "n_observed": 6,
+        "predicted_A": [
+          160,
+          162,
+          163,
+          164,
+          166,
+          168
+        ]
+      },
+      {
+        "Z": 69,
+        "symbol": "Tm",
+        "n_predicted": 2,
+        "n_observed": 1,
+        "predicted_A": [
+          165,
+          167
+        ]
+      },
+      {
+        "Z": 70,
+        "symbol": "Yb",
+        "n_predicted": 6,
+        "n_observed": 7,
+        "predicted_A": [
+          164,
+          166,
+          168,
+          169,
+          170,
+          172
+        ]
+      },
+      {
+        "Z": 71,
+        "symbol": "Lu",
+        "n_predicted": 1,
+        "n_observed": 1,
+        "predicted_A": [
+          171
+        ]
+      },
+      {
+        "Z": 72,
+        "symbol": "Hf",
+        "n_predicted": 7,
+        "n_observed": 5,
+        "predicted_A": [
+          170,
+          172,
+          173,
+          174,
+          175,
+          176,
+          178
+        ]
+      },
+      {
+        "Z": 73,
+        "symbol": "Ta",
+        "n_predicted": 1,
+        "n_observed": 1,
+        "predicted_A": [
+          177
+        ]
+      },
+      {
+        "Z": 74,
+        "symbol": "W",
+        "n_predicted": 7,
+        "n_observed": 4,
+        "predicted_A": [
+          176,
+          178,
+          179,
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      {
+        "Z": 75,
+        "symbol": "Re",
+        "n_predicted": 1,
+        "n_observed": 1,
+        "predicted_A": [
+          183
+        ]
+      },
+      {
+        "Z": 76,
+        "symbol": "Os",
+        "n_predicted": 7,
+        "n_observed": 5,
+        "predicted_A": [
+          180,
+          182,
+          184,
+          185,
+          186,
+          188,
+          190
+        ]
+      },
+      {
+        "Z": 77,
+        "symbol": "Ir",
+        "n_predicted": 2,
+        "n_observed": 2,
+        "predicted_A": [
+          187,
+          189
+        ]
+      },
+      {
+        "Z": 78,
+        "symbol": "Pt",
+        "n_predicted": 6,
+        "n_observed": 5,
+        "predicted_A": [
+          186,
+          188,
+          190,
+          191,
+          192,
+          194
+        ]
+      },
+      {
+        "Z": 79,
+        "symbol": "Au",
+        "n_predicted": 2,
+        "n_observed": 1,
+        "predicted_A": [
+          193,
+          195
+        ]
+      },
+      {
+        "Z": 80,
+        "symbol": "Hg",
+        "n_predicted": 5,
+        "n_observed": 6,
+        "predicted_A": [
+          192,
+          194,
+          196,
+          197,
+          198
+        ]
+      },
+      {
+        "Z": 81,
+        "symbol": "Tl",
+        "n_predicted": 1,
+        "n_observed": 2,
+        "predicted_A": [
+          199
+        ]
+      },
+      {
+        "Z": 82,
+        "symbol": "Pb",
+        "n_predicted": 5,
+        "n_observed": 4,
+        "predicted_A": [
+          198,
+          200,
+          201,
+          202,
+          203
+        ]
+      },
+      {
+        "Z": 83,
+        "symbol": "Bi",
+        "n_predicted": 1,
+        "n_observed": 1,
+        "predicted_A": [
+          205
+        ]
+      },
+      {
+        "Z": 84,
+        "symbol": "Po",
+        "n_predicted": 3,
+        "n_observed": 0,
+        "predicted_A": [
+          204,
+          206,
+          207
+        ]
+      },
+      {
+        "Z": 85,
+        "symbol": "At",
+        "n_predicted": 0,
+        "n_observed": 0,
+        "predicted_A": []
+      },
+      {
+        "Z": 86,
+        "symbol": "Rn",
+        "n_predicted": 2,
+        "n_observed": 0,
+        "predicted_A": [
+          208,
+          210
+        ]
+      },
+      {
+        "Z": 87,
+        "symbol": "Fr",
+        "n_predicted": 0,
+        "n_observed": 0,
+        "predicted_A": []
+      },
+      {
+        "Z": 88,
+        "symbol": "Ra",
+        "n_predicted": 1,
+        "n_observed": 0,
+        "predicted_A": [
+          214
+        ]
+      },
+      {
+        "Z": 89,
+        "symbol": "Ac",
+        "n_predicted": 0,
+        "n_observed": 0,
+        "predicted_A": []
+      },
+      {
+        "Z": 90,
+        "symbol": "Th",
+        "n_predicted": 0,
+        "n_observed": 0,
+        "predicted_A": []
+      },
+      {
+        "Z": 91,
+        "symbol": "Pa",
+        "n_predicted": 0,
+        "n_observed": 0,
+        "predicted_A": []
+      },
+      {
+        "Z": 92,
+        "symbol": "U",
+        "n_predicted": 0,
+        "n_observed": 0,
+        "predicted_A": []
+      },
+      {
+        "Z": 93,
+        "symbol": "Np",
+        "n_predicted": 0,
+        "n_observed": 0,
+        "predicted_A": []
+      },
+      {
+        "Z": 94,
+        "symbol": "Pu",
+        "n_predicted": 0,
+        "n_observed": 0,
+        "predicted_A": []
+      }
+    ],
+    "correlation": 0.8713721022072758,
+    "mean_abs_error": 0.654320987654321
+  },
+  "step4": {
+    "He": {
+      "Z": 2,
+      "predicted_stable": [
+        3,
+        4,
+        5
+      ]
+    },
+    "C": {
+      "Z": 6,
+      "predicted_stable": [
+        12,
+        13,
+        14
+      ]
+    },
+    "O": {
+      "Z": 8,
+      "predicted_stable": [
+        16,
+        17,
+        18
+      ]
+    },
+    "Ca": {
+      "Z": 20,
+      "predicted_stable": [
+        42,
+        43,
+        44
+      ]
+    },
+    "Fe": {
+      "Z": 26,
+      "predicted_stable": [
+        54,
+        56,
+        57,
+        58
+      ]
+    },
+    "Sn": {
+      "Z": 50,
+      "predicted_stable": [
+        112,
+        114,
+        115,
+        116,
+        118
+      ]
+    },
+    "Ba": {
+      "Z": 56,
+      "predicted_stable": [
+        128,
+        130,
+        131,
+        132,
+        134
+      ]
+    },
+    "Pb": {
+      "Z": 82,
+      "predicted_stable": [
+        200,
+        201,
+        202,
+        203
+      ]
+    },
+    "U": {
+      "Z": 92,
+      "predicted_stable": []
+    },
+    "Pu": {
+      "Z": 94,
+      "predicted_stable": []
+    }
+  },
+  "step6": {
+    "correlation": 0.8713721022072758,
+    "mean_abs_error": 0.654320987654321,
+    "halflife_within_1oom": 0,
+    "halflife_total": 18,
+    "even_Z_avg_pred": 4.075,
+    "odd_Z_avg_pred": 2.1707317073170733,
+    "even_Z_avg_obs": 3.75,
+    "odd_Z_avg_obs": 2.4634146341463414
+  }
+}

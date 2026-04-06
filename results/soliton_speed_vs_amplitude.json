@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "date": "2026-03-31T11:38:44.631834",
+    "c_lattice_est": 0.151
+  },
+  "results": [
+    {
+      "status": "ok",
+      "label": "speed_A=5.0",
+      "amplitude": 5.0,
+      "survival": 0.758181674671327,
+      "speed": 0.00016440871862829498,
+      "final_width": 6.238397982791641,
+      "is_soliton": true,
+      "time_seconds": 171.4
+    },
+    {
+      "status": "ok",
+      "label": "speed_A=7.0",
+      "amplitude": 7.0,
+      "survival": 0.7902433855581537,
+      "speed": 0.000518902167711155,
+      "final_width": 5.6004378459075985,
+      "is_soliton": true,
+      "time_seconds": 172.0
+    },
+    {
+      "status": "ok",
+      "label": "speed_A=4.0",
+      "amplitude": 4.0,
+      "survival": 0.7556828190757541,
+      "speed": 2.7420909089848066e-05,
+      "final_width": 5.200968519182337,
+      "is_soliton": true,
+      "time_seconds": 172.5
+    },
+    {
+      "status": "ok",
+      "label": "speed_A=10.0",
+      "amplitude": 10.0,
+      "survival": 0.7806426247132106,
+      "speed": 0.0004391286757972512,
+      "final_width": 5.686925922544564,
+      "is_soliton": true,
+      "time_seconds": 172.6
+    },
+    {
+      "status": "ok",
+      "label": "speed_A=20.0",
+      "amplitude": 20.0,
+      "survival": 0.8284629061009368,
+      "speed": 0.0002170104152986796,
+      "final_width": 4.488367143109993,
+      "is_soliton": true,
+      "time_seconds": 172.7
+    },
+    {
+      "status": "ok",
+      "label": "speed_A=15.0",
+      "amplitude": 15.0,
+      "survival": 0.8405735207410991,
+      "speed": 0.00020155675780292315,
+      "final_width": 4.770085365517101,
+      "is_soliton": true,
+      "time_seconds": 172.7
+    }
+  ]
+}

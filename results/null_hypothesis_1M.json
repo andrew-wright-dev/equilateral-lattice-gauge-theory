@@ -1,0 +1,76 @@
+{
+  "metadata": {
+    "date": "2026-03-30T17:35:15.102786",
+    "test_type": "null_hypothesis",
+    "n_trials": 1000000,
+    "n_modes": 80,
+    "freq_range": [
+      0.13,
+      0.89
+    ],
+    "tolerance": 3e-05,
+    "band_A_max": 0.45,
+    "band_B_min": 0.5,
+    "elapsed_seconds": 1012.0
+  },
+  "targets": {
+    "down/up": {
+      "value": 2.136,
+      "tolerance": 3e-05,
+      "band_rule": "AA"
+    },
+    "bottom/charm": {
+      "value": 3.266,
+      "tolerance": 3e-05,
+      "band_rule": "AA"
+    },
+    "Higgs/W": {
+      "value": 1.556,
+      "tolerance": 3e-05,
+      "band_rule": "AB"
+    },
+    "inv_muon/pion": {
+      "value": 1.321,
+      "tolerance": 3e-05,
+      "band_rule": "any"
+    }
+  },
+  "individual_results": {
+    "down/up": {
+      "constrained_matches": 26052,
+      "unconstrained_matches": 103895,
+      "constrained_rate": 0.026052,
+      "unconstrained_rate": 0.103895
+    },
+    "bottom/charm": {
+      "constrained_matches": 7017,
+      "unconstrained_matches": 60087,
+      "constrained_rate": 0.007017,
+      "unconstrained_rate": 0.060087
+    },
+    "Higgs/W": {
+      "constrained_matches": 81563,
+      "unconstrained_matches": 146203,
+      "constrained_rate": 0.081563,
+      "unconstrained_rate": 0.146203
+    },
+    "inv_muon/pion": {
+      "constrained_matches": 172999,
+      "unconstrained_matches": 172999,
+      "constrained_rate": 0.172999,
+      "unconstrained_rate": 0.172999
+    }
+  },
+  "combined_results": {
+    "all_4_constrained": 3,
+    "all_4_unconstrained": 131,
+    "p_value_constrained": 3e-06,
+    "p_value_unconstrained": 0.000131,
+    "p_upper_constrained": 4e-06,
+    "sigma_lower_bound_constrained": 4.670819821047617
+  },
+  "independence_check": {
+    "product_individual_constrained": 2.579463162908836e-06,
+    "product_individual_unconstrained": 0.00015789742429121967
+  }
+}

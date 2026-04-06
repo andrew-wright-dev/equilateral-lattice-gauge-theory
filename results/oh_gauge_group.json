@@ -1,0 +1,100 @@
+{
+  "metadata": {
+    "date": "2026-04-03T23:09:22.854177"
+  },
+  "step1": {
+    "n_elements": 48,
+    "n_classes": 10,
+    "closed": true
+  },
+  "step2": {
+    "n_triangles": 24,
+    "n_nn": 12
+  },
+  "step3_plaquettes": {
+    "character": [
+      24.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      4.0
+    ],
+    "decomposition": {
+      "A1g": 1,
+      "A2g": 0,
+      "Eg": 1,
+      "T1g": 1,
+      "T2g": 2,
+      "A1u": 0,
+      "A2u": 1,
+      "Eu": 1,
+      "T1u": 2,
+      "T2u": 1
+    },
+    "total_dim": 24
+  },
+  "step4": {
+    "found_831": true
+  },
+  "step5_links": {
+    "character": [
+      12.0,
+      0.0,
+      0.0,
+      0.0,
+      2.0,
+      0.0,
+      0.0,
+      4.0,
+      0.0,
+      2.0
+    ],
+    "decomposition": {
+      "A1g": 1,
+      "A2g": 0,
+      "Eg": 1,
+      "T1g": 0,
+      "T2g": 1,
+      "A1u": 0,
+      "A2u": 0,
+      "Eu": 0,
+      "T1u": 1,
+      "T2u": 1
+    },
+    "total_dim": 12
+  },
+  "summary": {
+    "plaq_decomp": {
+      "A1g": 1,
+      "A2g": 0,
+      "Eg": 1,
+      "T1g": 1,
+      "T2g": 2,
+      "A1u": 0,
+      "A2u": 1,
+      "Eu": 1,
+      "T1u": 2,
+      "T2u": 1
+    },
+    "link_decomp": {
+      "A1g": 1,
+      "A2g": 0,
+      "Eg": 1,
+      "T1g": 0,
+      "T2g": 1,
+      "A1u": 0,
+      "A2u": 0,
+      "Eu": 0,
+      "T1u": 1,
+      "T2u": 1
+    },
+    "oh_is_finite": true,
+    "sm_is_continuous": true,
+    "representation_match_possible": true
+  }
+}
