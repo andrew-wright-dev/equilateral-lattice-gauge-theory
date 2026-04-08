@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "date": "2026-04-07T18:16:20.198704",
+    "description": "Definitive electron mass from FCC lattice"
+  },
+  "parameters": {
+    "g_sq": 0.09138522593601257,
+    "beta": 21.88537566674496,
+    "R_T1u": 1.0646,
+    "m_e_expt": 0.51099895
+  },
+  "results_by_N": {
+    "6": {
+      "N": 6,
+      "N_links": 5184,
+      "S_mono": 108.78632506859404,
+      "Q_mono": 1.0,
+      "lambda_neg": -30.127856653292213,
+      "n_neg": 1,
+      "n_zero_mono": 866,
+      "n_zero_vac": 866,
+      "log_R": 3.044475515602244,
+      "det_ratio": 20.999014658572573,
+      "m_textbook_planck": 7.760510757876394e-23,
+      "m_final_planck": 4.1309198764176043e-23,
+      "m_final_mev": 0.5043853169105894,
+      "ratio_to_me": 0.9870574428980519
+    },
+    "8": {
+      "N": 8,
+      "N_links": 12288,
+      "S_mono": 108.73788746498221,
+      "Q_mono": 1.0,
+      "lambda_neg": -30.123605013274286,
+      "n_neg": 1,
+      "n_zero_mono": 2050,
+      "n_zero_vac": 2050,
+      "log_R": 3.042797880982107,
+      "det_ratio": 20.96381551849613,
+      "m_textbook_planck": 7.95075548053206e-23,
+      "m_final_planck": 4.2321871422872153e-23,
+      "m_final_mev": 0.5167500500732689,
+      "ratio_to_me": 1.011254622095151
+    }
+  },
+  "definitive": {
+    "m_mev": 0.5167500500732689,
+    "m_err_mev": 0.012552662308743683,
+    "ratio_to_expt": 1.011254622095151,
+    "discrepancy_pct": 1.125462209515099
+  }
+}

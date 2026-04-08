@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "date": "2026-04-03T21:07:51.919714"
+  },
+  "observation": {
+    "ratio_measured": 1836.15267,
+    "ratio_6pi5": 1836.1181087116884,
+    "error_ppm": 18.82266593418897
+  },
+  "closed_walks": [
+    {
+      "n": 1,
+      "walks": 0.0,
+      "trace": 0.0
+    },
+    {
+      "n": 2,
+      "walks": 12.0,
+      "trace": 48000.0
+    },
+    {
+      "n": 3,
+      "walks": 48.0,
+      "trace": 192000.0
+    },
+    {
+      "n": 4,
+      "walks": 540.0,
+      "trace": 2160000.0
+    },
+    {
+      "n": 5,
+      "walks": 4320.0,
+      "trace": 17280000.0
+    },
+    {
+      "n": 6,
+      "walks": 42240.0,
+      "trace": 168960000.0
+    }
+  ],
+  "decomposition": {
+    "6": "links per node / 2",
+    "pi^5": "5 interaction vertices (speculative)"
+  },
+  "status": "numerical_observation_not_derived"
+}

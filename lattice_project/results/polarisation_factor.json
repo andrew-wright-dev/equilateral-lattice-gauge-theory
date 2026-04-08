@@ -1,0 +1,13 @@
+{
+  "metadata": {
+    "date": "2026-04-03T09:15:23.098774"
+  },
+  "scalar_prediction": 8.936807e-10,
+  "observed": 5.96e-10,
+  "ratio_without_factor": 1.4994642617449663,
+  "factor": 0.6666666666666666,
+  "origin": "(d-1)/d for d=3: transverse gauge projection",
+  "corrected_prediction": 5.957866467484499e-10,
+  "ratio_with_factor": 0.9996420247457214,
+  "error_pct": 0.035797525427860855
+}

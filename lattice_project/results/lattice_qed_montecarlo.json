@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "date": "2026-04-01T18:51:14.218813",
+    "test_type": "lattice_qed_montecarlo",
+    "beta": 5.0
+  },
+  "results": {
+    "FCC": {
+      "nodes": 2048,
+      "links": 12288,
+      "plaquettes": 16384,
+      "plaq_size": 3,
+      "avg_plaq": 0.926032,
+      "std_plaq": 0.002475,
+      "acceptance": 0.542,
+      "g_sq": 0.147936,
+      "alpha": 0.011772,
+      "one_over_alpha": 84.94,
+      "m_uncharged": 0.780361,
+      "m_charged": 2.213688,
+      "mass_shift": 1.433327,
+      "elapsed": 1007
+    },
+    "Cubic": {
+      "nodes": 1000,
+      "links": 3000,
+      "plaquettes": 3000,
+      "plaq_size": 4,
+      "avg_plaq": 0.93087,
+      "std_plaq": 0.002166,
+      "acceptance": 0.541,
+      "g_sq": 0.138259,
+      "alpha": 0.011002,
+      "one_over_alpha": 90.89,
+      "m_uncharged": 0.618034,
+      "m_charged": 1.485379,
+      "mass_shift": 0.867345,
+      "elapsed": 308
+    }
+  }
+}

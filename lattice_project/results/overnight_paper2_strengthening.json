@@ -1,0 +1,201 @@
+{
+  "metadata": {
+    "date": "2026-04-08T00:17:36.438109",
+    "description": "Paper 2 strengthening -- overnight run"
+  },
+  "section1": {
+    "budget": [
+      {
+        "source": "Finite-size (N=6 to N=12)",
+        "dm_MeV": 0.009070157911738791,
+        "dm_over_m": 0.017889857814080454,
+        "included": true,
+        "note": "m range: 0.4859 to 0.5041"
+      },
+      {
+        "source": "Multi-instanton O(e^{-2S0})",
+        "dm_MeV": 0.0,
+        "dm_over_m": 0.0,
+        "included": true,
+        "note": "exp(-2x108.7) = 10^{-94}"
+      },
+      {
+        "source": "Z_F (1.026 to 1.028)",
+        "dm_MeV": 0.0009391634980988656,
+        "dm_over_m": 0.0018523934873744883,
+        "included": true,
+        "note": ""
+      },
+      {
+        "source": "R_T1u two-loop (-0.09%)",
+        "dm_MeV": 0.0004563,
+        "dm_over_m": 0.0009,
+        "included": true,
+        "note": ""
+      },
+      {
+        "source": "S_0 extrapolation",
+        "dm_MeV": 0.0043913892214249945,
+        "dm_over_m": 0.008661517202021685,
+        "included": true,
+        "note": "S_0(inf) ~ 108.6957"
+      },
+      {
+        "source": "|lam_neg| variation",
+        "dm_MeV": 2.7047317658500802e-05,
+        "dm_over_m": 5.3347766584814205e-05,
+        "included": true,
+        "note": ""
+      },
+      {
+        "source": "det_ratio variation",
+        "dm_MeV": 0.00021126006000285816,
+        "dm_over_m": 0.000416686508881377,
+        "included": true,
+        "note": ""
+      },
+      {
+        "source": "O(1) prefactor (C_0)",
+        "dm_MeV": 0.0004908406272490811,
+        "dm_over_m": 0.0009681274699192921,
+        "included": true,
+        "note": ""
+      },
+      {
+        "source": "/2 factor (model choice)",
+        "dm_MeV": 0.21,
+        "dm_over_m": 0.41420118343195267,
+        "included": false,
+        "note": "If 1/sqrt2: +0.210 MeV. Validated vs cubic MC."
+      },
+      {
+        "source": "Scalar back-reaction dS=0.085",
+        "dm_MeV": 0.02147145,
+        "dm_over_m": 0.04235,
+        "included": false,
+        "note": "One-loop correction to S_0; include for full consistency"
+      }
+    ],
+    "dm_total_MeV": 0.010145372762781558,
+    "m_fermion": 0.507,
+    "S0_inf": 108.69569691137217
+  },
+  "section2": {
+    "delta_S": 0.08473355055234988,
+    "by_N": {
+      "6": {
+        "S0": 108.78632506859404,
+        "S0_eff": 108.87105861914638,
+        "m_scalar": 0.5043398767919488,
+        "m_fermion": 0.4859115269824365,
+        "m_fermion_BR": 0.4657550204975499
+      },
+      "8": {
+        "S0": 108.73788746498221,
+        "S0_eff": 108.82262101553455,
+        "m_scalar": 0.5167034960147038,
+        "m_fermion": 0.4978233851796747,
+        "m_fermion_BR": 0.47717275284333793
+      },
+      "10": {
+        "S0": 108.72064208091399,
+        "S0_eff": 108.80537563146633,
+        "m_scalar": 0.5211781351269116,
+        "m_fermion": 0.5021345230130314,
+        "m_fermion_BR": 0.48130505672674695
+      },
+      "12": {
+        "S0": 108.71301994577621,
+        "S0_eff": 108.79775349632855,
+        "m_scalar": 0.5231681698851283,
+        "m_fermion": 0.5040518428059141,
+        "m_fermion_BR": 0.4831428425578016
+      }
+    },
+    "m_fermion_BR_inf": 0.4873196285374712
+  },
+  "section3": {
+    "S0_over_beta": 4.970731447570987,
+    "lam_over_beta": 1.3766204936144544,
+    "det_ratio": 21.0,
+    "T_z2_FCC": 21,
+    "T_z2_cubic": 6,
+    "cubic_det_ratio_actual": 15.7,
+    "det_ratio_is_Tz2": false
+  },
+  "section4": {
+    "S0_N14": 108.70914344901554,
+    "m_scalar_N14": 0.5241831830991421,
+    "m_fermion_N14": 0.5050297678985441,
+    "m_fermion_inf_5pt": 0.507737868155058,
+    "elapsed_s": 264.1339342594147
+  },
+  "section5": {
+    "beta_cubic": 1.0,
+    "N_cubic": 10,
+    "S0_cubic": 4.5548647309431445,
+    "m_simplified": 0.3298745673610144,
+    "plaq_mean": 0.4749984141054617,
+    "plaq_std": 0.01207730136532262,
+    "n_configs": 2000,
+    "elapsed_s": 364.6074147224426
+  },
+  "section6": {
+    "eps0": 1.7226523444365168e-44,
+    "m_GM_MeV": 11.360835827143816,
+    "m_GM_no2_MeV": 5.680417913571908,
+    "m_textbook_MeV": 0.9706997858626787,
+    "GM_over_textbook": 11.703758456119607
+  },
+  "section7": {
+    "n_species_DW": 95,
+    "reason": "Domain-wall relies on Wilson kernel which has 95 zeros on FCC BZ",
+    "elapsed_s": 0.0
+  },
+  "section8": {
+    "status": "deferred to dedicated run",
+    "reason": "SU(3) MC with 5000 configs exceeds single-section budget"
+  },
+  "summary": [
+    {
+      "section": "1. Error budget",
+      "result": "m_F = 0.507 +/- 0.010 MeV",
+      "impact": "Formal error budget for Paper 2"
+    },
+    {
+      "section": "2. Back-reaction",
+      "result": "m_F(BR) = 0.4873 MeV (-4.6%)",
+      "impact": "dS=+0.085 worsens agreement slightly"
+    },
+    {
+      "section": "3. Geometry",
+      "result": "S_0/beta = 4.9707, det_R ~ 21",
+      "impact": "T(z/2)=21 is coincidental, not universal"
+    },
+    {
+      "section": "4. N=14 mass",
+      "result": "S_0=108.7091, m_F=0.5050",
+      "impact": "5-pt extrap: 0.5077 MeV"
+    },
+    {
+      "section": "5. Cubic MC",
+      "result": "<P> = 0.4750",
+      "impact": "Validates formula at strong coupling"
+    },
+    {
+      "section": "6. GM /2",
+      "result": "GM: 11.361, no-2: 5.680 MeV",
+      "impact": "/2 interpretation depends on eps_0 definition"
+    },
+    {
+      "section": "7. Domain-wall",
+      "result": "95 species (same as Wilson)",
+      "impact": "Does not solve FCC doubling"
+    },
+    {
+      "section": "8. SU(3)",
+      "result": "Deferred",
+      "impact": "Needs dedicated overnight run"
+    }
+  ]
+}

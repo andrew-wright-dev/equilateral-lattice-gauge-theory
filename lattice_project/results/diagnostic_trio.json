@@ -1,0 +1,69 @@
+{
+  "metadata": {
+    "date": "2026-04-07T23:40:42.537799"
+  },
+  "diagnostic1": {
+    "theories": {
+      "Complex, both species": {
+        "N_DOF": 2,
+        "N_charge": 2,
+        "alpha_inv": 137.02586947278846,
+        "m_MeV": 0.9475583635367076,
+        "ratio": 1.0
+      },
+      "Real, both species": {
+        "N_DOF": 1,
+        "N_charge": 2,
+        "alpha_inv": 137.267870152093,
+        "m_MeV": 0.9475583635367076,
+        "ratio": 1.0
+      },
+      "Complex, single spec": {
+        "N_DOF": 2,
+        "N_charge": 1,
+        "alpha_inv": 137.02586947278846,
+        "m_MeV": 0.6700249444268338,
+        "ratio": 0.7071067811865476
+      },
+      "Real, single species": {
+        "N_DOF": 1,
+        "N_charge": 1,
+        "alpha_inv": 137.267870152093,
+        "m_MeV": 0.6700249444268338,
+        "ratio": 0.7071067811865476
+      }
+    },
+    "squaring_hypothesis": "REJECTED",
+    "reason": "Single-species Debye gives 1/sqrt(2). DOF counting affects alpha not m_textbook. No second 1/sqrt(2) factor exists."
+  },
+  "diagnostic2": {
+    "lattice_spacing": "a = L_Planck (conventional cell edge)",
+    "no_extra_sqrt2": true,
+    "M_Planck_simple": 1.221e+19,
+    "M_Planck_precise": 1.22089e+19,
+    "mass_simple_MeV": 0.5043853169105894,
+    "mass_precise_MeV": 0.5043398767919488,
+    "conclusion": "CORRECT \u2014 no error in unit conversion"
+  },
+  "diagnostic3": {
+    "m_textbook_MeV": 0.9475583635367076,
+    "m_GM_MeV": 1.677419806290939,
+    "ratio_GM_over_textbook": 1.7702548685550776,
+    "sqrt_pi": 1.7724538509055159,
+    "K_GM": 0.5741903088944411,
+    "K_correct": 0.18277045187202515,
+    "K_ratio": 3.1415926535897936,
+    "m_corrected_MeV": 0.9463827819460428,
+    "source_of_discrepancy": "The Debye coefficient in the GM formula is 4*pi/beta (continuum), but the correct FCC lattice coefficient is 2*g^2. These differ by exactly pi (since beta*g^2 = 2), giving sqrt(pi) in the mass. The textbook Polyakov formula already uses the correct coefficient.",
+    "correct_formula": "textbook: m = (8/pi^2)(2pi*beta)^(3/4) exp(-S0/2)"
+  },
+  "summary": {
+    "squaring_hypothesis": "REJECTED",
+    "unit_conversion": "CORRECT",
+    "formula_discrepancy": "RESOLVED \u2014 textbook is correct, GM has pi error in Debye coeff",
+    "m_textbook_MeV": 0.9475583635367076,
+    "m_scalar_MeV": 0.5043853169105894,
+    "m_fermion_MeV": 0.4859553067398005,
+    "m_electron_MeV": 0.51099895
+  }
+}

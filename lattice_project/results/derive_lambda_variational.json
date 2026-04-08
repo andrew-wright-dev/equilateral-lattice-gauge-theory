@@ -1,0 +1,40 @@
+{
+  "metadata": {
+    "date": "2026-04-07T16:53:16.743120",
+    "description": "Variational derivation of lambda = -pi^2",
+    "g_sq": 0.09138522593601257,
+    "target": -9.869604401089358
+  },
+  "part1_effective_action": {
+    "extremum_at_target": false,
+    "S_monotonic": true
+  },
+  "part2_entropy": {
+    "maximum_at_target": false
+  },
+  "part6_universality": {
+    "lambda_pi2_only_for_z12": true,
+    "formula": "lambda = -(z/2)^3/2 * g^2 = -z^2*pi^2/144",
+    "z12_gives_pi2": true
+  },
+  "part7_status": {
+    "status": "conditional theorem",
+    "axiom_1": "g^2 = pi^2/108 (equilateral bond angle)",
+    "axiom_2": "lambda/g^2 = -108 = -(z/2)^3/2 (FCC geometric constant)",
+    "conclusion": "lambda = -pi^2",
+    "n_free_parameters": 1,
+    "note": "The ratio lambda/g^2 = -108 is geometric but not derived from a variational principle."
+  },
+  "decompositions_of_108": {
+    "(z/2)^3 / 2": 108,
+    "z^3 / (2^4)": 108,
+    "z * (z-3)": 108,
+    "4 * 27": 108,
+    "12 * 9": 108,
+    "6^3 / 2": 108,
+    "2 * C2_weighted": 108,
+    "z * P_action + z": 108,
+    "z * (P_action + 1)": 108,
+    "P_action + 1": 9
+  }
+}

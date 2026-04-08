@@ -1,0 +1,229 @@
+{
+  "metadata": {
+    "date": "2026-03-31T15:56:09.768800",
+    "test_type": "boosted_soliton",
+    "c_lattice": 0.151
+  },
+  "results": [
+    {
+      "status": "ok",
+      "label": "boost_dx=0.05",
+      "delta_x": 0.05,
+      "lam": -6.875,
+      "mu": 0.005,
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "survival": 0.7370447963329951,
+      "speed": 0.003921489533457411,
+      "final_width": 12.234544054503624,
+      "is_soliton": false,
+      "total_displacement": 1.1919981239583564,
+      "initial_v": 10.0,
+      "final_energy": 152956.6279460582,
+      "time_seconds": 2041.8
+    },
+    {
+      "status": "ok",
+      "label": "boost_dx=0.02",
+      "delta_x": 0.02,
+      "lam": -6.875,
+      "mu": 0.005,
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "survival": 0.7472703646703527,
+      "speed": 0.004086734925665503,
+      "final_width": 9.575786970841797,
+      "is_soliton": false,
+      "total_displacement": 1.1323612765085969,
+      "initial_v": 4.0,
+      "final_energy": 129972.69128137367,
+      "time_seconds": 2059.1
+    },
+    {
+      "status": "ok",
+      "label": "boost_dx=0.01",
+      "delta_x": 0.01,
+      "lam": -6.875,
+      "mu": 0.005,
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "survival": 0.6982245736841081,
+      "speed": 0.0032470738972001706,
+      "final_width": 9.758058849744701,
+      "is_soliton": false,
+      "total_displacement": 1.0182541912944947,
+      "initial_v": 2.0,
+      "final_energy": 125755.08246049217,
+      "time_seconds": 2062.0
+    },
+    {
+      "status": "ok",
+      "label": "boost_dx=0.001",
+      "delta_x": 0.001,
+      "lam": -6.875,
+      "mu": 0.005,
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "survival": 0.750114035212784,
+      "speed": 0.005307065440469998,
+      "final_width": 8.628460082112742,
+      "is_soliton": true,
+      "total_displacement": 1.2671771570543164,
+      "initial_v": 0.2,
+      "final_energy": 122735.01309344388,
+      "time_seconds": 2066.7
+    },
+    {
+      "status": "ok",
+      "label": "boost_dx=0.005",
+      "delta_x": 0.005,
+      "lam": -6.875,
+      "mu": 0.005,
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "survival": 0.7397030199539182,
+      "speed": 0.004751996394135876,
+      "final_width": 9.119490955252713,
+      "is_soliton": false,
+      "total_displacement": 1.402958835755613,
+      "initial_v": 1.0,
+      "final_energy": 124289.0923310774,
+      "time_seconds": 2087.0
+    },
+    {
+      "status": "ok",
+      "label": "boost_dx=0.1",
+      "delta_x": 0.1,
+      "lam": -6.875,
+      "mu": 0.005,
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "survival": 0.7021182081277568,
+      "speed": 0.0047203787856358445,
+      "final_width": 14.696579074854956,
+      "is_soliton": false,
+      "total_displacement": 1.4306903305415446,
+      "initial_v": 20.0,
+      "final_energy": 229513.8481442695,
+      "time_seconds": 2006.4
+    },
+    {
+      "status": "ok",
+      "label": "boost_dx=0.2",
+      "delta_x": 0.2,
+      "lam": -6.875,
+      "mu": 0.005,
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "survival": 0.7756410287322936,
+      "speed": 0.0034481758828815855,
+      "final_width": 14.977350023923838,
+      "is_soliton": false,
+      "total_displacement": 0.9356706494857967,
+      "initial_v": 40.0,
+      "final_energy": 480552.1033455357,
+      "time_seconds": 2041.3
+    },
+    {
+      "status": "ok",
+      "label": "boost_dx=0.5",
+      "delta_x": 0.5,
+      "lam": -6.875,
+      "mu": 0.005,
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "survival": 1.2210857389868688,
+      "speed": 0.002170456231305252,
+      "final_width": 13.569517267314271,
+      "is_soliton": false,
+      "total_displacement": 0.6222304752574495,
+      "initial_v": 100.0,
+      "final_energy": 2120631.0312992292,
+      "time_seconds": 2051.9
+    },
+    {
+      "status": "ok",
+      "label": "LINEAR_dx=0.1",
+      "delta_x": 0.1,
+      "lam": 0.0,
+      "mu": 0.0,
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "survival": 1.8162784264354503,
+      "speed": 0.011597903519317072,
+      "final_width": 25.136431673686605,
+      "is_soliton": false,
+      "total_displacement": 4.245594400214285,
+      "initial_v": 20.0,
+      "final_energy": 121594.84921639653,
+      "time_seconds": 2115.1
+    },
+    {
+      "status": "ok",
+      "label": "boost_[110]_dx=0.1",
+      "delta_x": 0.1,
+      "lam": -6.875,
+      "mu": 0.005,
+      "direction": [
+        1,
+        1,
+        0
+      ],
+      "survival": 0.7202735984504034,
+      "speed": 0.005008973973537456,
+      "final_width": 14.926834701039065,
+      "is_soliton": false,
+      "total_displacement": 1.3619613263302033,
+      "initial_v": 20.0,
+      "final_energy": 227013.29738155738,
+      "time_seconds": 2141.7
+    },
+    {
+      "status": "ok",
+      "label": "boost_[111]_dx=0.1",
+      "delta_x": 0.1,
+      "lam": -6.875,
+      "mu": 0.005,
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "survival": 0.746611813088446,
+      "speed": 0.003734676783714697,
+      "final_width": 12.953209546179128,
+      "is_soliton": false,
+      "total_displacement": 1.0514597557887875,
+      "initial_v": 20.0,
+      "final_energy": 226230.95156651182,
+      "time_seconds": 2272.8
+    }
+  ]
+}

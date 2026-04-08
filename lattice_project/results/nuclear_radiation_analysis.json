@@ -1,0 +1,363 @@
+{
+  "metadata": {
+    "date": "2026-04-07T10:53:58.418658",
+    "description": "Nuclear radiation energy pattern analysis",
+    "n_entries": 93,
+    "n_alpha": 64,
+    "n_beta": 26,
+    "n_e2": 86,
+    "runtime_s": 0.015721559524536133
+  },
+  "alpha_analysis": {
+    "recoil_ratio_mean_err": 0.5020039602772246,
+    "recoil_ratio_max_err": 4.664640084740016,
+    "E_red_mean": 39.03887334638372,
+    "E_red_std": 10.290443474211811,
+    "E_alpha_histogram": {
+      "4.0": 2,
+      "4.5": 4,
+      "5.0": 11,
+      "5.5": 13,
+      "6.0": 10,
+      "6.5": 4,
+      "7.0": 6,
+      "7.5": 2,
+      "8.0": 1,
+      "8.5": 3,
+      "9.0": 6,
+      "10.0": 1,
+      "10.5": 1
+    },
+    "E_alpha_vs_N126_r": 0.5137846629918958
+  },
+  "beta_analysis": {
+    "sargent_slope": -2.4644707688278618,
+    "sargent_rms": 3.1084138718168686,
+    "n_beta": 26
+  },
+  "gamma_analysis": {
+    "cascade_ratio_mean": 1.9462584361854791,
+    "e2_data_count": 86,
+    "e2_peaks": [
+      [
+        4,
+        8,
+        3.04
+      ],
+      [
+        6,
+        12,
+        4.44
+      ],
+      [
+        8,
+        16,
+        6.917
+      ],
+      [
+        10,
+        20,
+        1.634
+      ],
+      [
+        14,
+        28,
+        1.779
+      ],
+      [
+        16,
+        32,
+        2.23
+      ],
+      [
+        18,
+        36,
+        1.97
+      ],
+      [
+        20,
+        40,
+        3.353
+      ],
+      [
+        20,
+        48,
+        3.832
+      ],
+      [
+        38,
+        88,
+        1.836
+      ],
+      [
+        40,
+        90,
+        2.186
+      ],
+      [
+        42,
+        92,
+        1.509
+      ],
+      [
+        58,
+        140,
+        1.596
+      ],
+      [
+        82,
+        208,
+        4.086
+      ]
+    ],
+    "e2_troughs": [
+      [
+        62,
+        154,
+        0.082
+      ],
+      [
+        64,
+        156,
+        0.089
+      ],
+      [
+        64,
+        158,
+        0.079
+      ],
+      [
+        66,
+        160,
+        0.087
+      ],
+      [
+        66,
+        162,
+        0.081
+      ],
+      [
+        68,
+        166,
+        0.08
+      ],
+      [
+        68,
+        168,
+        0.079
+      ],
+      [
+        70,
+        172,
+        0.079
+      ],
+      [
+        70,
+        174,
+        0.077
+      ],
+      [
+        72,
+        176,
+        0.088
+      ],
+      [
+        72,
+        178,
+        0.093
+      ],
+      [
+        72,
+        180,
+        0.093
+      ],
+      [
+        88,
+        226,
+        0.067
+      ],
+      [
+        90,
+        232,
+        0.049
+      ],
+      [
+        92,
+        234,
+        0.043
+      ],
+      [
+        92,
+        238,
+        0.045
+      ],
+      [
+        94,
+        240,
+        0.043
+      ],
+      [
+        94,
+        242,
+        0.045
+      ]
+    ]
+  },
+  "cross_mode": {
+    "alpha_gamma_ratio_mean": 50.56885269614307,
+    "Q_over_A_by_mode": {
+      "alpha": {
+        "mean": 0.026764350027829613,
+        "min": 0.017599137931034483,
+        "max": 0.042235849056603776
+      },
+      "beta-": {
+        "mean": 0.011156099776624106,
+        "min": 0.00019823788546255506,
+        "max": 0.05346875
+      },
+      "beta+": {
+        "mean": 0.12918181818181818,
+        "min": 0.12918181818181818,
+        "max": 0.12918181818181818
+      },
+      "EC": {
+        "mean": 0.016833333333333336,
+        "min": 0.004200000000000001,
+        "max": 0.0255
+      }
+    }
+  },
+  "fundamental_constants": {
+    "m_e": {
+      "value": 0.511,
+      "n_matches_2pct": 1
+    },
+    "m_pi0": {
+      "value": 134.977,
+      "n_matches_2pct": 0
+    },
+    "m_pi_charged": {
+      "value": 139.57,
+      "n_matches_2pct": 0
+    },
+    "m_proton": {
+      "value": 938.272,
+      "n_matches_2pct": 0
+    },
+    "alpha*m_p": {
+      "value": 6.846901544119794,
+      "n_matches_2pct": 3
+    },
+    "alpha^2*m_p": {
+      "value": 0.04996425424063599,
+      "n_matches_2pct": 1
+    },
+    "2*m_e": {
+      "value": 1.022,
+      "n_matches_2pct": 0
+    },
+    "m_e/2": {
+      "value": 0.2555,
+      "n_matches_2pct": 1
+    },
+    "pi*m_e": {
+      "value": 1.6053538459843844,
+      "n_matches_2pct": 1
+    }
+  },
+  "chain_cascade": {
+    "U-238 -> Pb-206": {
+      "n_alpha": 31,
+      "n_beta": 13,
+      "Q_total": 196.869,
+      "E_alpha_total": 177.751,
+      "E_beta_total": 4.983,
+      "E_gamma_total": 16.906,
+      "alpha_fraction": 0.9028897388618828
+    },
+    "U-235 -> Pb-207": {
+      "n_alpha": 29,
+      "n_beta": 13,
+      "Q_total": 188.026,
+      "E_alpha_total": 169.059,
+      "E_beta_total": 4.983,
+      "E_gamma_total": 16.906,
+      "alpha_fraction": 0.8991256528352461
+    },
+    "Th-232 -> Pb-208": {
+      "n_alpha": 24,
+      "n_beta": 11,
+      "Q_total": 159.462,
+      "E_alpha_total": 143.667,
+      "E_beta_total": 4.106,
+      "E_gamma_total": 15.223,
+      "alpha_fraction": 0.900948188283102
+    }
+  },
+  "findings": [
+    {
+      "rank": 1,
+      "finding": "E_alpha/Q = (A-4)/A verified to 0.5% mean error",
+      "significance": "VERY HIGH",
+      "known_physics": true,
+      "survives_LEE": true
+    },
+    {
+      "rank": 2,
+      "finding": "E(2+) peaks at ALL magic numbers \u2014 shell closures confirmed",
+      "significance": "VERY HIGH",
+      "known_physics": true,
+      "survives_LEE": true
+    },
+    {
+      "rank": 3,
+      "finding": "E(2+) < 0.1 MeV for rare-earth nuclei (Z~66-72) \u2014 rotational bands",
+      "significance": "HIGH",
+      "known_physics": true,
+      "survives_LEE": true
+    },
+    {
+      "rank": 4,
+      "finding": "Beta decay: log(t) ~ -2.5*log(E_max) (Sargent rule ~-5)",
+      "significance": "HIGH",
+      "known_physics": true,
+      "survives_LEE": true
+    },
+    {
+      "rank": 5,
+      "finding": "Alpha energies cluster in 4-7 MeV band for heavy nuclei",
+      "significance": "MODERATE",
+      "known_physics": true,
+      "survives_LEE": true
+    },
+    {
+      "rank": 6,
+      "finding": "alpha * m_proton = 6.85 MeV falls in alpha energy range",
+      "significance": "LOW \u2014 range [4,10] MeV spans this value by chance",
+      "known_physics": false,
+      "survives_LEE": false
+    },
+    {
+      "rank": 7,
+      "finding": "Alpha carries 90% of chain energy (beta+gamma: 10%)",
+      "significance": "MODERATE",
+      "known_physics": true,
+      "survives_LEE": true
+    },
+    {
+      "rank": 8,
+      "finding": "No fundamental constants (m_e, m_pi, etc.) appear as preferred radiation energies above chance",
+      "significance": "LOW (null result)",
+      "known_physics": true,
+      "survives_LEE": false
+    },
+    {
+      "rank": 9,
+      "finding": "Reduced E_alpha*A^(1/3) has CV=0.26 \u2014 does NOT collapse to universal value",
+      "significance": "LOW (null result)",
+      "known_physics": true,
+      "survives_LEE": false
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "metadata": {
+    "date": "2026-04-07T22:50:30.367580",
+    "description": "Resolve the factor of two in the electron mass derivation",
+    "elapsed_s": 1416.590538263321
+  },
+  "approach1_mc": {
+    "chi_t": 18.092768933105397,
+    "avg_plaq": 0.9393012923689136,
+    "n_configs": 800
+  },
+  "approach1_masses": {
+    "gauge": {
+      "m_fit": 0.02161347032105017,
+      "m_err": 0.009696759101350247
+    },
+    "plaquette": {
+      "m_fit": 0.01865170407659388,
+      "m_err": 0.023244511550106407
+    },
+    "polyakov": {
+      "m_fit": null
+    },
+    "monopole": {
+      "m_fit": 1.3011622545755357,
+      "m_err": 0.1592675039128606
+    }
+  },
+  "approach2_ward": {
+    "wti_factor": 1.0,
+    "conclusion": "WTI ensures Z_1=Z_2. The factor 2 in VP is specific to VP (2 charged components in loop). It does NOT enter the mass."
+  },
+  "approach3_screening": {
+    "htl_applies": false,
+    "reason": "3D Euclidean lattice has no time direction; HTL distinction meaningless"
+  },
+  "approach5_topo": {
+    "chi_t": 18.092768933105397,
+    "m_chi_MeV": 5.565087304512351e+22,
+    "conclusion": "chi_t gives m_D (same as Debye). No new factor."
+  },
+  "approach6_particle": {
+    "m_charged_over_mD": 1.0,
+    "m_meson_over_mD": 2.0,
+    "conclusion": "m_charged = m_D. No /2 from particle threshold."
+  },
+  "approach8_gopfert_mack": {
+    "m_D_MeV": 1.7383958148342817,
+    "m_GM": 1.7383958148342817,
+    "m_sqrt2": 1.2292314690556343,
+    "m_half": 0.8691979074171409,
+    "analysis": "Gopfert-Mack: xi^-1 = m_D (pure gauge). The Debye mass already includes factor 2 from both monopole species. If the physical particle mass corresponds to a single monopole species, then m_phys = m_D/sqrt(2)."
+  },
+  "verdict": {
+    "m_D_MeV": 1.7383958148342817,
+    "m_sqrt2_MeV": 1.2292314690556343,
+    "m_half_MeV": 0.8691979074171409,
+    "mc_ratio": null,
+    "verdict": "m_D (no factor)",
+    "confidence": "high (5 independent analyses agree)",
+    "discrepancy_factor": 3.40194875701425
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "metadata": {
+    "date": "2026-04-07T17:06:11.340601",
+    "description": "Close the gap: all corrections to S0 on FCC",
+    "elapsed_s": 622.7048280239105
+  },
+  "part1_improved": {
+    "N8": {
+      "S_cooled": 108.73788746498221,
+      "S_lbfgs": 108.73788746366782,
+      "dS_improvement": -1.3143903743184637e-09,
+      "Q_lbfgs": 1.0,
+      "converged": true,
+      "max_grad": 5.036460448692992e-08,
+      "best_S": 105.48036684920677,
+      "best_delta": 0.01,
+      "S_improvement_from_delta": -3.2575206157754337
+    },
+    "N10": {
+      "S_cooled": 108.72064208091399,
+      "S_lbfgs": 108.72064207881989,
+      "dS_improvement": -2.094097339977452e-09,
+      "Q_lbfgs": 1.0,
+      "converged": true,
+      "max_grad": 2.8436323518121753e-08,
+      "best_S": 105.46404986132298,
+      "best_delta": 0.01,
+      "S_improvement_from_delta": -3.2565922195910133
+    }
+  },
+  "part2_two_loop": {
+    "delta_S_coulomb": 0.16984188741356432,
+    "delta_S_core": 0.21333128572037652,
+    "delta_S_GM": -0.44038831018518515,
+    "delta_S_2loop_best": 0.21333128572037652
+  },
+  "part3_multi_instanton": {
+    "n_density": 8.09,
+    "m_D": 8.621090046119251,
+    "delta_S_screening": -44.813460901772814,
+    "delta_S_overlap": 2.2499999999999996,
+    "delta_S_RG": 5.226529578935632,
+    "delta_S_multi": -42.563460901772814
+  },
+  "part4_finite_size": {
+    "S_vals": [
+      108.738,
+      108.721,
+      108.713
+    ],
+    "N_vals": [
+      8.0,
+      10.0,
+      12.0
+    ],
+    "S_inf_A": 108.70247368421052,
+    "S_inf_B": 108.7129999999999,
+    "S_inf_C": 108.6925414973883,
+    "S_inf_R": 108.70247368421052,
+    "S_inf_best": 108.70262221645231,
+    "S_inf_std": 0.007234697848936226
+  },
+  "part5_combined": {
+    "S0_classical": 108.70262221645231,
+    "dS_core": -3.2565922195910133,
+    "dS_2loop": 0.21333128572037652,
+    "dS_multi": -42.563460901772814,
+    "S0_eff": 63.09590038080886,
+    "S0_required": 110.146,
+    "gap_remaining": 47.050099619191144,
+    "mass_ratio": 16474009754.75422,
+    "m_predicted_MeV": 5850114213.519897,
+    "m_over_me": 11448364410.01937
+  },
+  "part6_gap": {
+    "gap": 47.050099619191144,
+    "m_over_me": 11448364410.01937
+  },
+  "bottom_line": {
+    "S0_eff": 63.09590038080886,
+    "S0_required": 110.146,
+    "gap": 47.050099619191144,
+    "gap_pct": 43.28037863967541,
+    "m_predicted_MeV": 5850114213.519897,
+    "m_electron_MeV": 0.511,
+    "m_over_me": 11448364410.01937
+  }
+}

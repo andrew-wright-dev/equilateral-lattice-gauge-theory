@@ -1,0 +1,73 @@
+{
+  "metadata": {
+    "date": "2026-04-03T23:48:42.610295"
+  },
+  "step1": {
+    "casimirs": {
+      "A1g": 0,
+      "A2g": 12,
+      "Eg": 6,
+      "T1g": 2,
+      "T2g": 6,
+      "A1u": 0,
+      "A2u": 12,
+      "Eu": 6,
+      "T1u": 2,
+      "T2u": 6
+    },
+    "note": "C_2 = L(L+1) from angular momentum restriction to O_h"
+  },
+  "step2": {
+    "SU3_sector": {
+      "irreps": "T2g+T1u+Eg",
+      "dim": 8,
+      "C2_weighted": 4.5
+    },
+    "SU2_sector": {
+      "irreps": "T2u",
+      "dim": 3,
+      "C2": 6
+    },
+    "U1_sector": {
+      "irreps": "A1g",
+      "dim": 1,
+      "C2": 0
+    }
+  },
+  "step3": {
+    "Q_lepton": 1,
+    "Q_up": "2/3 = 1 - 1/dim(T)",
+    "Q_down": "1/3 = 1/dim(T)",
+    "charge_from_dim": true
+  },
+  "step4": {
+    "C_lepton": 6,
+    "C_quark": 20,
+    "C_colour_total": 14,
+    "C_weak": 6,
+    "ratio_colour_weak": 2.3333333333333335,
+    "C_colour_plus_weak": 20,
+    "equals_20": true
+  },
+  "step5": {
+    "cuboctahedron": {
+      "vertices": 12,
+      "edges": 24,
+      "tri_faces": 8,
+      "sq_faces": 6,
+      "total_faces": 14
+    },
+    "twenty_from_casimir": true,
+    "fourteen_from_cuboct": true
+  },
+  "step6": {
+    "gauge_group_match": true,
+    "dim_8_3_1": true,
+    "casimir_colour": 14,
+    "casimir_weak": 6,
+    "casimir_colour_plus_weak": 20,
+    "sd_ratio_is_20": true,
+    "cmu_is_2_times_C_weak": true,
+    "P_action_is_dim_SU3": true
+  }
+}

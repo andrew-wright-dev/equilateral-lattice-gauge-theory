@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "date": "2026-04-07T16:15:10.119798",
+    "description": "Polyakov mass gap: triangular plaquette derivation for FCC",
+    "elapsed_s": 3.1458795070648193
+  },
+  "part1_cubic": {
+    "W3": 0.5043755464521718,
+    "G_cubic_0": 0.08406259107536196,
+    "S0_cubic": 36.31503934455637,
+    "beta_cubic": 10.94268783337248,
+    "C_jersak": 7.5
+  },
+  "part2_fcc": {
+    "n_triangle_types": 8,
+    "link_plaq_counts": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "S0_FCC": 108.713,
+    "S_coulomb": 48.254,
+    "S_core": 60.458999999999996,
+    "n_zero_vac": 219,
+    "n_zero_mono": 177,
+    "log_det_ratio": 0.009798,
+    "det_ratio": 1.009846157556073,
+    "N_nodes": 2048,
+    "N_links": 12288,
+    "n_negative": 0,
+    "hessian_spectrum": {
+      "n_total": 393204,
+      "n_zero": 163835,
+      "n_positive": 229369,
+      "n_negative": 0,
+      "min_pos": 43.770751333489834,
+      "max_pos": 131.31225400046984
+    }
+  },
+  "part3_numerical": {
+    "method_direct": {
+      "S0": 108.713,
+      "g_sq": 0.09138522593601257,
+      "beta": 21.88537566674496,
+      "zmf": 71.9701517240677,
+      "det_ratio": 1.009846157556073,
+      "exp_S0": 6.117077585178741e-48,
+      "n_mono": 8.848181272431544e-46,
+      "m_D": 6.375289758416618e-23,
+      "m_MeV": 0.7783527513153266,
+      "m_over_me": 1.5231952080534765
+    },
+    "formula_A": {
+      "m_MeV": 0.9542830099048597,
+      "ratio": 1.867481428385244
+    },
+    "m_with_T1u": {
+      "m_MeV": 1.08051264,
+      "ratio": 2.11450614481409,
+      "R_T1u": 1.0326
+    }
+  },
+  "part4_difference": {
+    "dS0": -0.453400000000002,
+    "exp_ratio": 1.2544534754415961
+  },
+  "part5_sensitivity": {
+    "S0_for_electron": 110.14648278099845,
+    "dS0": 1.4334827809984596,
+    "dS0_pct": 1.3185937109623134,
+    "g2_for_electron": 0.0903470806226289,
+    "R_needed": 0.4883409785932722
+  },
+  "final_result": {
+    "m_textbook_MeV": 0.9542830099048597,
+    "m_with_T1u_MeV": 0.9853926360277581,
+    "m_over_me": 1.867481428385244,
+    "m_electron_MeV": 0.511,
+    "S0_FCC": 108.713,
+    "S0_cubic": 36.31503934455637
+  }
+}

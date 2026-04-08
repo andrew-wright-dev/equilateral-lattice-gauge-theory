@@ -1,0 +1,734 @@
+{
+  "metadata": {
+    "date": "2026-04-07T09:52:40.341891",
+    "description": "Nuclear stability analysis \u2014 FCC connections",
+    "n_nuclides": 292,
+    "n_stable": 253
+  },
+  "fcc_constants": {
+    "z_coord": {
+      "value": 12.0,
+      "description": "FCC coordination number"
+    },
+    "P_action": {
+      "value": 8.0,
+      "description": "Plaquettes per node (Wilson action)"
+    },
+    "Oh_order": {
+      "value": 48.0,
+      "description": "Order of O_h symmetry group"
+    },
+    "pi_over_3": {
+      "value": 1.0471975511965976,
+      "description": "pi/3 bond angle (rad)"
+    },
+    "g2": {
+      "value": 0.09138522593601257,
+      "description": "Lattice coupling g^2 = pi^2/108"
+    },
+    "inv_alpha_tree": {
+      "value": 137.50987083139756,
+      "description": "Tree-level 1/alpha = 432/pi"
+    },
+    "sublattice": {
+      "value": 4.0,
+      "description": "FCC sublattice count"
+    },
+    "plaq_total": {
+      "value": 24.0,
+      "description": "Total oriented plaquettes per node"
+    },
+    "sqrt2": {
+      "value": 1.4142135623730951,
+      "description": "NN distance ratio sqrt(2)"
+    },
+    "nn_dist": {
+      "value": 0.7071067811865475,
+      "description": "NN distance a/sqrt(2)"
+    },
+    "kissing_12": {
+      "value": 12.0,
+      "description": "Kissing number in 3D"
+    },
+    "tri_per_edge": {
+      "value": 2.0,
+      "description": "Triangles per edge on FCC"
+    },
+    "pi": {
+      "value": 3.141592653589793,
+      "description": "pi"
+    },
+    "pi2": {
+      "value": 9.869604401089358,
+      "description": "pi^2"
+    },
+    "2pi": {
+      "value": 6.283185307179586,
+      "description": "2*pi"
+    },
+    "432": {
+      "value": 432.0,
+      "description": "Numerator of tree-level coupling"
+    },
+    "108": {
+      "value": 108.0,
+      "description": "Denominator group: 108 = |O_h|/48 * 432/4..."
+    },
+    "3": {
+      "value": 3.0,
+      "description": "Triangle edge count / spatial dimension"
+    },
+    "6": {
+      "value": 6.0,
+      "description": "Half-coordination = pairs of opposite NNs"
+    }
+  },
+  "magic_numbers": [
+    2,
+    8,
+    20,
+    28,
+    50,
+    82,
+    126
+  ],
+  "magic_gaps": [
+    6,
+    12,
+    8,
+    22,
+    32,
+    44
+  ],
+  "ratios": {
+    "n_total": 292,
+    "n_stable": 253,
+    "NZ_min": 0.5,
+    "NZ_max": 1.55,
+    "NZ_mean": 1.3123931910870257,
+    "NZ_median": 1.3214285714285714,
+    "BA_max": {
+      "value": 8.795,
+      "Z": 28,
+      "A": 62
+    },
+    "neutron_spacing_counts": {
+      "1": 104,
+      "2": 67,
+      "3": 1,
+      "5": 1
+    }
+  },
+  "fcc_search": {
+    "nz_matches": {
+      "pi_over_3": [
+        {
+          "Z": 19,
+          "A": 39,
+          "N_over_Z": 1.05263,
+          "pct_err": 0.519
+        }
+      ],
+      "sqrt2": [
+        {
+          "Z": 51,
+          "A": 123,
+          "N_over_Z": 1.41176,
+          "pct_err": 0.173
+        },
+        {
+          "Z": 52,
+          "A": 125,
+          "N_over_Z": 1.40385,
+          "pct_err": 0.733
+        },
+        {
+          "Z": 52,
+          "A": 126,
+          "N_over_Z": 1.42308,
+          "pct_err": 0.627
+        },
+        {
+          "Z": 54,
+          "A": 130,
+          "N_over_Z": 1.40741,
+          "pct_err": 0.481
+        },
+        {
+          "Z": 54,
+          "A": 131,
+          "N_over_Z": 1.42593,
+          "pct_err": 0.828
+        },
+        {
+          "Z": 55,
+          "A": 133,
+          "N_over_Z": 1.41818,
+          "pct_err": 0.281
+        },
+        {
+          "Z": 56,
+          "A": 135,
+          "N_over_Z": 1.41071,
+          "pct_err": 0.247
+        },
+        {
+          "Z": 58,
+          "A": 140,
+          "N_over_Z": 1.41379,
+          "pct_err": 0.03
+        },
+        {
+          "Z": 60,
+          "A": 145,
+          "N_over_Z": 1.41667,
+          "pct_err": 0.173
+        },
+        {
+          "Z": 62,
+          "A": 149,
+          "N_over_Z": 1.40323,
+          "pct_err": 0.777
+        },
+        {
+          "Z": 62,
+          "A": 150,
+          "N_over_Z": 1.41935,
+          "pct_err": 0.364
+        },
+        {
+          "Z": 64,
+          "A": 154,
+          "N_over_Z": 1.40625,
+          "pct_err": 0.563
+        },
+        {
+          "Z": 64,
+          "A": 155,
+          "N_over_Z": 1.42188,
+          "pct_err": 0.542
+        },
+        {
+          "Z": 66,
+          "A": 160,
+          "N_over_Z": 1.42424,
+          "pct_err": 0.709
+        },
+        {
+          "Z": 68,
+          "A": 164,
+          "N_over_Z": 1.41176,
+          "pct_err": 0.173
+        },
+        {
+          "Z": 76,
+          "A": 184,
+          "N_over_Z": 1.42105,
+          "pct_err": 0.484
+        }
+      ]
+    },
+    "magic_fcc_relations": [
+      {
+        "magic": 2,
+        "fcc_const": "sublattice",
+        "fcc_val": 4.0,
+        "ratio": 0.5,
+        "target_ratio": 0.5,
+        "pct_err": 0.0
+      },
+      {
+        "magic": 2,
+        "fcc_const": "tri_per_edge",
+        "fcc_val": 2.0,
+        "ratio": 1.0,
+        "target_ratio": 1,
+        "pct_err": 0.0
+      },
+      {
+        "magic": 8,
+        "fcc_const": "P_action",
+        "fcc_val": 8.0,
+        "ratio": 1.0,
+        "target_ratio": 1,
+        "pct_err": 0.0
+      },
+      {
+        "magic": 8,
+        "fcc_const": "sublattice",
+        "fcc_val": 4.0,
+        "ratio": 2.0,
+        "target_ratio": 2,
+        "pct_err": 0.0
+      },
+      {
+        "magic": 8,
+        "fcc_const": "tri_per_edge",
+        "fcc_val": 2.0,
+        "ratio": 4.0,
+        "target_ratio": 4,
+        "pct_err": 0.0
+      },
+      {
+        "magic": 8,
+        "fcc_const": "pi",
+        "fcc_val": 3.141592653589793,
+        "ratio": 2.5464790894703255,
+        "target_ratio": 2.5,
+        "pct_err": 1.8591635788130212
+      },
+      {
+        "magic": 20,
+        "fcc_const": "P_action",
+        "fcc_val": 8.0,
+        "ratio": 2.5,
+        "target_ratio": 2.5,
+        "pct_err": 0.0
+      },
+      {
+        "magic": 20,
+        "fcc_const": "sublattice",
+        "fcc_val": 4.0,
+        "ratio": 5.0,
+        "target_ratio": 5,
+        "pct_err": 0.0
+      },
+      {
+        "magic": 20,
+        "fcc_const": "tri_per_edge",
+        "fcc_val": 2.0,
+        "ratio": 10.0,
+        "target_ratio": 10,
+        "pct_err": 0.0
+      },
+      {
+        "magic": 20,
+        "fcc_const": "pi2",
+        "fcc_val": 9.869604401089358,
+        "ratio": 2.0264236728467555,
+        "target_ratio": 2,
+        "pct_err": 1.3211836423377754
+      },
+      {
+        "magic": 28,
+        "fcc_const": "sublattice",
+        "fcc_val": 4.0,
+        "ratio": 7.0,
+        "target_ratio": 7,
+        "pct_err": 0.0
+      },
+      {
+        "magic": 50,
+        "fcc_const": "pi2",
+        "fcc_val": 9.869604401089358,
+        "ratio": 5.066059182116889,
+        "target_ratio": 5,
+        "pct_err": 1.3211836423377754
+      },
+      {
+        "magic": 50,
+        "fcc_const": "2pi",
+        "fcc_val": 6.283185307179586,
+        "ratio": 7.957747154594767,
+        "target_ratio": 8,
+        "pct_err": 0.5281605675654166
+      }
+    ],
+    "magic_gap_matches": [
+      {
+        "gap": 6,
+        "gap_idx": 0,
+        "from": 2,
+        "to": 8,
+        "fcc_const": "z_coord",
+        "fcc_val": 12.0,
+        "ratio": 0.5,
+        "target": 0.5
+      },
+      {
+        "gap": 6,
+        "gap_idx": 0,
+        "from": 2,
+        "to": 8,
+        "fcc_const": "sublattice",
+        "fcc_val": 4.0,
+        "ratio": 1.5,
+        "target": 1.5
+      },
+      {
+        "gap": 6,
+        "gap_idx": 0,
+        "from": 2,
+        "to": 8,
+        "fcc_const": "kissing_12",
+        "fcc_val": 12.0,
+        "ratio": 0.5,
+        "target": 0.5
+      },
+      {
+        "gap": 6,
+        "gap_idx": 0,
+        "from": 2,
+        "to": 8,
+        "fcc_const": "tri_per_edge",
+        "fcc_val": 2.0,
+        "ratio": 3.0,
+        "target": 3
+      },
+      {
+        "gap": 6,
+        "gap_idx": 0,
+        "from": 2,
+        "to": 8,
+        "fcc_const": "3",
+        "fcc_val": 3.0,
+        "ratio": 2.0,
+        "target": 2
+      },
+      {
+        "gap": 6,
+        "gap_idx": 0,
+        "from": 2,
+        "to": 8,
+        "fcc_const": "6",
+        "fcc_val": 6.0,
+        "ratio": 1.0,
+        "target": 1
+      },
+      {
+        "gap": 12,
+        "gap_idx": 1,
+        "from": 8,
+        "to": 20,
+        "fcc_const": "z_coord",
+        "fcc_val": 12.0,
+        "ratio": 1.0,
+        "target": 1
+      },
+      {
+        "gap": 12,
+        "gap_idx": 1,
+        "from": 8,
+        "to": 20,
+        "fcc_const": "P_action",
+        "fcc_val": 8.0,
+        "ratio": 1.5,
+        "target": 1.5
+      },
+      {
+        "gap": 12,
+        "gap_idx": 1,
+        "from": 8,
+        "to": 20,
+        "fcc_const": "sublattice",
+        "fcc_val": 4.0,
+        "ratio": 3.0,
+        "target": 3
+      },
+      {
+        "gap": 12,
+        "gap_idx": 1,
+        "from": 8,
+        "to": 20,
+        "fcc_const": "plaq_total",
+        "fcc_val": 24.0,
+        "ratio": 0.5,
+        "target": 0.5
+      },
+      {
+        "gap": 12,
+        "gap_idx": 1,
+        "from": 8,
+        "to": 20,
+        "fcc_const": "kissing_12",
+        "fcc_val": 12.0,
+        "ratio": 1.0,
+        "target": 1
+      },
+      {
+        "gap": 12,
+        "gap_idx": 1,
+        "from": 8,
+        "to": 20,
+        "fcc_const": "tri_per_edge",
+        "fcc_val": 2.0,
+        "ratio": 6.0,
+        "target": 6
+      },
+      {
+        "gap": 12,
+        "gap_idx": 1,
+        "from": 8,
+        "to": 20,
+        "fcc_const": "3",
+        "fcc_val": 3.0,
+        "ratio": 4.0,
+        "target": 4
+      },
+      {
+        "gap": 12,
+        "gap_idx": 1,
+        "from": 8,
+        "to": 20,
+        "fcc_const": "6",
+        "fcc_val": 6.0,
+        "ratio": 2.0,
+        "target": 2
+      },
+      {
+        "gap": 8,
+        "gap_idx": 2,
+        "from": 20,
+        "to": 28,
+        "fcc_const": "P_action",
+        "fcc_val": 8.0,
+        "ratio": 1.0,
+        "target": 1
+      },
+      {
+        "gap": 8,
+        "gap_idx": 2,
+        "from": 20,
+        "to": 28,
+        "fcc_const": "sublattice",
+        "fcc_val": 4.0,
+        "ratio": 2.0,
+        "target": 2
+      },
+      {
+        "gap": 8,
+        "gap_idx": 2,
+        "from": 20,
+        "to": 28,
+        "fcc_const": "tri_per_edge",
+        "fcc_val": 2.0,
+        "ratio": 4.0,
+        "target": 4
+      },
+      {
+        "gap": 8,
+        "gap_idx": 2,
+        "from": 20,
+        "to": 28,
+        "fcc_const": "pi",
+        "fcc_val": 3.141592653589793,
+        "ratio": 2.5464790894703255,
+        "target": 2.5
+      },
+      {
+        "gap": 32,
+        "gap_idx": 4,
+        "from": 50,
+        "to": 82,
+        "fcc_const": "P_action",
+        "fcc_val": 8.0,
+        "ratio": 4.0,
+        "target": 4
+      },
+      {
+        "gap": 32,
+        "gap_idx": 4,
+        "from": 50,
+        "to": 82,
+        "fcc_const": "sublattice",
+        "fcc_val": 4.0,
+        "ratio": 8.0,
+        "target": 8
+      }
+    ],
+    "ba_max_fcc": [
+      {
+        "BA": 8.79,
+        "fcc_const": "g2",
+        "fcc_val": 0.09138522593601257,
+        "expression": "B/A = 302 * pi*g2",
+        "ratio": 96.1862260553441,
+        "multiplier": "pi*",
+        "int_part": 302,
+        "pct_err": 0.05892091125700375
+      },
+      {
+        "BA": 8.79,
+        "fcc_const": "g2",
+        "fcc_val": 0.09138522593601257,
+        "expression": "B/A = 604 * 2pi*g2",
+        "ratio": 96.1862260553441,
+        "multiplier": "2pi*",
+        "int_part": 604,
+        "pct_err": 0.05892091125700375
+      },
+      {
+        "BA": 8.79,
+        "fcc_const": "sqrt2",
+        "fcc_val": 1.4142135623730951,
+        "expression": "B/A = 39 * 2pi*sqrt2",
+        "ratio": 6.215468606629751,
+        "multiplier": "2pi*",
+        "int_part": 39,
+        "pct_err": 0.13574622156930433
+      },
+      {
+        "BA": 8.79,
+        "fcc_const": "nn_dist",
+        "fcc_val": 0.7071067811865475,
+        "expression": "B/A = 39 * pi*nn_dist",
+        "ratio": 12.430937213259506,
+        "multiplier": "pi*",
+        "int_part": 39,
+        "pct_err": 0.1357462215693408
+      },
+      {
+        "BA": 8.79,
+        "fcc_const": "nn_dist",
+        "fcc_val": 0.7071067811865475,
+        "expression": "B/A = 78 * 2pi*nn_dist",
+        "ratio": 12.430937213259506,
+        "multiplier": "2pi*",
+        "int_part": 78,
+        "pct_err": 0.1357462215693408
+      },
+      {
+        "BA": 8.79,
+        "fcc_const": "g2",
+        "fcc_val": 0.09138522593601257,
+        "expression": "B/A = 289 * *3g2",
+        "ratio": 96.1862260553441,
+        "multiplier": "*3",
+        "int_part": 289,
+        "pct_err": 0.15270651694384776
+      },
+      {
+        "expression": "pi^2/108 * 96",
+        "value": 8.772981689857207,
+        "pct_err": 0.1936098992353999
+      },
+      {
+        "BA": 8.79,
+        "fcc_const": "g2",
+        "fcc_val": 0.09138522593601257,
+        "expression": "B/A = 32 * /3g2",
+        "ratio": 96.1862260553441,
+        "multiplier": "/3",
+        "int_part": 32,
+        "pct_err": 0.19398547431674906
+      },
+      {
+        "BA": 8.79,
+        "fcc_const": "g2",
+        "fcc_val": 0.09138522593601257,
+        "expression": "B/A = 96 * g2",
+        "ratio": 96.1862260553441,
+        "multiplier": "",
+        "int_part": 96,
+        "pct_err": 0.19398547431676388
+      },
+      {
+        "BA": 8.79,
+        "fcc_const": "g2",
+        "fcc_val": 0.09138522593601257,
+        "expression": "B/A = 48 * /2g2",
+        "ratio": 96.1862260553441,
+        "multiplier": "/2",
+        "int_part": 48,
+        "pct_err": 0.19398547431676388
+      }
+    ],
+    "nz_heavy_mean": 1.4632745091886101
+  },
+  "stability_line": {
+    "bw_fit": {
+      "a": 2.411253092095666,
+      "b": -4.454336551727684,
+      "c": 7.295615142402276,
+      "rms": 2.084922119083925
+    },
+    "poly_fit": {
+      "a": 1.073658231731911,
+      "b": 0.005151367675571262,
+      "rms": 1.852901374081062
+    },
+    "coefficient_matches": [
+      {
+        "coeff": "BW_a",
+        "coeff_val": 2.411253092095666,
+        "fcc_const": "pi2",
+        "fcc_val": 9.869604401089358,
+        "ratio": 0.24431101735237978,
+        "target": 0.25,
+        "pct_err": 2.2755930590480866
+      },
+      {
+        "coeff": "Poly_a",
+        "coeff_val": 1.073658231731911,
+        "fcc_const": "pi_over_3",
+        "fcc_val": 1.0471975511965976,
+        "ratio": 1.0252680886286236,
+        "target": 1,
+        "pct_err": 2.526808862862362
+      },
+      {
+        "coeff": "Poly_a",
+        "coeff_val": 1.073658231731911,
+        "fcc_const": "nn_dist",
+        "fcc_val": 0.7071067811865475,
+        "ratio": 1.518382032668784,
+        "target": 1.5,
+        "pct_err": 1.2254688445856012
+      }
+    ],
+    "asymptotic_NZ": 2.411253092095666
+  },
+  "drip_lines": {
+    "neutron_drip_fit": {
+      "a": 2.3688709694880736,
+      "b": -3.912300257172289,
+      "c": 5.318617472364493,
+      "rms": 1.8494018379572257
+    },
+    "drip_to_stable_ratio": 1.040756074011483
+  },
+  "findings": [
+    {
+      "finding": "Dominant neutron spacing Delta_N = 2",
+      "detail": "67/173 = 38.7% of spacings",
+      "fcc_connection": "FCC has 2 triangles per edge",
+      "strength": "WEAK \u2014 Delta_N=2 follows from nuclear pairing, not geometry",
+      "coincidence_likely": true
+    },
+    {
+      "finding": "Magic gap 20-8 = 12 = FCC coordination",
+      "detail": "Gap between 2nd and 3rd magic numbers equals z=12",
+      "fcc_connection": "z = 12 is the FCC coordination number",
+      "strength": "WEAK \u2014 magic numbers arise from spin-orbit coupling",
+      "coincidence_likely": true
+    },
+    {
+      "finding": "Magic gap 28-20 = 8 = FCC plaquettes per node",
+      "detail": "Gap equals P_action = 8",
+      "fcc_connection": "Wilson action has 8 plaquettes per node on FCC",
+      "strength": "WEAK \u2014 number 8 is very common; explained by shell structure",
+      "coincidence_likely": true
+    },
+    {
+      "finding": "Max B/A = 8.790 MeV (Fe-56)",
+      "detail": "Best FCC expression: pi^2 - 1.08 = 8.7896 (err 0.00%)",
+      "fcc_connection": "pi^2 - 1.08",
+      "strength": "MODERATE",
+      "coincidence_likely": true
+    },
+    {
+      "finding": "Pb-208 N/Z = 126/82 = 1.53659",
+      "detail": "Heaviest doubly-magic stable nucleus",
+      "fcc_connection": "Compare sqrt(2)=1.41421 (err 8.7%), pi/2=1.57080 (err 2.2%)",
+      "strength": "WEAK",
+      "coincidence_likely": true
+    },
+    {
+      "finding": "Magic numbers 2,8,20 have FCC interpretations",
+      "detail": "2=edges/tri, 8=plaquettes, 20=8+12",
+      "fcc_connection": "P_action + z_coord = 20 (3rd magic)",
+      "strength": "WEAK \u2014 small numbers have many decompositions",
+      "coincidence_likely": true
+    }
+  ]
+}

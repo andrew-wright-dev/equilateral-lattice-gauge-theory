@@ -1,0 +1,1453 @@
+[2026-03-29 09:02:07] [PHASE 1] ============================================================
+[2026-03-29 09:02:07] [PHASE 1] 3D FCC LATTICE RESONANCE SIMULATION - PHASE 1
+[2026-03-29 09:02:07] [PHASE 1] ============================================================
+[2026-03-29 09:02:07] [PHASE 1] Date: 2026-03-29T09:02:07.367196
+[2026-03-29 09:02:07] [PHASE 1] Lattice: FCC, N=10, nodes=4000
+[2026-03-29 09:02:07] [PHASE 1] Timestep: dt=0.005, total_steps=65536, fft_n=16384
+[2026-03-29 09:02:07] [PHASE 1] Damping: 5e-05, Coupling: 1.0, Amplitude: 0.5
+[2026-03-29 09:02:07] [PHASE 1] Runs per parameter set: 3
+[2026-03-29 09:02:07] [PHASE 1] Sample nodes: 50
+[2026-03-29 09:02:07] [PHASE 1] RAM limit: 24.0 GB
+[2026-03-29 09:02:07] [PHASE 1] Estimated memory usage: 208 MB
+[2026-03-29 09:02:07] [PHASE 1] Building FCC lattice...
+[2026-03-29 09:02:07] [PHASE 1] FCC lattice: N=10, nodes=4000, box_size=10.0
+[2026-03-29 09:02:07] [PHASE 1] Neighbour counts: min=12, max=12, mean=12.0, all_12=4000/4000
+[2026-03-29 09:02:07] [PHASE 1] Lattice built in 0.0s (4000 nodes)
+[2026-03-29 09:02:07] [PHASE 1] Building sparse Laplacian matrix...
+[2026-03-29 09:02:07] [PHASE 1] Sparse Laplacian: shape=(4000, 4000), nnz=52000, density=0.003250
+[2026-03-29 09:02:07] [PHASE 1] Laplacian built in 0.0s
+[2026-03-29 09:02:07] [PHASE 1] Selected 50 sample nodes for recording
+[2026-03-29 09:02:07] [PHASE 1] 
+[2026-03-29 09:02:07] [PHASE 1] ============================================================
+[2026-03-29 09:02:07] [PHASE 1] LINEAR VALIDATION: lambda=0, mu=0 (expect integer ratios)
+[2026-03-29 09:02:07] [PHASE 1] ============================================================
+[2026-03-29 09:02:07] [PHASE 1]     Step 10000/49152 [transient]: max|u|=0.9786, energy=3630.0976
+[2026-03-29 09:02:08] [PHASE 1]     Step 20000/49152 [transient]: max|u|=0.7957, energy=2202.4507
+[2026-03-29 09:02:08] [PHASE 1]     Step 30000/49152 [transient]: max|u|=0.5673, energy=1334.9836
+[2026-03-29 09:02:09] [PHASE 1]     Step 40000/49152 [recording]: max|u|=0.4759, energy=809.7991
+[2026-03-29 09:02:09] [PHASE 1] Linear validation: 5 consistent peaks found
+[2026-03-29 09:02:09] [PHASE 1] Frequency ratios (should be near integers):
+[2026-03-29 09:02:09] [PHASE 1]   f=0.099754, ratio=1.000
+[2026-03-29 09:02:09] [PHASE 1]   f=0.139996, ratio=1.403
+[2026-03-29 09:02:09] [PHASE 1]   f=0.169823, ratio=1.702
+[2026-03-29 09:02:09] [PHASE 1]   f=0.237427, ratio=2.380
+[2026-03-29 09:02:09] [PHASE 1]   f=0.628458, ratio=6.300
+[2026-03-29 09:02:09] [PHASE 1]   0/4 ratios are near-integer (within 5%)
+[2026-03-29 09:02:09] [PHASE 1] Linear validation PASSED
+[2026-03-29 09:02:09] [PHASE 1] 
+[2026-03-29 09:02:09] [PHASE 1] Parameter scan: 6 lambda x 5 mu = 30 combinations, 90 total runs
+[2026-03-29 09:02:09] [PHASE 1] Lambda values: [-0.1, -0.5, -1.0, -2.0, -5.0, -10.0]
+[2026-03-29 09:02:09] [PHASE 1] Mu values: [0.01, 0.1, 0.5, 1.0, 2.0]
+[2026-03-29 09:02:09] [PHASE 1] 
+[2026-03-29 09:02:09] [PHASE 1] ============================================================
+[2026-03-29 09:02:09] [PHASE 1] [1/30] lam=-0.1, mu=0.01
+[2026-03-29 09:02:09] [PHASE 1] ============================================================
+[2026-03-29 09:02:09] [PHASE 1]   [lam=-0.1, mu=0.01] [RUN 1/3] seed=1042
+[2026-03-29 09:02:09] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.0572, energy=3689.4103
+[2026-03-29 09:02:10] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.7091, energy=2240.3424
+[2026-03-29 09:02:10] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.5975, energy=1358.8414
+[2026-03-29 09:02:11] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.5187, energy=823.9807
+[2026-03-29 09:02:11] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3339, energy=499.3153
+[2026-03-29 09:02:12] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3022, energy=302.9285
+[2026-03-29 09:02:12] [PHASE 1]   [lam=-0.1, mu=0.01] [RUN 1/3] completed in 2.8s
+[2026-03-29 09:02:12] [PHASE 1]   [lam=-0.1, mu=0.01] [RUN 1/3] raw peaks across 50 nodes: 622
+[2026-03-29 09:02:12] [PHASE 1]   [lam=-0.1, mu=0.01] [RUN 1/3] consistent peaks (>30% nodes): 3
+[2026-03-29 09:02:12] [PHASE 1]     f=0.099963, amp=1.29e-03, nodes=64%
+[2026-03-29 09:02:12] [PHASE 1]     f=0.140204, amp=1.42e-03, nodes=72%
+[2026-03-29 09:02:12] [PHASE 1]     f=0.633411, amp=9.14e-03, nodes=32%
+[2026-03-29 09:02:12] [PHASE 1]   [lam=-0.1, mu=0.01] [RUN 2/3] seed=1049
+[2026-03-29 09:02:12] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.0983, energy=3764.1209
+[2026-03-29 09:02:13] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.7642, energy=2285.2808
+[2026-03-29 09:02:13] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.5423, energy=1386.1767
+[2026-03-29 09:02:14] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.4847, energy=840.5109
+[2026-03-29 09:02:14] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3590, energy=509.4268
+[2026-03-29 09:02:14] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.2692, energy=308.9936
+[2026-03-29 09:02:15] [PHASE 1]   [lam=-0.1, mu=0.01] [RUN 2/3] completed in 2.9s
+[2026-03-29 09:02:15] [PHASE 1]   [lam=-0.1, mu=0.01] [RUN 2/3] raw peaks across 50 nodes: 598
+[2026-03-29 09:02:15] [PHASE 1]   [lam=-0.1, mu=0.01] [RUN 2/3] consistent peaks (>30% nodes): 3
+[2026-03-29 09:02:15] [PHASE 1]     f=0.100058, amp=1.30e-03, nodes=58%
+[2026-03-29 09:02:15] [PHASE 1]     f=0.140188, amp=1.58e-03, nodes=72%
+[2026-03-29 09:02:15] [PHASE 1]     f=0.630528, amp=1.23e-02, nodes=38%
+[2026-03-29 09:02:15] [PHASE 1]   [lam=-0.1, mu=0.01] [RUN 3/3] seed=1056
+[2026-03-29 09:02:15] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.0478, energy=3802.6312
+[2026-03-29 09:02:16] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.7809, energy=2309.6306
+[2026-03-29 09:02:16] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.6338, energy=1400.6902
+[2026-03-29 09:02:16] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.4420, energy=849.3467
+[2026-03-29 09:02:17] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3970, energy=514.8876
+[2026-03-29 09:02:17] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.2873, energy=312.2918
+[2026-03-29 09:02:18] [PHASE 1]   [lam=-0.1, mu=0.01] [RUN 3/3] completed in 2.8s
+[2026-03-29 09:02:18] [PHASE 1]   [lam=-0.1, mu=0.01] [RUN 3/3] raw peaks across 50 nodes: 606
+[2026-03-29 09:02:18] [PHASE 1]   [lam=-0.1, mu=0.01] [RUN 3/3] consistent peaks (>30% nodes): 3
+[2026-03-29 09:02:18] [PHASE 1]     f=0.099985, amp=1.29e-03, nodes=72%
+[2026-03-29 09:02:18] [PHASE 1]     f=0.140181, amp=9.55e-04, nodes=50%
+[2026-03-29 09:02:18] [PHASE 1]     f=0.631169, amp=1.32e-02, nodes=40%
+[2026-03-29 09:02:18] [PHASE 1]   Stable modes (>=2/3 runs): 3
+[2026-03-29 09:02:18] [PHASE 1]     f=0.100002, amp=1.30e-03, consistency=0.65
+[2026-03-29 09:02:18] [PHASE 1]     f=0.140191, amp=1.32e-03, consistency=0.65
+[2026-03-29 09:02:18] [PHASE 1]     f=0.631702, amp=1.15e-02, consistency=0.37
+[2026-03-29 09:02:18] [PHASE 1]   Ratio matches (within 10%): 0, score=0.00
+[2026-03-29 09:02:18] [PHASE 1]   No Koide matches found
+[2026-03-29 09:02:18] [PHASE 1] 
+[2026-03-29 09:02:18] [PHASE 1] ============================================================
+[2026-03-29 09:02:18] [PHASE 1] [2/30] lam=-0.1, mu=0.1
+[2026-03-29 09:02:18] [PHASE 1] ============================================================
+[2026-03-29 09:02:18] [PHASE 1]   [lam=-0.1, mu=0.1] [RUN 1/3] seed=2042
+[2026-03-29 09:02:18] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.1456, energy=3535.4414
+[2026-03-29 09:02:18] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.7967, energy=2146.0146
+[2026-03-29 09:02:19] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.5438, energy=1301.1144
+[2026-03-29 09:02:19] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.5056, energy=789.1404
+[2026-03-29 09:02:20] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3832, energy=478.2522
+[2026-03-29 09:02:20] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.2794, energy=290.1367
+[2026-03-29 09:02:20] [PHASE 1]   [lam=-0.1, mu=0.1] [RUN 1/3] completed in 2.8s
+[2026-03-29 09:02:20] [PHASE 1]   [lam=-0.1, mu=0.1] [RUN 1/3] raw peaks across 50 nodes: 596
+[2026-03-29 09:02:20] [PHASE 1]   [lam=-0.1, mu=0.1] [RUN 1/3] consistent peaks (>30% nodes): 4
+[2026-03-29 09:02:20] [PHASE 1]     f=0.100011, amp=1.64e-03, nodes=72%
+[2026-03-29 09:02:20] [PHASE 1]     f=0.140147, amp=1.30e-03, nodes=62%
+[2026-03-29 09:02:20] [PHASE 1]     f=0.381902, amp=4.97e-03, nodes=30%
+[2026-03-29 09:02:20] [PHASE 1]     f=0.628747, amp=1.52e-02, nodes=34%
+[2026-03-29 09:02:20] [PHASE 1]   [lam=-0.1, mu=0.1] [RUN 2/3] seed=2049
+[2026-03-29 09:02:21] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.0983, energy=3615.9053
+[2026-03-29 09:02:21] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.7632, energy=2194.3461
+[2026-03-29 09:02:22] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.5934, energy=1330.8724
+[2026-03-29 09:02:22] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.5551, energy=807.1146
+[2026-03-29 09:02:23] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3420, energy=489.3679
+[2026-03-29 09:02:23] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.2800, energy=296.7794
+[2026-03-29 09:02:23] [PHASE 1]   [lam=-0.1, mu=0.1] [RUN 2/3] completed in 2.8s
+[2026-03-29 09:02:23] [PHASE 1]   [lam=-0.1, mu=0.1] [RUN 2/3] raw peaks across 50 nodes: 596
+[2026-03-29 09:02:23] [PHASE 1]   [lam=-0.1, mu=0.1] [RUN 2/3] consistent peaks (>30% nodes): 3
+[2026-03-29 09:02:23] [PHASE 1]     f=0.140119, amp=1.45e-03, nodes=64%
+[2026-03-29 09:02:23] [PHASE 1]     f=0.348379, amp=4.95e-03, nodes=30%
+[2026-03-29 09:02:23] [PHASE 1]     f=0.527939, amp=8.92e-03, nodes=30%
+[2026-03-29 09:02:23] [PHASE 1]   [lam=-0.1, mu=0.1] [RUN 3/3] seed=2056
+[2026-03-29 09:02:24] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.1940, energy=3725.5436
+[2026-03-29 09:02:24] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.6944, energy=2261.5410
+[2026-03-29 09:02:25] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.5670, energy=1370.9878
+[2026-03-29 09:02:25] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.4787, energy=831.5677
+[2026-03-29 09:02:25] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3943, energy=504.1073
+[2026-03-29 09:02:26] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3094, energy=305.8023
+[2026-03-29 09:02:26] [PHASE 1]   [lam=-0.1, mu=0.1] [RUN 3/3] completed in 2.9s
+[2026-03-29 09:02:26] [PHASE 1]   [lam=-0.1, mu=0.1] [RUN 3/3] raw peaks across 50 nodes: 593
+[2026-03-29 09:02:26] [PHASE 1]   [lam=-0.1, mu=0.1] [RUN 3/3] consistent peaks (>30% nodes): 3
+[2026-03-29 09:02:26] [PHASE 1]     f=0.099850, amp=1.03e-03, nodes=52%
+[2026-03-29 09:02:26] [PHASE 1]     f=0.140258, amp=1.05e-03, nodes=66%
+[2026-03-29 09:02:26] [PHASE 1]     f=0.628326, amp=1.15e-02, nodes=34%
+[2026-03-29 09:02:26] [PHASE 1]   Stable modes (>=2/3 runs): 3
+[2026-03-29 09:02:26] [PHASE 1]     f=0.099931, amp=1.34e-03, consistency=0.62
+[2026-03-29 09:02:26] [PHASE 1]     f=0.140175, amp=1.27e-03, consistency=0.64
+[2026-03-29 09:02:26] [PHASE 1]     f=0.628536, amp=1.33e-02, consistency=0.34
+[2026-03-29 09:02:26] [PHASE 1]   Ratio matches (within 10%): 0, score=0.00
+[2026-03-29 09:02:26] [PHASE 1]   No Koide matches found
+[2026-03-29 09:02:26] [PHASE 1] 
+[2026-03-29 09:02:26] [PHASE 1] ============================================================
+[2026-03-29 09:02:26] [PHASE 1] [3/30] lam=-0.1, mu=0.5
+[2026-03-29 09:02:26] [PHASE 1] ============================================================
+[2026-03-29 09:02:26] [PHASE 1]   [lam=-0.1, mu=0.5] [RUN 1/3] seed=3042
+[2026-03-29 09:02:26] [PHASE 1]     Step 4000: NaN/Inf detected, aborting run
+[2026-03-29 09:02:26] [PHASE 1]   [lam=-0.1, mu=0.5] [RUN 1/3] UNSTABLE after 0.2s - skipping
+[2026-03-29 09:02:26] [PHASE 1]   [lam=-0.1, mu=0.5] [RUN 2/3] seed=3049
+[2026-03-29 09:02:27] [PHASE 1]     Step 6000: NaN/Inf detected, aborting run
+[2026-03-29 09:02:27] [PHASE 1]   [lam=-0.1, mu=0.5] [RUN 2/3] UNSTABLE after 0.3s - skipping
+[2026-03-29 09:02:27] [PHASE 1]   [lam=-0.1, mu=0.5] [RUN 3/3] seed=3056
+[2026-03-29 09:02:27] [PHASE 1]     Step 4000: NaN/Inf detected, aborting run
+[2026-03-29 09:02:27] [PHASE 1]   [lam=-0.1, mu=0.5] [RUN 3/3] UNSTABLE after 0.2s - skipping
+[2026-03-29 09:02:27] [PHASE 1]   Stable modes (>=2/3 runs): 0
+[2026-03-29 09:02:27] [PHASE 1]   Ratio matches (within 10%): 0, score=0.00
+[2026-03-29 09:02:27] [PHASE 1]   No Koide matches found
+[2026-03-29 09:02:27] [PHASE 1] 
+[2026-03-29 09:02:27] [PHASE 1] ============================================================
+[2026-03-29 09:02:27] [PHASE 1] [4/30] lam=-0.1, mu=1.0
+[2026-03-29 09:02:27] [PHASE 1] ============================================================
+[2026-03-29 09:02:27] [PHASE 1]   [lam=-0.1, mu=1.0] [RUN 1/3] seed=4042
+[2026-03-29 09:02:27] [PHASE 1]     Step 1000: NaN/Inf detected, aborting run
+[2026-03-29 09:02:27] [PHASE 1]   [lam=-0.1, mu=1.0] [RUN 1/3] UNSTABLE after 0.0s - skipping
+[2026-03-29 09:02:27] [PHASE 1]   [lam=-0.1, mu=1.0] [RUN 2/3] seed=4049
+[2026-03-29 09:02:27] [PHASE 1]     Step 1000: NaN/Inf detected, aborting run
+[2026-03-29 09:02:27] [PHASE 1]   [lam=-0.1, mu=1.0] [RUN 2/3] UNSTABLE after 0.0s - skipping
+[2026-03-29 09:02:27] [PHASE 1]   [lam=-0.1, mu=1.0] [RUN 3/3] seed=4056
+[2026-03-29 09:02:27] [PHASE 1]     Step 1000: NaN/Inf detected, aborting run
+[2026-03-29 09:02:27] [PHASE 1]   [lam=-0.1, mu=1.0] [RUN 3/3] UNSTABLE after 0.0s - skipping
+[2026-03-29 09:02:27] [PHASE 1]   Stable modes (>=2/3 runs): 0
+[2026-03-29 09:02:27] [PHASE 1]   Ratio matches (within 10%): 0, score=0.00
+[2026-03-29 09:02:27] [PHASE 1]   No Koide matches found
+[2026-03-29 09:02:27] [PHASE 1] 
+[2026-03-29 09:02:27] [PHASE 1] ============================================================
+[2026-03-29 09:02:27] [PHASE 1] [5/30] lam=-0.1, mu=2.0
+[2026-03-29 09:02:27] [PHASE 1] ============================================================
+[2026-03-29 09:02:27] [PHASE 1]   [lam=-0.1, mu=2.0] [RUN 1/3] seed=5042
+[2026-03-29 09:02:27] [PHASE 1]     Step 1000: NaN/Inf detected, aborting run
+[2026-03-29 09:02:27] [PHASE 1]   [lam=-0.1, mu=2.0] [RUN 1/3] UNSTABLE after 0.0s - skipping
+[2026-03-29 09:02:27] [PHASE 1]   [lam=-0.1, mu=2.0] [RUN 2/3] seed=5049
+[2026-03-29 09:02:27] [PHASE 1]     Step 1000: NaN/Inf detected, aborting run
+[2026-03-29 09:02:27] [PHASE 1]   [lam=-0.1, mu=2.0] [RUN 2/3] UNSTABLE after 0.0s - skipping
+[2026-03-29 09:02:27] [PHASE 1]   [lam=-0.1, mu=2.0] [RUN 3/3] seed=5056
+[2026-03-29 09:02:27] [PHASE 1]     Step 1000: NaN/Inf detected, aborting run
+[2026-03-29 09:02:27] [PHASE 1]   [lam=-0.1, mu=2.0] [RUN 3/3] UNSTABLE after 0.0s - skipping
+[2026-03-29 09:02:27] [PHASE 1]   Stable modes (>=2/3 runs): 0
+[2026-03-29 09:02:27] [PHASE 1]   Ratio matches (within 10%): 0, score=0.00
+[2026-03-29 09:02:27] [PHASE 1]   No Koide matches found
+[2026-03-29 09:02:27] [PHASE 1] Intermediate results saved (5 combos)
+[2026-03-29 09:02:27] [PHASE 1] 
+[2026-03-29 09:02:27] [PHASE 1] ============================================================
+[2026-03-29 09:02:27] [PHASE 1] [6/30] lam=-0.5, mu=0.01
+[2026-03-29 09:02:27] [PHASE 1] ============================================================
+[2026-03-29 09:02:27] [PHASE 1]   [lam=-0.5, mu=0.01] [RUN 1/3] seed=6042
+[2026-03-29 09:02:28] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.0188, energy=3743.5300
+[2026-03-29 09:02:28] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.8177, energy=2272.5393
+[2026-03-29 09:02:28] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.6631, energy=1378.9646
+[2026-03-29 09:02:29] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.5230, energy=837.1653
+[2026-03-29 09:02:29] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.4399, energy=508.1287
+[2026-03-29 09:02:30] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3308, energy=308.0345
+[2026-03-29 09:02:30] [PHASE 1]   [lam=-0.5, mu=0.01] [RUN 1/3] completed in 2.8s
+[2026-03-29 09:02:30] [PHASE 1]   [lam=-0.5, mu=0.01] [RUN 1/3] raw peaks across 50 nodes: 617
+[2026-03-29 09:02:30] [PHASE 1]   [lam=-0.5, mu=0.01] [RUN 1/3] consistent peaks (>30% nodes): 5
+[2026-03-29 09:02:30] [PHASE 1]     f=0.101212, amp=1.36e-03, nodes=74%
+[2026-03-29 09:02:30] [PHASE 1]     f=0.140910, amp=1.23e-03, nodes=40%
+[2026-03-29 09:02:30] [PHASE 1]     f=0.238503, amp=2.44e-03, nodes=38%
+[2026-03-29 09:02:30] [PHASE 1]     f=0.347937, amp=4.25e-03, nodes=32%
+[2026-03-29 09:02:30] [PHASE 1]     f=0.630911, amp=1.10e-02, nodes=36%
+[2026-03-29 09:02:30] [PHASE 1]   [lam=-0.5, mu=0.01] [RUN 2/3] seed=6049
+[2026-03-29 09:02:30] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.1103, energy=3659.4643
+[2026-03-29 09:02:31] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.8633, energy=2222.8788
+[2026-03-29 09:02:31] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.6342, energy=1348.4015
+[2026-03-29 09:02:32] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.4783, energy=818.7352
+[2026-03-29 09:02:32] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3768, energy=496.9662
+[2026-03-29 09:02:33] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3100, energy=301.3118
+[2026-03-29 09:02:33] [PHASE 1]   [lam=-0.5, mu=0.01] [RUN 2/3] completed in 2.8s
+[2026-03-29 09:02:33] [PHASE 1]   [lam=-0.5, mu=0.01] [RUN 2/3] raw peaks across 50 nodes: 606
+[2026-03-29 09:02:33] [PHASE 1]   [lam=-0.5, mu=0.01] [RUN 2/3] consistent peaks (>30% nodes): 3
+[2026-03-29 09:02:33] [PHASE 1]     f=0.101022, amp=9.45e-04, nodes=44%
+[2026-03-29 09:02:33] [PHASE 1]     f=0.141150, amp=1.51e-03, nodes=44%
+[2026-03-29 09:02:33] [PHASE 1]     f=0.626726, amp=1.42e-02, nodes=38%
+[2026-03-29 09:02:33] [PHASE 1]   [lam=-0.5, mu=0.01] [RUN 3/3] seed=6056
+[2026-03-29 09:02:33] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.0363, energy=3474.1760
+[2026-03-29 09:02:34] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.8379, energy=2108.9928
+[2026-03-29 09:02:34] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.8224, energy=1280.1683
+[2026-03-29 09:02:35] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.5291, energy=777.0447
+[2026-03-29 09:02:35] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.4162, energy=471.6990
+[2026-03-29 09:02:36] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.2994, energy=285.9003
+[2026-03-29 09:02:36] [PHASE 1]   [lam=-0.5, mu=0.01] [RUN 3/3] completed in 3.6s
+[2026-03-29 09:02:36] [PHASE 1]   [lam=-0.5, mu=0.01] [RUN 3/3] raw peaks across 50 nodes: 644
+[2026-03-29 09:02:36] [PHASE 1]   [lam=-0.5, mu=0.01] [RUN 3/3] consistent peaks (>30% nodes): 5
+[2026-03-29 09:02:36] [PHASE 1]     f=0.100953, amp=1.87e-03, nodes=70%
+[2026-03-29 09:02:36] [PHASE 1]     f=0.140933, amp=1.86e-03, nodes=90%
+[2026-03-29 09:02:36] [PHASE 1]     f=0.411151, amp=5.51e-03, nodes=32%
+[2026-03-29 09:02:36] [PHASE 1]     f=0.611564, amp=1.26e-02, nodes=34%
+[2026-03-29 09:02:36] [PHASE 1]     f=0.633119, amp=8.64e-03, nodes=40%
+[2026-03-29 09:02:36] [PHASE 1]   Stable modes (>=2/3 runs): 3
+[2026-03-29 09:02:36] [PHASE 1]     f=0.101062, amp=1.39e-03, consistency=0.63
+[2026-03-29 09:02:36] [PHASE 1]     f=0.140998, amp=1.53e-03, consistency=0.58
+[2026-03-29 09:02:36] [PHASE 1]     f=0.630252, amp=1.13e-02, consistency=0.38
+[2026-03-29 09:02:36] [PHASE 1]   Ratio matches (within 10%): 0, score=0.00
+[2026-03-29 09:02:36] [PHASE 1]   No Koide matches found
+[2026-03-29 09:02:36] [PHASE 1] 
+[2026-03-29 09:02:36] [PHASE 1] ============================================================
+[2026-03-29 09:02:36] [PHASE 1] [7/30] lam=-0.5, mu=0.1
+[2026-03-29 09:02:36] [PHASE 1] ============================================================
+[2026-03-29 09:02:36] [PHASE 1]   [lam=-0.5, mu=0.1] [RUN 1/3] seed=7042
+[2026-03-29 09:02:37] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.2766, energy=3639.8101
+[2026-03-29 09:02:37] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.8327, energy=2211.2147
+[2026-03-29 09:02:38] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.7005, energy=1342.0540
+[2026-03-29 09:02:38] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.4535, energy=814.5864
+[2026-03-29 09:02:39] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.4454, energy=494.5530
+[2026-03-29 09:02:39] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3004, energy=299.7672
+[2026-03-29 09:02:40] [PHASE 1]   [lam=-0.5, mu=0.1] [RUN 1/3] completed in 3.2s
+[2026-03-29 09:02:40] [PHASE 1]   [lam=-0.5, mu=0.1] [RUN 1/3] raw peaks across 50 nodes: 610
+[2026-03-29 09:02:40] [PHASE 1]   [lam=-0.5, mu=0.1] [RUN 1/3] consistent peaks (>30% nodes): 5
+[2026-03-29 09:02:40] [PHASE 1]     f=0.100912, amp=1.14e-03, nodes=52%
+[2026-03-29 09:02:40] [PHASE 1]     f=0.140940, amp=1.87e-03, nodes=58%
+[2026-03-29 09:02:40] [PHASE 1]     f=0.238615, amp=3.06e-03, nodes=34%
+[2026-03-29 09:02:40] [PHASE 1]     f=0.348043, amp=4.03e-03, nodes=38%
+[2026-03-29 09:02:40] [PHASE 1]     f=0.629683, amp=1.43e-02, nodes=36%
+[2026-03-29 09:02:40] [PHASE 1]   [lam=-0.5, mu=0.1] [RUN 2/3] seed=7049
+[2026-03-29 09:02:40] [PHASE 1]     Step 10000/65536 [transient]: max|u|=0.9904, energy=3619.9408
+[2026-03-29 09:02:41] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.8802, energy=2196.9179
+[2026-03-29 09:02:41] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.7430, energy=1333.1355
+[2026-03-29 09:02:42] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.4924, energy=809.2003
+[2026-03-29 09:02:42] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3622, energy=491.4206
+[2026-03-29 09:02:43] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3140, energy=297.9226
+[2026-03-29 09:02:43] [PHASE 1]   [lam=-0.5, mu=0.1] [RUN 2/3] completed in 3.2s
+[2026-03-29 09:02:43] [PHASE 1]   [lam=-0.5, mu=0.1] [RUN 2/3] raw peaks across 50 nodes: 591
+[2026-03-29 09:02:43] [PHASE 1]   [lam=-0.5, mu=0.1] [RUN 2/3] consistent peaks (>30% nodes): 6
+[2026-03-29 09:02:43] [PHASE 1]     f=0.101195, amp=1.25e-03, nodes=44%
+[2026-03-29 09:02:43] [PHASE 1]     f=0.140985, amp=2.25e-03, nodes=62%
+[2026-03-29 09:02:43] [PHASE 1]     f=0.349517, amp=3.54e-03, nodes=32%
+[2026-03-29 09:02:43] [PHASE 1]     f=0.526476, amp=9.94e-03, nodes=32%
+[2026-03-29 09:02:43] [PHASE 1]     f=0.582138, amp=1.16e-02, nodes=30%
+[2026-03-29 09:02:43] [PHASE 1]     f=0.629731, amp=1.47e-02, nodes=36%
+[2026-03-29 09:02:43] [PHASE 1]   [lam=-0.5, mu=0.1] [RUN 3/3] seed=7056
+[2026-03-29 09:02:43] [PHASE 1]     Step 10000/65536 [transient]: max|u|=0.9814, energy=3741.0751
+[2026-03-29 09:02:44] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.7748, energy=2271.2410
+[2026-03-29 09:02:44] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.6408, energy=1378.2296
+[2026-03-29 09:02:45] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.4755, energy=836.7639
+[2026-03-29 09:02:45] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3673, energy=507.9459
+[2026-03-29 09:02:46] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3320, energy=307.9209
+[2026-03-29 09:02:46] [PHASE 1]   [lam=-0.5, mu=0.1] [RUN 3/3] completed in 3.0s
+[2026-03-29 09:02:46] [PHASE 1]   [lam=-0.5, mu=0.1] [RUN 3/3] raw peaks across 50 nodes: 608
+[2026-03-29 09:02:46] [PHASE 1]   [lam=-0.5, mu=0.1] [RUN 3/3] consistent peaks (>30% nodes): 5
+[2026-03-29 09:02:46] [PHASE 1]     f=0.101161, amp=1.60e-03, nodes=80%
+[2026-03-29 09:02:46] [PHASE 1]     f=0.141014, amp=1.40e-03, nodes=46%
+[2026-03-29 09:02:46] [PHASE 1]     f=0.348891, amp=3.27e-03, nodes=36%
+[2026-03-29 09:02:46] [PHASE 1]     f=0.452726, amp=5.74e-03, nodes=30%
+[2026-03-29 09:02:46] [PHASE 1]     f=0.622062, amp=1.61e-02, nodes=34%
+[2026-03-29 09:02:46] [PHASE 1]   Stable modes (>=2/3 runs): 4
+[2026-03-29 09:02:46] [PHASE 1]     f=0.101089, amp=1.33e-03, consistency=0.59
+[2026-03-29 09:02:46] [PHASE 1]     f=0.140980, amp=1.84e-03, consistency=0.55
+[2026-03-29 09:02:46] [PHASE 1]     f=0.348817, amp=3.61e-03, consistency=0.35
+[2026-03-29 09:02:46] [PHASE 1]     f=0.629707, amp=1.45e-02, consistency=0.36
+[2026-03-29 09:02:46] [PHASE 1]   Ratio matches (within 10%): 1, score=17.69
+[2026-03-29 09:02:46] [PHASE 1]     bottom/charm: target=3.266, measured=3.451, error=0.0565 (5.65%)
+[2026-03-29 09:02:46] [PHASE 1]   No Koide matches found
+[2026-03-29 09:02:46] [PHASE 1] 
+[2026-03-29 09:02:46] [PHASE 1] ============================================================
+[2026-03-29 09:02:46] [PHASE 1] [8/30] lam=-0.5, mu=0.5
+[2026-03-29 09:02:46] [PHASE 1] ============================================================
+[2026-03-29 09:02:46] [PHASE 1]   [lam=-0.5, mu=0.5] [RUN 1/3] seed=8042
+[2026-03-29 09:02:46] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.1046, energy=3716.3097
+[2026-03-29 09:02:47] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.8534, energy=2256.4927
+[2026-03-29 09:02:47] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.7078, energy=1370.6978
+[2026-03-29 09:02:48] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.4983, energy=831.1672
+[2026-03-29 09:02:48] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3602, energy=504.4888
+[2026-03-29 09:02:49] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3028, energy=306.0448
+[2026-03-29 09:02:49] [PHASE 1]   [lam=-0.5, mu=0.5] [RUN 1/3] completed in 3.1s
+[2026-03-29 09:02:49] [PHASE 1]   [lam=-0.5, mu=0.5] [RUN 1/3] raw peaks across 50 nodes: 576
+[2026-03-29 09:02:49] [PHASE 1]   [lam=-0.5, mu=0.5] [RUN 1/3] consistent peaks (>30% nodes): 3
+[2026-03-29 09:02:49] [PHASE 1]     f=0.101126, amp=9.99e-04, nodes=68%
+[2026-03-29 09:02:49] [PHASE 1]     f=0.141244, amp=1.09e-03, nodes=32%
+[2026-03-29 09:02:49] [PHASE 1]     f=0.629650, amp=1.26e-02, nodes=44%
+[2026-03-29 09:02:49] [PHASE 1]   [lam=-0.5, mu=0.5] [RUN 2/3] seed=8049
+[2026-03-29 09:02:50] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.0313, energy=3633.3349
+[2026-03-29 09:02:50] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.8420, energy=2206.2213
+[2026-03-29 09:02:50] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.6256, energy=1340.0326
+[2026-03-29 09:02:51] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.5477, energy=812.6839
+[2026-03-29 09:02:51] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3919, energy=493.2725
+[2026-03-29 09:02:52] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.2694, energy=299.2264
+[2026-03-29 09:02:52] [PHASE 1]   [lam=-0.5, mu=0.5] [RUN 2/3] completed in 2.9s
+[2026-03-29 09:02:52] [PHASE 1]   [lam=-0.5, mu=0.5] [RUN 2/3] raw peaks across 50 nodes: 626
+[2026-03-29 09:02:52] [PHASE 1]   [lam=-0.5, mu=0.5] [RUN 2/3] consistent peaks (>30% nodes): 6
+[2026-03-29 09:02:52] [PHASE 1]     f=0.101145, amp=1.21e-03, nodes=82%
+[2026-03-29 09:02:52] [PHASE 1]     f=0.140874, amp=2.01e-03, nodes=62%
+[2026-03-29 09:02:52] [PHASE 1]     f=0.348037, amp=3.89e-03, nodes=40%
+[2026-03-29 09:02:52] [PHASE 1]     f=0.412626, amp=4.97e-03, nodes=32%
+[2026-03-29 09:02:52] [PHASE 1]     f=0.416424, amp=4.75e-03, nodes=30%
+[2026-03-29 09:02:52] [PHASE 1]     f=0.632176, amp=1.37e-02, nodes=30%
+[2026-03-29 09:02:52] [PHASE 1]   [lam=-0.5, mu=0.5] [RUN 3/3] seed=8056
+[2026-03-29 09:02:53] [PHASE 1]     Step 10000/65536 [transient]: max|u|=0.9223, energy=3683.5706
+[2026-03-29 09:02:53] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.8091, energy=2238.6134
+[2026-03-29 09:02:53] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.6656, energy=1358.4324
+[2026-03-29 09:02:54] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.4560, energy=823.9967
+[2026-03-29 09:02:54] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3520, energy=500.1332
+[2026-03-29 09:02:55] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3110, energy=303.3926
+[2026-03-29 09:02:55] [PHASE 1]   [lam=-0.5, mu=0.5] [RUN 3/3] completed in 2.9s
+[2026-03-29 09:02:55] [PHASE 1]   [lam=-0.5, mu=0.5] [RUN 3/3] raw peaks across 50 nodes: 603
+[2026-03-29 09:02:55] [PHASE 1]   [lam=-0.5, mu=0.5] [RUN 3/3] consistent peaks (>30% nodes): 3
+[2026-03-29 09:02:55] [PHASE 1]     f=0.101134, amp=1.20e-03, nodes=70%
+[2026-03-29 09:02:55] [PHASE 1]     f=0.140987, amp=1.33e-03, nodes=56%
+[2026-03-29 09:02:55] [PHASE 1]     f=0.629766, amp=1.24e-02, nodes=36%
+[2026-03-29 09:02:55] [PHASE 1]   Stable modes (>=2/3 runs): 3
+[2026-03-29 09:02:55] [PHASE 1]     f=0.101135, amp=1.13e-03, consistency=0.73
+[2026-03-29 09:02:55] [PHASE 1]     f=0.141035, amp=1.48e-03, consistency=0.50
+[2026-03-29 09:02:55] [PHASE 1]     f=0.630531, amp=1.29e-02, consistency=0.37
+[2026-03-29 09:02:55] [PHASE 1]   Ratio matches (within 10%): 0, score=0.00
+[2026-03-29 09:02:55] [PHASE 1]   No Koide matches found
+[2026-03-29 09:02:55] [PHASE 1] 
+[2026-03-29 09:02:55] [PHASE 1] ============================================================
+[2026-03-29 09:02:55] [PHASE 1] [9/30] lam=-0.5, mu=1.0
+[2026-03-29 09:02:55] [PHASE 1] ============================================================
+[2026-03-29 09:02:55] [PHASE 1]   [lam=-0.5, mu=1.0] [RUN 1/3] seed=9042
+[2026-03-29 09:02:55] [PHASE 1]     Step 1000: NaN/Inf detected, aborting run
+[2026-03-29 09:02:55] [PHASE 1]   [lam=-0.5, mu=1.0] [RUN 1/3] UNSTABLE after 0.0s - skipping
+[2026-03-29 09:02:55] [PHASE 1]   [lam=-0.5, mu=1.0] [RUN 2/3] seed=9049
+[2026-03-29 09:02:55] [PHASE 1]     Step 4000: NaN/Inf detected, aborting run
+[2026-03-29 09:02:55] [PHASE 1]   [lam=-0.5, mu=1.0] [RUN 2/3] UNSTABLE after 0.2s - skipping
+[2026-03-29 09:02:55] [PHASE 1]   [lam=-0.5, mu=1.0] [RUN 3/3] seed=9056
+[2026-03-29 09:02:55] [PHASE 1]     Step 1000: NaN/Inf detected, aborting run
+[2026-03-29 09:02:55] [PHASE 1]   [lam=-0.5, mu=1.0] [RUN 3/3] UNSTABLE after 0.0s - skipping
+[2026-03-29 09:02:55] [PHASE 1]   Stable modes (>=2/3 runs): 0
+[2026-03-29 09:02:55] [PHASE 1]   Ratio matches (within 10%): 0, score=0.00
+[2026-03-29 09:02:55] [PHASE 1]   No Koide matches found
+[2026-03-29 09:02:55] [PHASE 1] 
+[2026-03-29 09:02:55] [PHASE 1] ============================================================
+[2026-03-29 09:02:55] [PHASE 1] [10/30] lam=-0.5, mu=2.0
+[2026-03-29 09:02:55] [PHASE 1] ============================================================
+[2026-03-29 09:02:55] [PHASE 1]   [lam=-0.5, mu=2.0] [RUN 1/3] seed=10042
+[2026-03-29 09:02:55] [PHASE 1]     Step 1000: NaN/Inf detected, aborting run
+[2026-03-29 09:02:55] [PHASE 1]   [lam=-0.5, mu=2.0] [RUN 1/3] UNSTABLE after 0.0s - skipping
+[2026-03-29 09:02:55] [PHASE 1]   [lam=-0.5, mu=2.0] [RUN 2/3] seed=10049
+[2026-03-29 09:02:55] [PHASE 1]     Step 1000: NaN/Inf detected, aborting run
+[2026-03-29 09:02:55] [PHASE 1]   [lam=-0.5, mu=2.0] [RUN 2/3] UNSTABLE after 0.0s - skipping
+[2026-03-29 09:02:55] [PHASE 1]   [lam=-0.5, mu=2.0] [RUN 3/3] seed=10056
+[2026-03-29 09:02:55] [PHASE 1]     Step 1000: NaN/Inf detected, aborting run
+[2026-03-29 09:02:55] [PHASE 1]   [lam=-0.5, mu=2.0] [RUN 3/3] UNSTABLE after 0.0s - skipping
+[2026-03-29 09:02:55] [PHASE 1]   Stable modes (>=2/3 runs): 0
+[2026-03-29 09:02:55] [PHASE 1]   Ratio matches (within 10%): 0, score=0.00
+[2026-03-29 09:02:55] [PHASE 1]   No Koide matches found
+[2026-03-29 09:02:55] [PHASE 1] Intermediate results saved (10 combos)
+[2026-03-29 09:02:55] [PHASE 1] 
+[2026-03-29 09:02:55] [PHASE 1] ============================================================
+[2026-03-29 09:02:55] [PHASE 1] [11/30] lam=-1.0, mu=0.01
+[2026-03-29 09:02:55] [PHASE 1] ============================================================
+[2026-03-29 09:02:55] [PHASE 1]   [lam=-1.0, mu=0.01] [RUN 1/3] seed=11042
+[2026-03-29 09:02:56] [PHASE 1]     Step 10000/65536 [transient]: max|u|=0.9675, energy=3714.1966
+[2026-03-29 09:02:56] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.7300, energy=2255.7070
+[2026-03-29 09:02:57] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.7078, energy=1368.3485
+[2026-03-29 09:02:57] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.4562, energy=830.1252
+[2026-03-29 09:02:58] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3572, energy=504.1854
+[2026-03-29 09:02:58] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3669, energy=305.5349
+[2026-03-29 09:02:58] [PHASE 1]   [lam=-1.0, mu=0.01] [RUN 1/3] completed in 2.8s
+[2026-03-29 09:02:58] [PHASE 1]   [lam=-1.0, mu=0.01] [RUN 1/3] raw peaks across 50 nodes: 637
+[2026-03-29 09:02:58] [PHASE 1]   [lam=-1.0, mu=0.01] [RUN 1/3] consistent peaks (>30% nodes): 6
+[2026-03-29 09:02:58] [PHASE 1]     f=0.102538, amp=1.37e-03, nodes=84%
+[2026-03-29 09:02:58] [PHASE 1]     f=0.141831, amp=1.84e-03, nodes=46%
+[2026-03-29 09:02:58] [PHASE 1]     f=0.171394, amp=1.71e-03, nodes=30%
+[2026-03-29 09:02:58] [PHASE 1]     f=0.239180, amp=3.07e-03, nodes=30%
+[2026-03-29 09:02:58] [PHASE 1]     f=0.345266, amp=3.82e-03, nodes=30%
+[2026-03-29 09:02:58] [PHASE 1]     f=0.628446, amp=1.18e-02, nodes=38%
+[2026-03-29 09:02:58] [PHASE 1]   [lam=-1.0, mu=0.01] [RUN 2/3] seed=11049
+[2026-03-29 09:02:59] [PHASE 1]     Step 10000/65536 [transient]: max|u|=0.9329, energy=3756.0891
+[2026-03-29 09:02:59] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.7785, energy=2279.6498
+[2026-03-29 09:03:00] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.7573, energy=1383.4866
+[2026-03-29 09:03:00] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.5060, energy=839.4179
+[2026-03-29 09:03:00] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3538, energy=509.8915
+[2026-03-29 09:03:01] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.2965, energy=308.9713
+[2026-03-29 09:03:01] [PHASE 1]   [lam=-1.0, mu=0.01] [RUN 2/3] completed in 2.9s
+[2026-03-29 09:03:01] [PHASE 1]   [lam=-1.0, mu=0.01] [RUN 2/3] raw peaks across 50 nodes: 635
+[2026-03-29 09:03:01] [PHASE 1]   [lam=-1.0, mu=0.01] [RUN 2/3] consistent peaks (>30% nodes): 3
+[2026-03-29 09:03:01] [PHASE 1]     f=0.102436, amp=1.77e-03, nodes=82%
+[2026-03-29 09:03:01] [PHASE 1]     f=0.141813, amp=2.23e-03, nodes=68%
+[2026-03-29 09:03:01] [PHASE 1]     f=0.629644, amp=1.34e-02, nodes=40%
+[2026-03-29 09:03:01] [PHASE 1]   [lam=-1.0, mu=0.01] [RUN 3/3] seed=11056
+[2026-03-29 09:03:02] [PHASE 1]     Step 10000/65536 [transient]: max|u|=0.9820, energy=3587.2345
+[2026-03-29 09:03:02] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.7180, energy=2176.2182
+[2026-03-29 09:03:03] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.5613, energy=1321.9217
+[2026-03-29 09:03:03] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.4600, energy=801.6266
+[2026-03-29 09:03:03] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3463, energy=486.7391
+[2026-03-29 09:03:04] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.2985, energy=295.0681
+[2026-03-29 09:03:04] [PHASE 1]   [lam=-1.0, mu=0.01] [RUN 3/3] completed in 2.8s
+[2026-03-29 09:03:04] [PHASE 1]   [lam=-1.0, mu=0.01] [RUN 3/3] raw peaks across 50 nodes: 685
+[2026-03-29 09:03:04] [PHASE 1]   [lam=-1.0, mu=0.01] [RUN 3/3] consistent peaks (>30% nodes): 6
+[2026-03-29 09:03:04] [PHASE 1]     f=0.023113, amp=1.64e-03, nodes=100%
+[2026-03-29 09:03:04] [PHASE 1]     f=0.102413, amp=1.25e-03, nodes=78%
+[2026-03-29 09:03:04] [PHASE 1]     f=0.142078, amp=1.78e-03, nodes=30%
+[2026-03-29 09:03:04] [PHASE 1]     f=0.444391, amp=5.70e-03, nodes=38%
+[2026-03-29 09:03:04] [PHASE 1]     f=0.524675, amp=8.38e-03, nodes=40%
+[2026-03-29 09:03:04] [PHASE 1]     f=0.630959, amp=1.11e-02, nodes=46%
+[2026-03-29 09:03:04] [PHASE 1]   Stable modes (>=2/3 runs): 3
+[2026-03-29 09:03:04] [PHASE 1]     f=0.102462, amp=1.46e-03, consistency=0.81
+[2026-03-29 09:03:04] [PHASE 1]     f=0.141907, amp=1.95e-03, consistency=0.48
+[2026-03-29 09:03:04] [PHASE 1]     f=0.629683, amp=1.21e-02, consistency=0.41
+[2026-03-29 09:03:04] [PHASE 1]   Ratio matches (within 10%): 0, score=0.00
+[2026-03-29 09:03:04] [PHASE 1]   No Koide matches found
+[2026-03-29 09:03:04] [PHASE 1] 
+[2026-03-29 09:03:04] [PHASE 1] ============================================================
+[2026-03-29 09:03:04] [PHASE 1] [12/30] lam=-1.0, mu=0.1
+[2026-03-29 09:03:04] [PHASE 1] ============================================================
+[2026-03-29 09:03:04] [PHASE 1]   [lam=-1.0, mu=0.1] [RUN 1/3] seed=12042
+[2026-03-29 09:03:05] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.0375, energy=3700.6213
+[2026-03-29 09:03:05] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.7137, energy=2246.7410
+[2026-03-29 09:03:05] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.6140, energy=1363.5611
+[2026-03-29 09:03:06] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.5187, energy=826.9618
+[2026-03-29 09:03:06] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3655, energy=502.0007
+[2026-03-29 09:03:07] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3267, energy=304.3780
+[2026-03-29 09:03:07] [PHASE 1]   [lam=-1.0, mu=0.1] [RUN 1/3] completed in 2.9s
+[2026-03-29 09:03:07] [PHASE 1]   [lam=-1.0, mu=0.1] [RUN 1/3] raw peaks across 50 nodes: 633
+[2026-03-29 09:03:07] [PHASE 1]   [lam=-1.0, mu=0.1] [RUN 1/3] consistent peaks (>30% nodes): 5
+[2026-03-29 09:03:07] [PHASE 1]     f=0.023325, amp=5.32e-04, nodes=56%
+[2026-03-29 09:03:07] [PHASE 1]     f=0.102426, amp=1.31e-03, nodes=86%
+[2026-03-29 09:03:07] [PHASE 1]     f=0.171865, amp=2.45e-03, nodes=70%
+[2026-03-29 09:03:07] [PHASE 1]     f=0.239071, amp=2.30e-03, nodes=30%
+[2026-03-29 09:03:07] [PHASE 1]     f=0.630145, amp=1.52e-02, nodes=58%
+[2026-03-29 09:03:07] [PHASE 1]   [lam=-1.0, mu=0.1] [RUN 2/3] seed=12049
+[2026-03-29 09:03:07] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.0401, energy=3643.1966
+[2026-03-29 09:03:08] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.8659, energy=2210.9987
+[2026-03-29 09:03:08] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.6506, energy=1342.8213
+[2026-03-29 09:03:09] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.4908, energy=814.1021
+[2026-03-29 09:03:09] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3812, energy=494.2220
+[2026-03-29 09:03:10] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.2928, energy=299.6337
+[2026-03-29 09:03:10] [PHASE 1]   [lam=-1.0, mu=0.1] [RUN 2/3] completed in 2.8s
+[2026-03-29 09:03:10] [PHASE 1]   [lam=-1.0, mu=0.1] [RUN 2/3] raw peaks across 50 nodes: 634
+[2026-03-29 09:03:10] [PHASE 1]   [lam=-1.0, mu=0.1] [RUN 2/3] consistent peaks (>30% nodes): 3
+[2026-03-29 09:03:10] [PHASE 1]     f=0.102387, amp=1.46e-03, nodes=78%
+[2026-03-29 09:03:10] [PHASE 1]     f=0.141763, amp=1.41e-03, nodes=32%
+[2026-03-29 09:03:10] [PHASE 1]     f=0.172008, amp=2.35e-03, nodes=32%
+[2026-03-29 09:03:10] [PHASE 1]   [lam=-1.0, mu=0.1] [RUN 3/3] seed=12056
+[2026-03-29 09:03:10] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.0349, energy=3705.1123
+[2026-03-29 09:03:11] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.7502, energy=2249.1489
+[2026-03-29 09:03:11] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.5782, energy=1366.1213
+[2026-03-29 09:03:12] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.4725, energy=828.4478
+[2026-03-29 09:03:12] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.4030, energy=502.9047
+[2026-03-29 09:03:13] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.2851, energy=304.9022
+[2026-03-29 09:03:13] [PHASE 1]   [lam=-1.0, mu=0.1] [RUN 3/3] completed in 2.9s
+[2026-03-29 09:03:13] [PHASE 1]   [lam=-1.0, mu=0.1] [RUN 3/3] raw peaks across 50 nodes: 708
+[2026-03-29 09:03:13] [PHASE 1]   [lam=-1.0, mu=0.1] [RUN 3/3] consistent peaks (>30% nodes): 8
+[2026-03-29 09:03:13] [PHASE 1]     f=0.023392, amp=1.04e-03, nodes=100%
+[2026-03-29 09:03:13] [PHASE 1]     f=0.102218, amp=1.01e-03, nodes=72%
+[2026-03-29 09:03:13] [PHASE 1]     f=0.142077, amp=2.15e-03, nodes=76%
+[2026-03-29 09:03:13] [PHASE 1]     f=0.172047, amp=1.50e-03, nodes=38%
+[2026-03-29 09:03:13] [PHASE 1]     f=0.345006, amp=3.61e-03, nodes=30%
+[2026-03-29 09:03:13] [PHASE 1]     f=0.415852, amp=5.36e-03, nodes=34%
+[2026-03-29 09:03:13] [PHASE 1]     f=0.581432, amp=1.27e-02, nodes=30%
+[2026-03-29 09:03:13] [PHASE 1]     f=0.629957, amp=1.16e-02, nodes=46%
+[2026-03-29 09:03:13] [PHASE 1]   Stable modes (>=2/3 runs): 5
+[2026-03-29 09:03:13] [PHASE 1]     f=0.023358, amp=7.85e-04, consistency=0.78
+[2026-03-29 09:03:13] [PHASE 1]     f=0.102343, amp=1.26e-03, consistency=0.79
+[2026-03-29 09:03:13] [PHASE 1]     f=0.141920, amp=1.78e-03, consistency=0.54
+[2026-03-29 09:03:13] [PHASE 1]     f=0.171973, amp=2.10e-03, consistency=0.47
+[2026-03-29 09:03:13] [PHASE 1]     f=0.630051, amp=1.34e-02, consistency=0.52
+[2026-03-29 09:03:13] [PHASE 1]   Ratio matches (within 10%): 0, score=0.00
+[2026-03-29 09:03:13] [PHASE 1]   No Koide matches found
+[2026-03-29 09:03:13] [PHASE 1] 
+[2026-03-29 09:03:13] [PHASE 1] ============================================================
+[2026-03-29 09:03:13] [PHASE 1] [13/30] lam=-1.0, mu=0.5
+[2026-03-29 09:03:13] [PHASE 1] ============================================================
+[2026-03-29 09:03:13] [PHASE 1]   [lam=-1.0, mu=0.5] [RUN 1/3] seed=13042
+[2026-03-29 09:03:13] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.1292, energy=3594.3596
+[2026-03-29 09:03:14] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.7265, energy=2183.4483
+[2026-03-29 09:03:14] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.5502, energy=1325.7895
+[2026-03-29 09:03:15] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.4811, energy=804.2310
+[2026-03-29 09:03:15] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.4038, energy=487.6810
+[2026-03-29 09:03:16] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.2917, energy=296.0403
+[2026-03-29 09:03:16] [PHASE 1]   [lam=-1.0, mu=0.5] [RUN 1/3] completed in 3.0s
+[2026-03-29 09:03:16] [PHASE 1]   [lam=-1.0, mu=0.5] [RUN 1/3] raw peaks across 50 nodes: 659
+[2026-03-29 09:03:16] [PHASE 1]   [lam=-1.0, mu=0.5] [RUN 1/3] consistent peaks (>30% nodes): 5
+[2026-03-29 09:03:16] [PHASE 1]     f=0.022957, amp=1.09e-03, nodes=100%
+[2026-03-29 09:03:16] [PHASE 1]     f=0.141884, amp=1.79e-03, nodes=48%
+[2026-03-29 09:03:16] [PHASE 1]     f=0.171999, amp=1.61e-03, nodes=44%
+[2026-03-29 09:03:16] [PHASE 1]     f=0.414529, amp=5.21e-03, nodes=30%
+[2026-03-29 09:03:16] [PHASE 1]     f=0.629556, amp=1.11e-02, nodes=42%
+[2026-03-29 09:03:16] [PHASE 1]   [lam=-1.0, mu=0.5] [RUN 2/3] seed=13049
+[2026-03-29 09:03:16] [PHASE 1]     Step 10000/65536 [transient]: max|u|=0.9907, energy=3683.5037
+[2026-03-29 09:03:17] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.7106, energy=2236.8687
+[2026-03-29 09:03:17] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.5743, energy=1358.2678
+[2026-03-29 09:03:18] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.5099, energy=823.8283
+[2026-03-29 09:03:18] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.4263, energy=499.5764
+[2026-03-29 09:03:18] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.2719, energy=303.2592
+[2026-03-29 09:03:19] [PHASE 1]   [lam=-1.0, mu=0.5] [RUN 2/3] completed in 2.8s
+[2026-03-29 09:03:19] [PHASE 1]   [lam=-1.0, mu=0.5] [RUN 2/3] raw peaks across 50 nodes: 663
+[2026-03-29 09:03:19] [PHASE 1]   [lam=-1.0, mu=0.5] [RUN 2/3] consistent peaks (>30% nodes): 5
+[2026-03-29 09:03:19] [PHASE 1]     f=0.023041, amp=5.41e-04, nodes=72%
+[2026-03-29 09:03:19] [PHASE 1]     f=0.102464, amp=1.38e-03, nodes=78%
+[2026-03-29 09:03:19] [PHASE 1]     f=0.141870, amp=1.45e-03, nodes=50%
+[2026-03-29 09:03:19] [PHASE 1]     f=0.238686, amp=3.25e-03, nodes=30%
+[2026-03-29 09:03:19] [PHASE 1]     f=0.628497, amp=1.34e-02, nodes=30%
+[2026-03-29 09:03:19] [PHASE 1]   [lam=-1.0, mu=0.5] [RUN 3/3] seed=13056
+[2026-03-29 09:03:19] [PHASE 1]     Step 10000/65536 [transient]: max|u|=0.9753, energy=3694.5731
+[2026-03-29 09:03:20] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.8304, energy=2242.6997
+[2026-03-29 09:03:20] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.5762, energy=1362.0523
+[2026-03-29 09:03:21] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.5139, energy=826.1079
+[2026-03-29 09:03:21] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.4005, energy=501.0869
+[2026-03-29 09:03:22] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3332, energy=304.1391
+[2026-03-29 09:03:22] [PHASE 1]   [lam=-1.0, mu=0.5] [RUN 3/3] completed in 3.1s
+[2026-03-29 09:03:22] [PHASE 1]   [lam=-1.0, mu=0.5] [RUN 3/3] raw peaks across 50 nodes: 608
+[2026-03-29 09:03:22] [PHASE 1]   [lam=-1.0, mu=0.5] [RUN 3/3] consistent peaks (>30% nodes): 5
+[2026-03-29 09:03:22] [PHASE 1]     f=0.102490, amp=1.38e-03, nodes=74%
+[2026-03-29 09:03:22] [PHASE 1]     f=0.142095, amp=1.49e-03, nodes=30%
+[2026-03-29 09:03:22] [PHASE 1]     f=0.171530, amp=1.68e-03, nodes=52%
+[2026-03-29 09:03:22] [PHASE 1]     f=0.413383, amp=5.86e-03, nodes=30%
+[2026-03-29 09:03:22] [PHASE 1]     f=0.632473, amp=1.28e-02, nodes=46%
+[2026-03-29 09:03:22] [PHASE 1]   Stable modes (>=2/3 runs): 6
+[2026-03-29 09:03:22] [PHASE 1]     f=0.022999, amp=8.13e-04, consistency=0.86
+[2026-03-29 09:03:22] [PHASE 1]     f=0.102477, amp=1.38e-03, consistency=0.76
+[2026-03-29 09:03:22] [PHASE 1]     f=0.141950, amp=1.58e-03, consistency=0.43
+[2026-03-29 09:03:22] [PHASE 1]     f=0.171764, amp=1.65e-03, consistency=0.48
+[2026-03-29 09:03:22] [PHASE 1]     f=0.413956, amp=5.53e-03, consistency=0.30
+[2026-03-29 09:03:22] [PHASE 1]     f=0.630175, amp=1.24e-02, consistency=0.39
+[2026-03-29 09:03:22] [PHASE 1]   Ratio matches (within 10%): 0, score=0.00
+[2026-03-29 09:03:22] [PHASE 1]   No Koide matches found
+[2026-03-29 09:03:22] [PHASE 1] 
+[2026-03-29 09:03:22] [PHASE 1] ============================================================
+[2026-03-29 09:03:22] [PHASE 1] [14/30] lam=-1.0, mu=1.0
+[2026-03-29 09:03:22] [PHASE 1] ============================================================
+[2026-03-29 09:03:22] [PHASE 1]   [lam=-1.0, mu=1.0] [RUN 1/3] seed=14042
+[2026-03-29 09:03:22] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.0006, energy=3588.7160
+[2026-03-29 09:03:23] [PHASE 1]     Step 20000/65536 [transient]: max|u|=1.0482, energy=2178.5032
+[2026-03-29 09:03:23] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.6209, energy=1322.5542
+[2026-03-29 09:03:24] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.4157, energy=803.5097
+[2026-03-29 09:03:24] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.4211, energy=486.9161
+[2026-03-29 09:03:24] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.2816, energy=295.5707
+[2026-03-29 09:03:25] [PHASE 1]   [lam=-1.0, mu=1.0] [RUN 1/3] completed in 2.9s
+[2026-03-29 09:03:25] [PHASE 1]   [lam=-1.0, mu=1.0] [RUN 1/3] raw peaks across 50 nodes: 647
+[2026-03-29 09:03:25] [PHASE 1]   [lam=-1.0, mu=1.0] [RUN 1/3] consistent peaks (>30% nodes): 5
+[2026-03-29 09:03:25] [PHASE 1]     f=0.022707, amp=4.54e-04, nodes=52%
+[2026-03-29 09:03:25] [PHASE 1]     f=0.102251, amp=6.86e-04, nodes=54%
+[2026-03-29 09:03:25] [PHASE 1]     f=0.141811, amp=1.34e-03, nodes=52%
+[2026-03-29 09:03:25] [PHASE 1]     f=0.346663, amp=3.55e-03, nodes=38%
+[2026-03-29 09:03:25] [PHASE 1]     f=0.630607, amp=1.06e-02, nodes=34%
+[2026-03-29 09:03:25] [PHASE 1]   [lam=-1.0, mu=1.0] [RUN 2/3] seed=14049
+[2026-03-29 09:03:25] [PHASE 1]     Step 10000/65536 [transient]: max|u|=0.9373, energy=3549.7097
+[2026-03-29 09:03:26] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.9809, energy=2155.3819
+[2026-03-29 09:03:26] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.6239, energy=1308.4128
+[2026-03-29 09:03:26] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.4506, energy=794.8408
+[2026-03-29 09:03:27] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3852, energy=481.9639
+[2026-03-29 09:03:27] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3669, energy=292.5490
+[2026-03-29 09:03:28] [PHASE 1]   [lam=-1.0, mu=1.0] [RUN 2/3] completed in 2.8s
+[2026-03-29 09:03:28] [PHASE 1]   [lam=-1.0, mu=1.0] [RUN 2/3] raw peaks across 50 nodes: 622
+[2026-03-29 09:03:28] [PHASE 1]   [lam=-1.0, mu=1.0] [RUN 2/3] consistent peaks (>30% nodes): 3
+[2026-03-29 09:03:28] [PHASE 1]     f=0.102296, amp=1.24e-03, nodes=72%
+[2026-03-29 09:03:28] [PHASE 1]     f=0.141830, amp=1.57e-03, nodes=54%
+[2026-03-29 09:03:28] [PHASE 1]     f=0.630576, amp=1.09e-02, nodes=36%
+[2026-03-29 09:03:28] [PHASE 1]   [lam=-1.0, mu=1.0] [RUN 3/3] seed=14056
+[2026-03-29 09:03:28] [PHASE 1]     Step 1000: NaN/Inf detected, aborting run
+[2026-03-29 09:03:28] [PHASE 1]   [lam=-1.0, mu=1.0] [RUN 3/3] UNSTABLE after 0.0s - skipping
+[2026-03-29 09:03:28] [PHASE 1]   Stable modes (>=2/3 runs): 3
+[2026-03-29 09:03:28] [PHASE 1]     f=0.102274, amp=9.61e-04, consistency=0.63
+[2026-03-29 09:03:28] [PHASE 1]     f=0.141820, amp=1.45e-03, consistency=0.53
+[2026-03-29 09:03:28] [PHASE 1]     f=0.630592, amp=1.07e-02, consistency=0.35
+[2026-03-29 09:03:28] [PHASE 1]   Ratio matches (within 10%): 0, score=0.00
+[2026-03-29 09:03:28] [PHASE 1]   No Koide matches found
+[2026-03-29 09:03:28] [PHASE 1] 
+[2026-03-29 09:03:28] [PHASE 1] ============================================================
+[2026-03-29 09:03:28] [PHASE 1] [15/30] lam=-1.0, mu=2.0
+[2026-03-29 09:03:28] [PHASE 1] ============================================================
+[2026-03-29 09:03:28] [PHASE 1]   [lam=-1.0, mu=2.0] [RUN 1/3] seed=15042
+[2026-03-29 09:03:28] [PHASE 1]     Step 1000: NaN/Inf detected, aborting run
+[2026-03-29 09:03:28] [PHASE 1]   [lam=-1.0, mu=2.0] [RUN 1/3] UNSTABLE after 0.0s - skipping
+[2026-03-29 09:03:28] [PHASE 1]   [lam=-1.0, mu=2.0] [RUN 2/3] seed=15049
+[2026-03-29 09:03:28] [PHASE 1]     Step 1000: NaN/Inf detected, aborting run
+[2026-03-29 09:03:28] [PHASE 1]   [lam=-1.0, mu=2.0] [RUN 2/3] UNSTABLE after 0.0s - skipping
+[2026-03-29 09:03:28] [PHASE 1]   [lam=-1.0, mu=2.0] [RUN 3/3] seed=15056
+[2026-03-29 09:03:28] [PHASE 1]     Step 1000: NaN/Inf detected, aborting run
+[2026-03-29 09:03:28] [PHASE 1]   [lam=-1.0, mu=2.0] [RUN 3/3] UNSTABLE after 0.0s - skipping
+[2026-03-29 09:03:28] [PHASE 1]   Stable modes (>=2/3 runs): 0
+[2026-03-29 09:03:28] [PHASE 1]   Ratio matches (within 10%): 0, score=0.00
+[2026-03-29 09:03:28] [PHASE 1]   No Koide matches found
+[2026-03-29 09:03:28] [PHASE 1] Intermediate results saved (15 combos)
+[2026-03-29 09:03:28] [PHASE 1] 
+[2026-03-29 09:03:28] [PHASE 1] ============================================================
+[2026-03-29 09:03:28] [PHASE 1] [16/30] lam=-2.0, mu=0.01
+[2026-03-29 09:03:28] [PHASE 1] ============================================================
+[2026-03-29 09:03:28] [PHASE 1]   [lam=-2.0, mu=0.01] [RUN 1/3] seed=16042
+[2026-03-29 09:03:28] [PHASE 1]     Step 10000/65536 [transient]: max|u|=0.9882, energy=3827.8835
+[2026-03-29 09:03:29] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.8931, energy=2331.7436
+[2026-03-29 09:03:29] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.6404, energy=1417.4287
+[2026-03-29 09:03:30] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.5363, energy=860.4106
+[2026-03-29 09:03:30] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3785, energy=522.4270
+[2026-03-29 09:03:30] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.2956, energy=317.2666
+[2026-03-29 09:03:31] [PHASE 1]   [lam=-2.0, mu=0.01] [RUN 1/3] completed in 2.8s
+[2026-03-29 09:03:31] [PHASE 1]   [lam=-2.0, mu=0.01] [RUN 1/3] raw peaks across 50 nodes: 686
+[2026-03-29 09:03:31] [PHASE 1]   [lam=-2.0, mu=0.01] [RUN 1/3] consistent peaks (>30% nodes): 6
+[2026-03-29 09:03:31] [PHASE 1]     f=0.033589, amp=1.01e-03, nodes=100%
+[2026-03-29 09:03:31] [PHASE 1]     f=0.104864, amp=1.20e-03, nodes=74%
+[2026-03-29 09:03:31] [PHASE 1]     f=0.144117, amp=1.65e-03, nodes=50%
+[2026-03-29 09:03:31] [PHASE 1]     f=0.240389, amp=2.18e-03, nodes=34%
+[2026-03-29 09:03:31] [PHASE 1]     f=0.527986, amp=8.85e-03, nodes=34%
+[2026-03-29 09:03:31] [PHASE 1]     f=0.628158, amp=1.60e-02, nodes=36%
+[2026-03-29 09:03:31] [PHASE 1]   [lam=-2.0, mu=0.01] [RUN 2/3] seed=16049
+[2026-03-29 09:03:31] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.2278, energy=3839.6096
+[2026-03-29 09:03:32] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.8273, energy=2338.6788
+[2026-03-29 09:03:32] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.6300, energy=1419.4518
+[2026-03-29 09:03:32] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.6217, energy=862.7902
+[2026-03-29 09:03:33] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3600, energy=523.7407
+[2026-03-29 09:03:33] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.2790, energy=317.9462
+[2026-03-29 09:03:34] [PHASE 1]   [lam=-2.0, mu=0.01] [RUN 2/3] completed in 2.8s
+[2026-03-29 09:03:34] [PHASE 1]   [lam=-2.0, mu=0.01] [RUN 2/3] raw peaks across 50 nodes: 645
+[2026-03-29 09:03:34] [PHASE 1]   [lam=-2.0, mu=0.01] [RUN 2/3] consistent peaks (>30% nodes): 7
+[2026-03-29 09:03:34] [PHASE 1]     f=0.105088, amp=1.10e-03, nodes=76%
+[2026-03-29 09:03:34] [PHASE 1]     f=0.143323, amp=1.87e-03, nodes=44%
+[2026-03-29 09:03:34] [PHASE 1]     f=0.239991, amp=2.84e-03, nodes=40%
+[2026-03-29 09:03:34] [PHASE 1]     f=0.348629, amp=3.96e-03, nodes=32%
+[2026-03-29 09:03:34] [PHASE 1]     f=0.414998, amp=5.38e-03, nodes=32%
+[2026-03-29 09:03:34] [PHASE 1]     f=0.625385, amp=1.48e-02, nodes=30%
+[2026-03-29 09:03:34] [PHASE 1]     f=0.632157, amp=1.46e-02, nodes=34%
+[2026-03-29 09:03:34] [PHASE 1]   [lam=-2.0, mu=0.01] [RUN 3/3] seed=16056
+[2026-03-29 09:03:34] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.3075, energy=3865.2793
+[2026-03-29 09:03:34] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.9643, energy=2356.4848
+[2026-03-29 09:03:35] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.6844, energy=1431.6132
+[2026-03-29 09:03:35] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.5099, energy=869.0450
+[2026-03-29 09:03:36] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.4220, energy=527.7228
+[2026-03-29 09:03:36] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3668, energy=320.3160
+[2026-03-29 09:03:36] [PHASE 1]   [lam=-2.0, mu=0.01] [RUN 3/3] completed in 2.8s
+[2026-03-29 09:03:36] [PHASE 1]   [lam=-2.0, mu=0.01] [RUN 3/3] raw peaks across 50 nodes: 690
+[2026-03-29 09:03:36] [PHASE 1]   [lam=-2.0, mu=0.01] [RUN 3/3] consistent peaks (>30% nodes): 6
+[2026-03-29 09:03:36] [PHASE 1]     f=0.033846, amp=6.78e-04, nodes=86%
+[2026-03-29 09:03:36] [PHASE 1]     f=0.105110, amp=9.99e-04, nodes=82%
+[2026-03-29 09:03:36] [PHASE 1]     f=0.143433, amp=1.76e-03, nodes=40%
+[2026-03-29 09:03:36] [PHASE 1]     f=0.144743, amp=1.71e-03, nodes=34%
+[2026-03-29 09:03:36] [PHASE 1]     f=0.349369, amp=4.55e-03, nodes=34%
+[2026-03-29 09:03:36] [PHASE 1]     f=0.630645, amp=1.34e-02, nodes=32%
+[2026-03-29 09:03:36] [PHASE 1]   Stable modes (>=2/3 runs): 6
+[2026-03-29 09:03:36] [PHASE 1]     f=0.033717, amp=8.42e-04, consistency=0.93
+[2026-03-29 09:03:36] [PHASE 1]     f=0.105021, amp=1.10e-03, consistency=0.77
+[2026-03-29 09:03:36] [PHASE 1]     f=0.143904, amp=1.75e-03, consistency=0.42
+[2026-03-29 09:03:36] [PHASE 1]     f=0.240190, amp=2.51e-03, consistency=0.37
+[2026-03-29 09:03:36] [PHASE 1]     f=0.348999, amp=4.26e-03, consistency=0.33
+[2026-03-29 09:03:36] [PHASE 1]     f=0.629086, amp=1.47e-02, consistency=0.33
+[2026-03-29 09:03:36] [PHASE 1]   Ratio matches (within 10%): 3, score=84.32
+[2026-03-29 09:03:36] [PHASE 1]     bottom/charm: target=3.266, measured=3.323, error=0.0175 (1.75%)
+[2026-03-29 09:03:36] [PHASE 1]     down/up: target=2.136, measured=2.287, error=0.0707 (7.07%)
+[2026-03-29 09:03:36] [PHASE 1]     strange/down: target=20.210, measured=18.658, error=0.0768 (7.68%)
+[2026-03-29 09:03:36] [PHASE 1]   No Koide matches found
+[2026-03-29 09:03:36] [PHASE 1] 
+[2026-03-29 09:03:36] [PHASE 1] ============================================================
+[2026-03-29 09:03:36] [PHASE 1] [17/30] lam=-2.0, mu=0.1
+[2026-03-29 09:03:36] [PHASE 1] ============================================================
+[2026-03-29 09:03:36] [PHASE 1]   [lam=-2.0, mu=0.1] [RUN 1/3] seed=17042
+[2026-03-29 09:03:37] [PHASE 1]     Step 10000/65536 [transient]: max|u|=0.9190, energy=3740.4702
+[2026-03-29 09:03:37] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.8571, energy=2279.3362
+[2026-03-29 09:03:38] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.6352, energy=1383.7476
+[2026-03-29 09:03:38] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.4838, energy=840.4517
+[2026-03-29 09:03:39] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3777, energy=510.2678
+[2026-03-29 09:03:39] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.2691, energy=309.8335
+[2026-03-29 09:03:39] [PHASE 1]   [lam=-2.0, mu=0.1] [RUN 1/3] completed in 2.8s
+[2026-03-29 09:03:39] [PHASE 1]   [lam=-2.0, mu=0.1] [RUN 1/3] raw peaks across 50 nodes: 641
+[2026-03-29 09:03:39] [PHASE 1]   [lam=-2.0, mu=0.1] [RUN 1/3] consistent peaks (>30% nodes): 5
+[2026-03-29 09:03:39] [PHASE 1]     f=0.104878, amp=1.75e-03, nodes=82%
+[2026-03-29 09:03:39] [PHASE 1]     f=0.143508, amp=1.73e-03, nodes=44%
+[2026-03-29 09:03:39] [PHASE 1]     f=0.173758, amp=1.46e-03, nodes=32%
+[2026-03-29 09:03:39] [PHASE 1]     f=0.349018, amp=4.47e-03, nodes=32%
+[2026-03-29 09:03:39] [PHASE 1]     f=0.526065, amp=8.57e-03, nodes=34%
+[2026-03-29 09:03:39] [PHASE 1]   [lam=-2.0, mu=0.1] [RUN 2/3] seed=17049
+[2026-03-29 09:03:40] [PHASE 1]     Step 10000/65536 [transient]: max|u|=0.9456, energy=3609.5402
+[2026-03-29 09:03:40] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.8885, energy=2204.9640
+[2026-03-29 09:03:41] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.6743, energy=1336.9410
+[2026-03-29 09:03:41] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.4841, energy=811.8791
+[2026-03-29 09:03:41] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.4144, energy=492.7151
+[2026-03-29 09:03:42] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3155, energy=299.1561
+[2026-03-29 09:03:42] [PHASE 1]   [lam=-2.0, mu=0.1] [RUN 2/3] completed in 2.7s
+[2026-03-29 09:03:42] [PHASE 1]   [lam=-2.0, mu=0.1] [RUN 2/3] raw peaks across 50 nodes: 703
+[2026-03-29 09:03:42] [PHASE 1]   [lam=-2.0, mu=0.1] [RUN 2/3] consistent peaks (>30% nodes): 6
+[2026-03-29 09:03:42] [PHASE 1]     f=0.032567, amp=7.19e-04, nodes=92%
+[2026-03-29 09:03:42] [PHASE 1]     f=0.104787, amp=1.41e-03, nodes=90%
+[2026-03-29 09:03:42] [PHASE 1]     f=0.142916, amp=1.96e-03, nodes=34%
+[2026-03-29 09:03:42] [PHASE 1]     f=0.144219, amp=2.34e-03, nodes=30%
+[2026-03-29 09:03:42] [PHASE 1]     f=0.174010, amp=2.14e-03, nodes=30%
+[2026-03-29 09:03:42] [PHASE 1]     f=0.349788, amp=3.45e-03, nodes=30%
+[2026-03-29 09:03:42] [PHASE 1]   [lam=-2.0, mu=0.1] [RUN 3/3] seed=17056
+[2026-03-29 09:03:42] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.1049, energy=3638.5527
+[2026-03-29 09:03:43] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.8497, energy=2217.7108
+[2026-03-29 09:03:43] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.6975, energy=1346.3954
+[2026-03-29 09:03:44] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.4641, energy=817.6691
+[2026-03-29 09:03:44] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.4103, energy=496.3316
+[2026-03-29 09:03:45] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.2525, energy=301.2092
+[2026-03-29 09:03:45] [PHASE 1]   [lam=-2.0, mu=0.1] [RUN 3/3] completed in 2.7s
+[2026-03-29 09:03:45] [PHASE 1]   [lam=-2.0, mu=0.1] [RUN 3/3] raw peaks across 50 nodes: 658
+[2026-03-29 09:03:45] [PHASE 1]   [lam=-2.0, mu=0.1] [RUN 3/3] consistent peaks (>30% nodes): 4
+[2026-03-29 09:03:45] [PHASE 1]     f=0.032712, amp=4.02e-04, nodes=32%
+[2026-03-29 09:03:45] [PHASE 1]     f=0.104720, amp=1.65e-03, nodes=90%
+[2026-03-29 09:03:45] [PHASE 1]     f=0.143520, amp=2.15e-03, nodes=60%
+[2026-03-29 09:03:45] [PHASE 1]     f=0.631953, amp=1.28e-02, nodes=46%
+[2026-03-29 09:03:45] [PHASE 1]   Stable modes (>=2/3 runs): 5
+[2026-03-29 09:03:45] [PHASE 1]     f=0.032640, amp=5.61e-04, consistency=0.62
+[2026-03-29 09:03:45] [PHASE 1]     f=0.104795, amp=1.60e-03, consistency=0.87
+[2026-03-29 09:03:45] [PHASE 1]     f=0.143541, amp=2.05e-03, consistency=0.42
+[2026-03-29 09:03:45] [PHASE 1]     f=0.173884, amp=1.80e-03, consistency=0.31
+[2026-03-29 09:03:45] [PHASE 1]     f=0.349403, amp=3.96e-03, consistency=0.31
+[2026-03-29 09:03:45] [PHASE 1]   Ratio matches (within 10%): 2, score=75.88
+[2026-03-29 09:03:45] [PHASE 1]     bottom/charm: target=3.266, measured=3.211, error=0.0169 (1.69%)
+[2026-03-29 09:03:45] [PHASE 1]     down/up: target=2.136, measured=2.009, error=0.0593 (5.93%)
+[2026-03-29 09:03:45] [PHASE 1]   No Koide matches found
+[2026-03-29 09:03:45] [PHASE 1] 
+[2026-03-29 09:03:45] [PHASE 1] ============================================================
+[2026-03-29 09:03:45] [PHASE 1] [18/30] lam=-2.0, mu=0.5
+[2026-03-29 09:03:45] [PHASE 1] ============================================================
+[2026-03-29 09:03:45] [PHASE 1]   [lam=-2.0, mu=0.5] [RUN 1/3] seed=18042
+[2026-03-29 09:03:45] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.0133, energy=3743.9094
+[2026-03-29 09:03:46] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.7073, energy=2287.8465
+[2026-03-29 09:03:46] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.7021, energy=1387.5223
+[2026-03-29 09:03:46] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.4941, energy=843.0762
+[2026-03-29 09:03:47] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.4174, energy=511.3867
+[2026-03-29 09:03:47] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3205, energy=310.2839
+[2026-03-29 09:03:48] [PHASE 1]   [lam=-2.0, mu=0.5] [RUN 1/3] completed in 2.7s
+[2026-03-29 09:03:48] [PHASE 1]   [lam=-2.0, mu=0.5] [RUN 1/3] raw peaks across 50 nodes: 663
+[2026-03-29 09:03:48] [PHASE 1]   [lam=-2.0, mu=0.5] [RUN 1/3] consistent peaks (>30% nodes): 5
+[2026-03-29 09:03:48] [PHASE 1]     f=0.033049, amp=4.44e-04, nodes=38%
+[2026-03-29 09:03:48] [PHASE 1]     f=0.104942, amp=1.88e-03, nodes=82%
+[2026-03-29 09:03:48] [PHASE 1]     f=0.143215, amp=1.74e-03, nodes=48%
+[2026-03-29 09:03:48] [PHASE 1]     f=0.144778, amp=1.43e-03, nodes=30%
+[2026-03-29 09:03:48] [PHASE 1]     f=0.634462, amp=1.22e-02, nodes=30%
+[2026-03-29 09:03:48] [PHASE 1]   [lam=-2.0, mu=0.5] [RUN 2/3] seed=18049
+[2026-03-29 09:03:48] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.0979, energy=3737.9927
+[2026-03-29 09:03:48] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.8192, energy=2282.7490
+[2026-03-29 09:03:49] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.5936, energy=1385.2892
+[2026-03-29 09:03:49] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.4737, energy=840.9990
+[2026-03-29 09:03:50] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3782, energy=510.4042
+[2026-03-29 09:03:50] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3029, energy=309.7093
+[2026-03-29 09:03:50] [PHASE 1]   [lam=-2.0, mu=0.5] [RUN 2/3] completed in 2.8s
+[2026-03-29 09:03:50] [PHASE 1]   [lam=-2.0, mu=0.5] [RUN 2/3] raw peaks across 50 nodes: 655
+[2026-03-29 09:03:50] [PHASE 1]   [lam=-2.0, mu=0.5] [RUN 2/3] consistent peaks (>30% nodes): 4
+[2026-03-29 09:03:50] [PHASE 1]     f=0.033087, amp=1.51e-03, nodes=100%
+[2026-03-29 09:03:50] [PHASE 1]     f=0.104827, amp=8.63e-04, nodes=52%
+[2026-03-29 09:03:50] [PHASE 1]     f=0.143435, amp=1.95e-03, nodes=48%
+[2026-03-29 09:03:50] [PHASE 1]     f=0.625328, amp=1.41e-02, nodes=30%
+[2026-03-29 09:03:50] [PHASE 1]   [lam=-2.0, mu=0.5] [RUN 3/3] seed=18056
+[2026-03-29 09:03:51] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.0577, energy=3749.5214
+[2026-03-29 09:03:51] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.7938, energy=2291.2052
+[2026-03-29 09:03:52] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.5872, energy=1391.0708
+[2026-03-29 09:03:52] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.4811, energy=844.4323
+[2026-03-29 09:03:53] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.4075, energy=512.5509
+[2026-03-29 09:03:53] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3423, energy=311.0143
+[2026-03-29 09:03:53] [PHASE 1]   [lam=-2.0, mu=0.5] [RUN 3/3] completed in 2.8s
+[2026-03-29 09:03:53] [PHASE 1]   [lam=-2.0, mu=0.5] [RUN 3/3] raw peaks across 50 nodes: 634
+[2026-03-29 09:03:53] [PHASE 1]   [lam=-2.0, mu=0.5] [RUN 3/3] consistent peaks (>30% nodes): 5
+[2026-03-29 09:03:53] [PHASE 1]     f=0.104891, amp=8.71e-04, nodes=66%
+[2026-03-29 09:03:53] [PHASE 1]     f=0.143707, amp=1.64e-03, nodes=40%
+[2026-03-29 09:03:53] [PHASE 1]     f=0.144938, amp=1.71e-03, nodes=46%
+[2026-03-29 09:03:53] [PHASE 1]     f=0.348721, amp=3.76e-03, nodes=30%
+[2026-03-29 09:03:53] [PHASE 1]     f=0.629957, amp=1.35e-02, nodes=34%
+[2026-03-29 09:03:53] [PHASE 1]   Stable modes (>=2/3 runs): 4
+[2026-03-29 09:03:53] [PHASE 1]     f=0.033068, amp=9.76e-04, consistency=0.69
+[2026-03-29 09:03:53] [PHASE 1]     f=0.104887, amp=1.20e-03, consistency=0.67
+[2026-03-29 09:03:53] [PHASE 1]     f=0.144015, amp=1.69e-03, consistency=0.42
+[2026-03-29 09:03:53] [PHASE 1]     f=0.627643, amp=1.38e-02, consistency=0.32
+[2026-03-29 09:03:53] [PHASE 1]   Ratio matches (within 10%): 2, score=51.13
+[2026-03-29 09:03:53] [PHASE 1]     bottom/charm: target=3.266, measured=3.172, error=0.0288 (2.88%)
+[2026-03-29 09:03:53] [PHASE 1]     strange/down: target=20.210, measured=18.980, error=0.0608 (6.08%)
+[2026-03-29 09:03:53] [PHASE 1]   No Koide matches found
+[2026-03-29 09:03:53] [PHASE 1] 
+[2026-03-29 09:03:53] [PHASE 1] ============================================================
+[2026-03-29 09:03:53] [PHASE 1] [19/30] lam=-2.0, mu=1.0
+[2026-03-29 09:03:53] [PHASE 1] ============================================================
+[2026-03-29 09:03:53] [PHASE 1]   [lam=-2.0, mu=1.0] [RUN 1/3] seed=19042
+[2026-03-29 09:03:54] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.0563, energy=3662.5939
+[2026-03-29 09:03:54] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.9228, energy=2230.2070
+[2026-03-29 09:03:55] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.5121, energy=1357.8412
+[2026-03-29 09:03:55] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.5325, energy=824.0399
+[2026-03-29 09:03:55] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3685, energy=500.2533
+[2026-03-29 09:03:56] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.2902, energy=303.3708
+[2026-03-29 09:03:56] [PHASE 1]   [lam=-2.0, mu=1.0] [RUN 1/3] completed in 2.8s
+[2026-03-29 09:03:56] [PHASE 1]   [lam=-2.0, mu=1.0] [RUN 1/3] raw peaks across 50 nodes: 693
+[2026-03-29 09:03:56] [PHASE 1]   [lam=-2.0, mu=1.0] [RUN 1/3] consistent peaks (>30% nodes): 4
+[2026-03-29 09:03:56] [PHASE 1]     f=0.032564, amp=1.05e-03, nodes=100%
+[2026-03-29 09:03:56] [PHASE 1]     f=0.104682, amp=1.54e-03, nodes=96%
+[2026-03-29 09:03:56] [PHASE 1]     f=0.142943, amp=1.96e-03, nodes=32%
+[2026-03-29 09:03:56] [PHASE 1]     f=0.630666, amp=1.35e-02, nodes=40%
+[2026-03-29 09:03:56] [PHASE 1]   [lam=-2.0, mu=1.0] [RUN 2/3] seed=19049
+[2026-03-29 09:03:57] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.0835, energy=3652.9216
+[2026-03-29 09:03:57] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.8226, energy=2225.1895
+[2026-03-29 09:03:57] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.6208, energy=1353.9370
+[2026-03-29 09:03:58] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.5034, energy=821.8659
+[2026-03-29 09:03:58] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3624, energy=498.9994
+[2026-03-29 09:03:59] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3196, energy=302.4967
+[2026-03-29 09:03:59] [PHASE 1]   [lam=-2.0, mu=1.0] [RUN 2/3] completed in 2.8s
+[2026-03-29 09:03:59] [PHASE 1]   [lam=-2.0, mu=1.0] [RUN 2/3] raw peaks across 50 nodes: 629
+[2026-03-29 09:03:59] [PHASE 1]   [lam=-2.0, mu=1.0] [RUN 2/3] consistent peaks (>30% nodes): 5
+[2026-03-29 09:03:59] [PHASE 1]     f=0.104665, amp=1.32e-03, nodes=74%
+[2026-03-29 09:03:59] [PHASE 1]     f=0.143072, amp=2.37e-03, nodes=34%
+[2026-03-29 09:03:59] [PHASE 1]     f=0.349098, amp=4.51e-03, nodes=50%
+[2026-03-29 09:03:59] [PHASE 1]     f=0.411168, amp=4.58e-03, nodes=30%
+[2026-03-29 09:03:59] [PHASE 1]     f=0.629575, amp=1.30e-02, nodes=36%
+[2026-03-29 09:03:59] [PHASE 1]   [lam=-2.0, mu=1.0] [RUN 3/3] seed=19056
+[2026-03-29 09:03:59] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.2900, energy=3633.3800
+[2026-03-29 09:04:00] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.8660, energy=2212.8245
+[2026-03-29 09:04:00] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.6335, energy=1346.0318
+[2026-03-29 09:04:01] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.4903, energy=817.2596
+[2026-03-29 09:04:01] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3709, energy=496.0283
+[2026-03-29 09:04:02] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.2817, energy=300.8165
+[2026-03-29 09:04:02] [PHASE 1]   [lam=-2.0, mu=1.0] [RUN 3/3] completed in 2.8s
+[2026-03-29 09:04:02] [PHASE 1]   [lam=-2.0, mu=1.0] [RUN 3/3] raw peaks across 50 nodes: 675
+[2026-03-29 09:04:02] [PHASE 1]   [lam=-2.0, mu=1.0] [RUN 3/3] consistent peaks (>30% nodes): 5
+[2026-03-29 09:04:02] [PHASE 1]     f=0.032720, amp=6.02e-04, nodes=80%
+[2026-03-29 09:04:02] [PHASE 1]     f=0.104691, amp=1.80e-03, nodes=92%
+[2026-03-29 09:04:02] [PHASE 1]     f=0.143762, amp=1.98e-03, nodes=62%
+[2026-03-29 09:04:02] [PHASE 1]     f=0.526742, amp=7.47e-03, nodes=36%
+[2026-03-29 09:04:02] [PHASE 1]     f=0.630322, amp=1.29e-02, nodes=40%
+[2026-03-29 09:04:02] [PHASE 1]   Stable modes (>=2/3 runs): 4
+[2026-03-29 09:04:02] [PHASE 1]     f=0.032642, amp=8.28e-04, consistency=0.90
+[2026-03-29 09:04:02] [PHASE 1]     f=0.104679, amp=1.55e-03, consistency=0.87
+[2026-03-29 09:04:02] [PHASE 1]     f=0.143259, amp=2.10e-03, consistency=0.43
+[2026-03-29 09:04:02] [PHASE 1]     f=0.630188, amp=1.31e-02, consistency=0.39
+[2026-03-29 09:04:02] [PHASE 1]   Ratio matches (within 10%): 2, score=77.63
+[2026-03-29 09:04:02] [PHASE 1]     bottom/charm: target=3.266, measured=3.207, error=0.0181 (1.81%)
+[2026-03-29 09:04:02] [PHASE 1]     strange/down: target=20.210, measured=19.306, error=0.0447 (4.47%)
+[2026-03-29 09:04:02] [PHASE 1]   No Koide matches found
+[2026-03-29 09:04:02] [PHASE 1] 
+[2026-03-29 09:04:02] [PHASE 1] ============================================================
+[2026-03-29 09:04:02] [PHASE 1] [20/30] lam=-2.0, mu=2.0
+[2026-03-29 09:04:02] [PHASE 1] ============================================================
+[2026-03-29 09:04:02] [PHASE 1]   [lam=-2.0, mu=2.0] [RUN 1/3] seed=20042
+[2026-03-29 09:04:02] [PHASE 1]     Step 1000: NaN/Inf detected, aborting run
+[2026-03-29 09:04:02] [PHASE 1]   [lam=-2.0, mu=2.0] [RUN 1/3] UNSTABLE after 0.0s - skipping
+[2026-03-29 09:04:02] [PHASE 1]   [lam=-2.0, mu=2.0] [RUN 2/3] seed=20049
+[2026-03-29 09:04:02] [PHASE 1]     Step 1000: NaN/Inf detected, aborting run
+[2026-03-29 09:04:02] [PHASE 1]   [lam=-2.0, mu=2.0] [RUN 2/3] UNSTABLE after 0.0s - skipping
+[2026-03-29 09:04:02] [PHASE 1]   [lam=-2.0, mu=2.0] [RUN 3/3] seed=20056
+[2026-03-29 09:04:02] [PHASE 1]     Step 1000: NaN/Inf detected, aborting run
+[2026-03-29 09:04:02] [PHASE 1]   [lam=-2.0, mu=2.0] [RUN 3/3] UNSTABLE after 0.0s - skipping
+[2026-03-29 09:04:02] [PHASE 1]   Stable modes (>=2/3 runs): 0
+[2026-03-29 09:04:02] [PHASE 1]   Ratio matches (within 10%): 0, score=0.00
+[2026-03-29 09:04:02] [PHASE 1]   No Koide matches found
+[2026-03-29 09:04:02] [PHASE 1] Intermediate results saved (20 combos)
+[2026-03-29 09:04:02] [PHASE 1] 
+[2026-03-29 09:04:02] [PHASE 1] ============================================================
+[2026-03-29 09:04:02] [PHASE 1] [21/30] lam=-5.0, mu=0.01
+[2026-03-29 09:04:02] [PHASE 1] ============================================================
+[2026-03-29 09:04:02] [PHASE 1]   [lam=-5.0, mu=0.01] [RUN 1/3] seed=21042
+[2026-03-29 09:04:02] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.0570, energy=3818.6691
+[2026-03-29 09:04:03] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.8442, energy=2340.5565
+[2026-03-29 09:04:03] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.6396, energy=1425.4671
+[2026-03-29 09:04:04] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.5212, energy=867.3788
+[2026-03-29 09:04:04] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.4032, energy=527.3209
+[2026-03-29 09:04:05] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.2898, energy=320.2203
+[2026-03-29 09:04:05] [PHASE 1]   [lam=-5.0, mu=0.01] [RUN 1/3] completed in 2.8s
+[2026-03-29 09:04:05] [PHASE 1]   [lam=-5.0, mu=0.01] [RUN 1/3] raw peaks across 50 nodes: 690
+[2026-03-29 09:04:05] [PHASE 1]   [lam=-5.0, mu=0.01] [RUN 1/3] consistent peaks (>30% nodes): 6
+[2026-03-29 09:04:05] [PHASE 1]     f=0.053576, amp=1.72e-03, nodes=100%
+[2026-03-29 09:04:05] [PHASE 1]     f=0.113021, amp=1.53e-03, nodes=68%
+[2026-03-29 09:04:05] [PHASE 1]     f=0.149514, amp=2.05e-03, nodes=52%
+[2026-03-29 09:04:05] [PHASE 1]     f=0.177870, amp=2.15e-03, nodes=34%
+[2026-03-29 09:04:05] [PHASE 1]     f=0.529054, amp=8.10e-03, nodes=42%
+[2026-03-29 09:04:05] [PHASE 1]     f=0.630799, amp=1.40e-02, nodes=42%
+[2026-03-29 09:04:05] [PHASE 1]   [lam=-5.0, mu=0.01] [RUN 2/3] seed=21049
+[2026-03-29 09:04:05] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.1697, energy=4054.7228
+[2026-03-29 09:04:06] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.8864, energy=2486.4292
+[2026-03-29 09:04:06] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.6461, energy=1515.6683
+[2026-03-29 09:04:07] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.5463, energy=922.6363
+[2026-03-29 09:04:07] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3641, energy=560.8478
+[2026-03-29 09:04:07] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3318, energy=340.6319
+[2026-03-29 09:04:08] [PHASE 1]   [lam=-5.0, mu=0.01] [RUN 2/3] completed in 2.8s
+[2026-03-29 09:04:08] [PHASE 1]   [lam=-5.0, mu=0.01] [RUN 2/3] raw peaks across 50 nodes: 675
+[2026-03-29 09:04:08] [PHASE 1]   [lam=-5.0, mu=0.01] [RUN 2/3] consistent peaks (>30% nodes): 5
+[2026-03-29 09:04:08] [PHASE 1]     f=0.054415, amp=1.14e-03, nodes=96%
+[2026-03-29 09:04:08] [PHASE 1]     f=0.113608, amp=1.95e-03, nodes=90%
+[2026-03-29 09:04:08] [PHASE 1]     f=0.149936, amp=1.87e-03, nodes=66%
+[2026-03-29 09:04:08] [PHASE 1]     f=0.347217, amp=3.34e-03, nodes=30%
+[2026-03-29 09:04:08] [PHASE 1]     f=0.631924, amp=1.69e-02, nodes=32%
+[2026-03-29 09:04:08] [PHASE 1]   [lam=-5.0, mu=0.01] [RUN 3/3] seed=21056
+[2026-03-29 09:04:08] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.0845, energy=4020.4592
+[2026-03-29 09:04:09] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.9535, energy=2461.7151
+[2026-03-29 09:04:09] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.6257, energy=1502.3552
+[2026-03-29 09:04:09] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.4798, energy=914.7924
+[2026-03-29 09:04:10] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3555, energy=555.8264
+[2026-03-29 09:04:10] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.2998, energy=337.5471
+[2026-03-29 09:04:10] [PHASE 1]   [lam=-5.0, mu=0.01] [RUN 3/3] completed in 2.7s
+[2026-03-29 09:04:10] [PHASE 1]   [lam=-5.0, mu=0.01] [RUN 3/3] raw peaks across 50 nodes: 643
+[2026-03-29 09:04:10] [PHASE 1]   [lam=-5.0, mu=0.01] [RUN 3/3] consistent peaks (>30% nodes): 5
+[2026-03-29 09:04:10] [PHASE 1]     f=0.054422, amp=5.22e-04, nodes=44%
+[2026-03-29 09:04:10] [PHASE 1]     f=0.113616, amp=1.49e-03, nodes=66%
+[2026-03-29 09:04:10] [PHASE 1]     f=0.150354, amp=2.01e-03, nodes=70%
+[2026-03-29 09:04:10] [PHASE 1]     f=0.414147, amp=5.54e-03, nodes=38%
+[2026-03-29 09:04:10] [PHASE 1]     f=0.631801, amp=1.29e-02, nodes=32%
+[2026-03-29 09:04:10] [PHASE 1]   Stable modes (>=2/3 runs): 4
+[2026-03-29 09:04:10] [PHASE 1]     f=0.054419, amp=8.29e-04, consistency=0.70
+[2026-03-29 09:04:10] [PHASE 1]     f=0.113415, amp=1.66e-03, consistency=0.75
+[2026-03-29 09:04:10] [PHASE 1]     f=0.149935, amp=1.98e-03, consistency=0.63
+[2026-03-29 09:04:10] [PHASE 1]     f=0.631508, amp=1.46e-02, consistency=0.35
+[2026-03-29 09:04:10] [PHASE 1]   Ratio matches (within 10%): 1, score=41.17
+[2026-03-29 09:04:10] [PHASE 1]     down/up: target=2.136, measured=2.084, error=0.0243 (2.43%)
+[2026-03-29 09:04:10] [PHASE 1]   No Koide matches found
+[2026-03-29 09:04:10] [PHASE 1] 
+[2026-03-29 09:04:10] [PHASE 1] ============================================================
+[2026-03-29 09:04:10] [PHASE 1] [22/30] lam=-5.0, mu=0.1
+[2026-03-29 09:04:10] [PHASE 1] ============================================================
+[2026-03-29 09:04:10] [PHASE 1]   [lam=-5.0, mu=0.1] [RUN 1/3] seed=22042
+[2026-03-29 09:04:11] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.2074, energy=3954.8858
+[2026-03-29 09:04:11] [PHASE 1]     Step 20000/65536 [transient]: max|u|=1.2047, energy=2403.1179
+[2026-03-29 09:04:12] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.6244, energy=1470.8754
+[2026-03-29 09:04:12] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.4723, energy=895.0475
+[2026-03-29 09:04:13] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3968, energy=544.0043
+[2026-03-29 09:04:13] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3503, energy=330.3558
+[2026-03-29 09:04:13] [PHASE 1]   [lam=-5.0, mu=0.1] [RUN 1/3] completed in 2.7s
+[2026-03-29 09:04:13] [PHASE 1]   [lam=-5.0, mu=0.1] [RUN 1/3] raw peaks across 50 nodes: 653
+[2026-03-29 09:04:13] [PHASE 1]   [lam=-5.0, mu=0.1] [RUN 1/3] consistent peaks (>30% nodes): 5
+[2026-03-29 09:04:13] [PHASE 1]     f=0.054099, amp=6.46e-04, nodes=78%
+[2026-03-29 09:04:13] [PHASE 1]     f=0.113477, amp=2.09e-03, nodes=80%
+[2026-03-29 09:04:13] [PHASE 1]     f=0.149886, amp=2.38e-03, nodes=66%
+[2026-03-29 09:04:13] [PHASE 1]     f=0.349137, amp=3.73e-03, nodes=38%
+[2026-03-29 09:04:13] [PHASE 1]     f=0.606337, amp=1.66e-02, nodes=32%
+[2026-03-29 09:04:13] [PHASE 1]   [lam=-5.0, mu=0.1] [RUN 2/3] seed=22049
+[2026-03-29 09:04:14] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.3432, energy=3784.3222
+[2026-03-29 09:04:14] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.7538, energy=2314.9699
+[2026-03-29 09:04:15] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.5996, energy=1409.3151
+[2026-03-29 09:04:15] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.4554, energy=857.8944
+[2026-03-29 09:04:15] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3549, energy=521.4895
+[2026-03-29 09:04:16] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.2896, energy=316.7385
+[2026-03-29 09:04:16] [PHASE 1]   [lam=-5.0, mu=0.1] [RUN 2/3] completed in 2.8s
+[2026-03-29 09:04:16] [PHASE 1]   [lam=-5.0, mu=0.1] [RUN 2/3] raw peaks across 50 nodes: 643
+[2026-03-29 09:04:16] [PHASE 1]   [lam=-5.0, mu=0.1] [RUN 2/3] consistent peaks (>30% nodes): 5
+[2026-03-29 09:04:16] [PHASE 1]     f=0.052676, amp=4.50e-04, nodes=36%
+[2026-03-29 09:04:16] [PHASE 1]     f=0.113040, amp=1.58e-03, nodes=74%
+[2026-03-29 09:04:16] [PHASE 1]     f=0.149536, amp=2.00e-03, nodes=82%
+[2026-03-29 09:04:16] [PHASE 1]     f=0.527434, amp=9.54e-03, nodes=32%
+[2026-03-29 09:04:16] [PHASE 1]     f=0.631523, amp=1.66e-02, nodes=52%
+[2026-03-29 09:04:16] [PHASE 1]   [lam=-5.0, mu=0.1] [RUN 3/3] seed=22056
+[2026-03-29 09:04:17] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.1359, energy=3808.8609
+[2026-03-29 09:04:17] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.8732, energy=2329.5605
+[2026-03-29 09:04:17] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.6244, energy=1418.1189
+[2026-03-29 09:04:18] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.5457, energy=863.8296
+[2026-03-29 09:04:18] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3779, energy=524.8656
+[2026-03-29 09:04:19] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3015, energy=318.6654
+[2026-03-29 09:04:19] [PHASE 1]   [lam=-5.0, mu=0.1] [RUN 3/3] completed in 2.7s
+[2026-03-29 09:04:19] [PHASE 1]   [lam=-5.0, mu=0.1] [RUN 3/3] raw peaks across 50 nodes: 681
+[2026-03-29 09:04:19] [PHASE 1]   [lam=-5.0, mu=0.1] [RUN 3/3] consistent peaks (>30% nodes): 6
+[2026-03-29 09:04:19] [PHASE 1]     f=0.052736, amp=1.01e-03, nodes=100%
+[2026-03-29 09:04:19] [PHASE 1]     f=0.112602, amp=1.38e-03, nodes=72%
+[2026-03-29 09:04:19] [PHASE 1]     f=0.149233, amp=1.64e-03, nodes=50%
+[2026-03-29 09:04:19] [PHASE 1]     f=0.177806, amp=1.53e-03, nodes=32%
+[2026-03-29 09:04:19] [PHASE 1]     f=0.179523, amp=1.82e-03, nodes=30%
+[2026-03-29 09:04:19] [PHASE 1]     f=0.631343, amp=1.70e-02, nodes=32%
+[2026-03-29 09:04:19] [PHASE 1]   Stable modes (>=2/3 runs): 4
+[2026-03-29 09:04:19] [PHASE 1]     f=0.052706, amp=7.29e-04, consistency=0.68
+[2026-03-29 09:04:19] [PHASE 1]     f=0.113040, amp=1.68e-03, consistency=0.75
+[2026-03-29 09:04:19] [PHASE 1]     f=0.149552, amp=2.01e-03, consistency=0.66
+[2026-03-29 09:04:19] [PHASE 1]     f=0.631433, amp=1.68e-02, consistency=0.42
+[2026-03-29 09:04:19] [PHASE 1]   Ratio matches (within 10%): 1, score=245.10
+[2026-03-29 09:04:19] [PHASE 1]     down/up: target=2.136, measured=2.145, error=0.0041 (0.41%)
+[2026-03-29 09:04:19] [PHASE 1]   No Koide matches found
+[2026-03-29 09:04:19] [PHASE 1] 
+[2026-03-29 09:04:19] [PHASE 1] ============================================================
+[2026-03-29 09:04:19] [PHASE 1] [23/30] lam=-5.0, mu=0.5
+[2026-03-29 09:04:19] [PHASE 1] ============================================================
+[2026-03-29 09:04:19] [PHASE 1]   [lam=-5.0, mu=0.5] [RUN 1/3] seed=23042
+[2026-03-29 09:04:19] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.1348, energy=3902.2224
+[2026-03-29 09:04:20] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.8400, energy=2389.8201
+[2026-03-29 09:04:20] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.7038, energy=1454.9835
+[2026-03-29 09:04:21] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.4510, energy=886.3392
+[2026-03-29 09:04:21] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3730, energy=538.6207
+[2026-03-29 09:04:21] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3391, energy=326.9767
+[2026-03-29 09:04:22] [PHASE 1]   [lam=-5.0, mu=0.5] [RUN 1/3] completed in 2.7s
+[2026-03-29 09:04:22] [PHASE 1]   [lam=-5.0, mu=0.5] [RUN 1/3] raw peaks across 50 nodes: 665
+[2026-03-29 09:04:22] [PHASE 1]   [lam=-5.0, mu=0.5] [RUN 1/3] consistent peaks (>30% nodes): 6
+[2026-03-29 09:04:22] [PHASE 1]     f=0.053321, amp=5.88e-04, nodes=74%
+[2026-03-29 09:04:22] [PHASE 1]     f=0.112943, amp=1.55e-03, nodes=60%
+[2026-03-29 09:04:22] [PHASE 1]     f=0.149991, amp=1.51e-03, nodes=40%
+[2026-03-29 09:04:22] [PHASE 1]     f=0.178192, amp=2.05e-03, nodes=34%
+[2026-03-29 09:04:22] [PHASE 1]     f=0.527026, amp=7.50e-03, nodes=30%
+[2026-03-29 09:04:22] [PHASE 1]     f=0.629579, amp=1.48e-02, nodes=52%
+[2026-03-29 09:04:22] [PHASE 1]   [lam=-5.0, mu=0.5] [RUN 2/3] seed=23049
+[2026-03-29 09:04:22] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.2252, energy=3782.8757
+[2026-03-29 09:04:22] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.7740, energy=2322.6270
+[2026-03-29 09:04:23] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.7529, energy=1411.4404
+[2026-03-29 09:04:23] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.4663, energy=860.0996
+[2026-03-29 09:04:24] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3789, energy=522.8969
+[2026-03-29 09:04:24] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.2994, energy=317.5123
+[2026-03-29 09:04:24] [PHASE 1]   [lam=-5.0, mu=0.5] [RUN 2/3] completed in 2.8s
+[2026-03-29 09:04:24] [PHASE 1]   [lam=-5.0, mu=0.5] [RUN 2/3] raw peaks across 50 nodes: 679
+[2026-03-29 09:04:24] [PHASE 1]   [lam=-5.0, mu=0.5] [RUN 2/3] consistent peaks (>30% nodes): 6
+[2026-03-29 09:04:24] [PHASE 1]     f=0.053185, amp=1.09e-03, nodes=100%
+[2026-03-29 09:04:24] [PHASE 1]     f=0.112865, amp=1.80e-03, nodes=56%
+[2026-03-29 09:04:24] [PHASE 1]     f=0.113790, amp=1.73e-03, nodes=30%
+[2026-03-29 09:04:24] [PHASE 1]     f=0.149624, amp=2.24e-03, nodes=64%
+[2026-03-29 09:04:24] [PHASE 1]     f=0.352210, amp=4.22e-03, nodes=38%
+[2026-03-29 09:04:24] [PHASE 1]     f=0.629100, amp=1.43e-02, nodes=42%
+[2026-03-29 09:04:24] [PHASE 1]   [lam=-5.0, mu=0.5] [RUN 3/3] seed=23056
+[2026-03-29 09:04:25] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.3208, energy=4073.9655
+[2026-03-29 09:04:25] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.7757, energy=2499.2697
+[2026-03-29 09:04:26] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.6493, energy=1522.3886
+[2026-03-29 09:04:26] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.5369, energy=926.8664
+[2026-03-29 09:04:27] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3760, energy=563.3617
+[2026-03-29 09:04:27] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.2876, energy=342.2194
+[2026-03-29 09:04:27] [PHASE 1]   [lam=-5.0, mu=0.5] [RUN 3/3] completed in 2.7s
+[2026-03-29 09:04:27] [PHASE 1]   [lam=-5.0, mu=0.5] [RUN 3/3] raw peaks across 50 nodes: 659
+[2026-03-29 09:04:27] [PHASE 1]   [lam=-5.0, mu=0.5] [RUN 3/3] consistent peaks (>30% nodes): 6
+[2026-03-29 09:04:27] [PHASE 1]     f=0.054622, amp=5.55e-04, nodes=54%
+[2026-03-29 09:04:27] [PHASE 1]     f=0.113803, amp=1.80e-03, nodes=78%
+[2026-03-29 09:04:27] [PHASE 1]     f=0.149576, amp=1.53e-03, nodes=38%
+[2026-03-29 09:04:27] [PHASE 1]     f=0.150702, amp=1.94e-03, nodes=40%
+[2026-03-29 09:04:27] [PHASE 1]     f=0.392139, amp=3.95e-03, nodes=30%
+[2026-03-29 09:04:27] [PHASE 1]     f=0.629249, amp=1.35e-02, nodes=34%
+[2026-03-29 09:04:27] [PHASE 1]   Stable modes (>=2/3 runs): 4
+[2026-03-29 09:04:27] [PHASE 1]     f=0.053253, amp=8.37e-04, consistency=0.87
+[2026-03-29 09:04:27] [PHASE 1]     f=0.113350, amp=1.72e-03, consistency=0.56
+[2026-03-29 09:04:27] [PHASE 1]     f=0.149973, amp=1.80e-03, consistency=0.45
+[2026-03-29 09:04:27] [PHASE 1]     f=0.629309, amp=1.42e-02, consistency=0.43
+[2026-03-29 09:04:27] [PHASE 1]   Ratio matches (within 10%): 1, score=285.81
+[2026-03-29 09:04:27] [PHASE 1]     down/up: target=2.136, measured=2.129, error=0.0035 (0.35%)
+[2026-03-29 09:04:27] [PHASE 1]   No Koide matches found
+[2026-03-29 09:04:27] [PHASE 1] 
+[2026-03-29 09:04:27] [PHASE 1] ============================================================
+[2026-03-29 09:04:27] [PHASE 1] [24/30] lam=-5.0, mu=1.0
+[2026-03-29 09:04:27] [PHASE 1] ============================================================
+[2026-03-29 09:04:27] [PHASE 1]   [lam=-5.0, mu=1.0] [RUN 1/3] seed=24042
+[2026-03-29 09:04:28] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.0455, energy=3901.6645
+[2026-03-29 09:04:28] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.8270, energy=2390.4003
+[2026-03-29 09:04:28] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.6533, energy=1456.1205
+[2026-03-29 09:04:29] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.5123, energy=885.6659
+[2026-03-29 09:04:29] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3864, energy=538.7535
+[2026-03-29 09:04:30] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3256, energy=326.9088
+[2026-03-29 09:04:30] [PHASE 1]   [lam=-5.0, mu=1.0] [RUN 1/3] completed in 2.7s
+[2026-03-29 09:04:30] [PHASE 1]   [lam=-5.0, mu=1.0] [RUN 1/3] raw peaks across 50 nodes: 686
+[2026-03-29 09:04:30] [PHASE 1]   [lam=-5.0, mu=1.0] [RUN 1/3] consistent peaks (>30% nodes): 5
+[2026-03-29 09:04:30] [PHASE 1]     f=0.053792, amp=1.39e-03, nodes=100%
+[2026-03-29 09:04:30] [PHASE 1]     f=0.113246, amp=1.67e-03, nodes=76%
+[2026-03-29 09:04:30] [PHASE 1]     f=0.150249, amp=1.79e-03, nodes=42%
+[2026-03-29 09:04:30] [PHASE 1]     f=0.585916, amp=1.40e-02, nodes=30%
+[2026-03-29 09:04:30] [PHASE 1]     f=0.628176, amp=1.34e-02, nodes=36%
+[2026-03-29 09:04:30] [PHASE 1]   [lam=-5.0, mu=1.0] [RUN 2/3] seed=24049
+[2026-03-29 09:04:30] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.5061, energy=3934.9196
+[2026-03-29 09:04:31] [PHASE 1]     Step 20000/65536 [transient]: max|u|=1.0762, energy=2402.8998
+[2026-03-29 09:04:31] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.6477, energy=1466.3882
+[2026-03-29 09:04:32] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.4819, energy=892.9957
+[2026-03-29 09:04:32] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.4910, energy=542.1535
+[2026-03-29 09:04:33] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3107, energy=329.1927
+[2026-03-29 09:04:33] [PHASE 1]   [lam=-5.0, mu=1.0] [RUN 2/3] completed in 2.7s
+[2026-03-29 09:04:33] [PHASE 1]   [lam=-5.0, mu=1.0] [RUN 2/3] raw peaks across 50 nodes: 672
+[2026-03-29 09:04:33] [PHASE 1]   [lam=-5.0, mu=1.0] [RUN 2/3] consistent peaks (>30% nodes): 3
+[2026-03-29 09:04:33] [PHASE 1]     f=0.053390, amp=1.54e-03, nodes=100%
+[2026-03-29 09:04:33] [PHASE 1]     f=0.113123, amp=1.64e-03, nodes=72%
+[2026-03-29 09:04:33] [PHASE 1]     f=0.149932, amp=2.54e-03, nodes=72%
+[2026-03-29 09:04:33] [PHASE 1]   [lam=-5.0, mu=1.0] [RUN 3/3] seed=24056
+[2026-03-29 09:04:33] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.4584, energy=3837.1505
+[2026-03-29 09:04:34] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.8247, energy=2364.7907
+[2026-03-29 09:04:34] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.6086, energy=1438.0731
+[2026-03-29 09:04:34] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.4796, energy=875.7337
+[2026-03-29 09:04:35] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.4011, energy=531.7454
+[2026-03-29 09:04:35] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.2919, energy=322.8726
+[2026-03-29 09:04:36] [PHASE 1]   [lam=-5.0, mu=1.0] [RUN 3/3] completed in 2.7s
+[2026-03-29 09:04:36] [PHASE 1]   [lam=-5.0, mu=1.0] [RUN 3/3] raw peaks across 50 nodes: 675
+[2026-03-29 09:04:36] [PHASE 1]   [lam=-5.0, mu=1.0] [RUN 3/3] consistent peaks (>30% nodes): 5
+[2026-03-29 09:04:36] [PHASE 1]     f=0.052929, amp=7.39e-04, nodes=94%
+[2026-03-29 09:04:36] [PHASE 1]     f=0.112712, amp=1.42e-03, nodes=62%
+[2026-03-29 09:04:36] [PHASE 1]     f=0.150241, amp=2.15e-03, nodes=80%
+[2026-03-29 09:04:36] [PHASE 1]     f=0.349773, amp=3.27e-03, nodes=36%
+[2026-03-29 09:04:36] [PHASE 1]     f=0.632297, amp=1.45e-02, nodes=40%
+[2026-03-29 09:04:36] [PHASE 1]   Stable modes (>=2/3 runs): 4
+[2026-03-29 09:04:36] [PHASE 1]     f=0.053160, amp=1.14e-03, consistency=0.97
+[2026-03-29 09:04:36] [PHASE 1]     f=0.113027, amp=1.57e-03, consistency=0.70
+[2026-03-29 09:04:36] [PHASE 1]     f=0.150141, amp=2.16e-03, consistency=0.65
+[2026-03-29 09:04:36] [PHASE 1]     f=0.630237, amp=1.40e-02, consistency=0.38
+[2026-03-29 09:04:36] [PHASE 1]   Ratio matches (within 10%): 1, score=217.56
+[2026-03-29 09:04:36] [PHASE 1]     down/up: target=2.136, measured=2.126, error=0.0046 (0.46%)
+[2026-03-29 09:04:36] [PHASE 1]   No Koide matches found
+[2026-03-29 09:04:36] [PHASE 1] 
+[2026-03-29 09:04:36] [PHASE 1] ============================================================
+[2026-03-29 09:04:36] [PHASE 1] [25/30] lam=-5.0, mu=2.0
+[2026-03-29 09:04:36] [PHASE 1] ============================================================
+[2026-03-29 09:04:36] [PHASE 1]   [lam=-5.0, mu=2.0] [RUN 1/3] seed=25042
+[2026-03-29 09:04:36] [PHASE 1]     Step 10000/65536 [transient]: max|u|=0.9477, energy=3820.1983
+[2026-03-29 09:04:36] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.7700, energy=2330.8960
+[2026-03-29 09:04:37] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.6915, energy=1419.0057
+[2026-03-29 09:04:37] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.5651, energy=863.4790
+[2026-03-29 09:04:38] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.4053, energy=524.8521
+[2026-03-29 09:04:38] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3429, energy=318.8279
+[2026-03-29 09:04:38] [PHASE 1]   [lam=-5.0, mu=2.0] [RUN 1/3] completed in 2.7s
+[2026-03-29 09:04:38] [PHASE 1]   [lam=-5.0, mu=2.0] [RUN 1/3] raw peaks across 50 nodes: 695
+[2026-03-29 09:04:38] [PHASE 1]   [lam=-5.0, mu=2.0] [RUN 1/3] consistent peaks (>30% nodes): 6
+[2026-03-29 09:04:38] [PHASE 1]     f=0.053788, amp=8.08e-04, nodes=96%
+[2026-03-29 09:04:38] [PHASE 1]     f=0.113029, amp=1.88e-03, nodes=82%
+[2026-03-29 09:04:38] [PHASE 1]     f=0.149543, amp=2.53e-03, nodes=54%
+[2026-03-29 09:04:38] [PHASE 1]     f=0.381616, amp=3.74e-03, nodes=30%
+[2026-03-29 09:04:38] [PHASE 1]     f=0.414069, amp=5.35e-03, nodes=32%
+[2026-03-29 09:04:38] [PHASE 1]     f=0.630397, amp=1.34e-02, nodes=34%
+[2026-03-29 09:04:38] [PHASE 1]   [lam=-5.0, mu=2.0] [RUN 2/3] seed=25049
+[2026-03-29 09:04:39] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.1277, energy=3725.2694
+[2026-03-29 09:04:39] [PHASE 1]     Step 20000/65536 [transient]: max|u|=1.0106, energy=2258.5620
+[2026-03-29 09:04:40] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.7011, energy=1381.4134
+[2026-03-29 09:04:40] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.5242, energy=840.9525
+[2026-03-29 09:04:40] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3510, energy=510.9091
+[2026-03-29 09:04:41] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3221, energy=310.0977
+[2026-03-29 09:04:41] [PHASE 1]   [lam=-5.0, mu=2.0] [RUN 2/3] completed in 2.7s
+[2026-03-29 09:04:41] [PHASE 1]   [lam=-5.0, mu=2.0] [RUN 2/3] raw peaks across 50 nodes: 624
+[2026-03-29 09:04:41] [PHASE 1]   [lam=-5.0, mu=2.0] [RUN 2/3] consistent peaks (>30% nodes): 6
+[2026-03-29 09:04:41] [PHASE 1]     f=0.112340, amp=9.72e-04, nodes=44%
+[2026-03-29 09:04:41] [PHASE 1]     f=0.148625, amp=1.82e-03, nodes=36%
+[2026-03-29 09:04:41] [PHASE 1]     f=0.150039, amp=2.03e-03, nodes=38%
+[2026-03-29 09:04:41] [PHASE 1]     f=0.351038, amp=3.84e-03, nodes=30%
+[2026-03-29 09:04:41] [PHASE 1]     f=0.582505, amp=1.27e-02, nodes=30%
+[2026-03-29 09:04:41] [PHASE 1]     f=0.635608, amp=1.26e-02, nodes=30%
+[2026-03-29 09:04:41] [PHASE 1]   [lam=-5.0, mu=2.0] [RUN 3/3] seed=25056
+[2026-03-29 09:04:41] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.0420, energy=3832.7580
+[2026-03-29 09:04:42] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.7991, energy=2331.3191
+[2026-03-29 09:04:42] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.7112, energy=1421.9940
+[2026-03-29 09:04:43] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.6592, energy=864.7824
+[2026-03-29 09:04:43] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3836, energy=525.6208
+[2026-03-29 09:04:44] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.2611, energy=319.2522
+[2026-03-29 09:04:44] [PHASE 1]   [lam=-5.0, mu=2.0] [RUN 3/3] completed in 2.7s
+[2026-03-29 09:04:44] [PHASE 1]   [lam=-5.0, mu=2.0] [RUN 3/3] raw peaks across 50 nodes: 677
+[2026-03-29 09:04:44] [PHASE 1]   [lam=-5.0, mu=2.0] [RUN 3/3] consistent peaks (>30% nodes): 6
+[2026-03-29 09:04:44] [PHASE 1]     f=0.052894, amp=1.40e-03, nodes=100%
+[2026-03-29 09:04:44] [PHASE 1]     f=0.112719, amp=2.10e-03, nodes=54%
+[2026-03-29 09:04:44] [PHASE 1]     f=0.148654, amp=1.62e-03, nodes=36%
+[2026-03-29 09:04:44] [PHASE 1]     f=0.150038, amp=1.96e-03, nodes=40%
+[2026-03-29 09:04:44] [PHASE 1]     f=0.348599, amp=4.01e-03, nodes=34%
+[2026-03-29 09:04:44] [PHASE 1]     f=0.631273, amp=1.48e-02, nodes=36%
+[2026-03-29 09:04:44] [PHASE 1]   Stable modes (>=2/3 runs): 4
+[2026-03-29 09:04:44] [PHASE 1]     f=0.112696, amp=1.65e-03, consistency=0.60
+[2026-03-29 09:04:44] [PHASE 1]     f=0.149380, amp=1.99e-03, consistency=0.41
+[2026-03-29 09:04:44] [PHASE 1]     f=0.349818, amp=3.93e-03, consistency=0.32
+[2026-03-29 09:04:44] [PHASE 1]     f=0.632426, amp=1.36e-02, consistency=0.33
+[2026-03-29 09:04:44] [PHASE 1]   Ratio matches (within 10%): 2, score=30.55
+[2026-03-29 09:04:44] [PHASE 1]     bottom/charm: target=3.266, measured=3.104, error=0.0496 (4.96%)
+[2026-03-29 09:04:44] [PHASE 1]     down/up: target=2.136, measured=2.342, error=0.0964 (9.64%)
+[2026-03-29 09:04:44] [PHASE 1]   No Koide matches found
+[2026-03-29 09:04:44] [PHASE 1] Intermediate results saved (25 combos)
+[2026-03-29 09:04:44] [PHASE 1] 
+[2026-03-29 09:04:44] [PHASE 1] ============================================================
+[2026-03-29 09:04:44] [PHASE 1] [26/30] lam=-10.0, mu=0.01
+[2026-03-29 09:04:44] [PHASE 1] ============================================================
+[2026-03-29 09:04:44] [PHASE 1]   [lam=-10.0, mu=0.01] [RUN 1/3] seed=26042
+[2026-03-29 09:04:44] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.4242, energy=4464.9981
+[2026-03-29 09:04:45] [PHASE 1]     Step 20000/65536 [transient]: max|u|=1.1921, energy=2722.3599
+[2026-03-29 09:04:45] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.9997, energy=1676.2092
+[2026-03-29 09:04:45] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.7198, energy=1026.3486
+[2026-03-29 09:04:46] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.7310, energy=625.3532
+[2026-03-29 09:04:46] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3186, energy=380.6747
+[2026-03-29 09:04:47] [PHASE 1]   [lam=-10.0, mu=0.01] [RUN 1/3] completed in 2.7s
+[2026-03-29 09:04:47] [PHASE 1]   [lam=-10.0, mu=0.01] [RUN 1/3] raw peaks across 50 nodes: 631
+[2026-03-29 09:04:47] [PHASE 1]   [lam=-10.0, mu=0.01] [RUN 1/3] consistent peaks (>30% nodes): 5
+[2026-03-29 09:04:47] [PHASE 1]     f=0.079496, amp=5.99e-04, nodes=40%
+[2026-03-29 09:04:47] [PHASE 1]     f=0.127266, amp=1.74e-03, nodes=52%
+[2026-03-29 09:04:47] [PHASE 1]     f=0.352932, amp=4.22e-03, nodes=38%
+[2026-03-29 09:04:47] [PHASE 1]     f=0.629883, amp=1.61e-02, nodes=30%
+[2026-03-29 09:04:47] [PHASE 1]     f=0.635332, amp=2.19e-02, nodes=32%
+[2026-03-29 09:04:47] [PHASE 1]   [lam=-10.0, mu=0.01] [RUN 2/3] seed=26049
+[2026-03-29 09:04:47] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.2824, energy=4270.1678
+[2026-03-29 09:04:47] [PHASE 1]     Step 20000/65536 [transient]: max|u|=1.0785, energy=2614.0932
+[2026-03-29 09:04:48] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.7570, energy=1610.1304
+[2026-03-29 09:04:48] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.8123, energy=979.3014
+[2026-03-29 09:04:49] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3647, energy=598.8190
+[2026-03-29 09:04:49] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.2873, energy=364.2331
+[2026-03-29 09:04:49] [PHASE 1]   [lam=-10.0, mu=0.01] [RUN 2/3] completed in 2.7s
+[2026-03-29 09:04:49] [PHASE 1]   [lam=-10.0, mu=0.01] [RUN 2/3] raw peaks across 50 nodes: 666
+[2026-03-29 09:04:49] [PHASE 1]   [lam=-10.0, mu=0.01] [RUN 2/3] consistent peaks (>30% nodes): 4
+[2026-03-29 09:04:49] [PHASE 1]     f=0.078562, amp=6.44e-04, nodes=50%
+[2026-03-29 09:04:49] [PHASE 1]     f=0.126603, amp=1.52e-03, nodes=62%
+[2026-03-29 09:04:49] [PHASE 1]     f=0.356876, amp=3.32e-03, nodes=36%
+[2026-03-29 09:04:49] [PHASE 1]     f=0.395099, amp=4.32e-03, nodes=34%
+[2026-03-29 09:04:49] [PHASE 1]   [lam=-10.0, mu=0.01] [RUN 3/3] seed=26056
+[2026-03-29 09:04:50] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.4229, energy=4040.3514
+[2026-03-29 09:04:50] [PHASE 1]     Step 20000/65536 [transient]: max|u|=1.1025, energy=2498.4131
+[2026-03-29 09:04:51] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.7599, energy=1533.4279
+[2026-03-29 09:04:51] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.5427, energy=937.9844
+[2026-03-29 09:04:51] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.4999, energy=570.9128
+[2026-03-29 09:04:52] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3394, energy=347.5708
+[2026-03-29 09:04:52] [PHASE 1]   [lam=-10.0, mu=0.01] [RUN 3/3] completed in 2.7s
+[2026-03-29 09:04:52] [PHASE 1]   [lam=-10.0, mu=0.01] [RUN 3/3] raw peaks across 50 nodes: 671
+[2026-03-29 09:04:52] [PHASE 1]   [lam=-10.0, mu=0.01] [RUN 3/3] consistent peaks (>30% nodes): 5
+[2026-03-29 09:04:52] [PHASE 1]     f=0.076638, amp=1.12e-03, nodes=98%
+[2026-03-29 09:04:52] [PHASE 1]     f=0.125122, amp=1.52e-03, nodes=32%
+[2026-03-29 09:04:52] [PHASE 1]     f=0.126444, amp=1.49e-03, nodes=36%
+[2026-03-29 09:04:52] [PHASE 1]     f=0.159899, amp=2.19e-03, nodes=38%
+[2026-03-29 09:04:52] [PHASE 1]     f=0.632903, amp=1.86e-02, nodes=40%
+[2026-03-29 09:04:52] [PHASE 1]   Stable modes (>=2/3 runs): 2
+[2026-03-29 09:04:52] [PHASE 1]     f=0.126771, amp=1.58e-03, consistency=0.50
+[2026-03-29 09:04:52] [PHASE 1]     f=0.632706, amp=1.89e-02, consistency=0.34
+[2026-03-29 09:04:52] [PHASE 1]   Ratio matches (within 10%): 0, score=0.00
+[2026-03-29 09:04:52] [PHASE 1]   No Koide matches found
+[2026-03-29 09:04:52] [PHASE 1] 
+[2026-03-29 09:04:52] [PHASE 1] ============================================================
+[2026-03-29 09:04:52] [PHASE 1] [27/30] lam=-10.0, mu=0.1
+[2026-03-29 09:04:52] [PHASE 1] ============================================================
+[2026-03-29 09:04:52] [PHASE 1]   [lam=-10.0, mu=0.1] [RUN 1/3] seed=27042
+[2026-03-29 09:04:52] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.1596, energy=4028.4773
+[2026-03-29 09:04:53] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.9870, energy=2469.0428
+[2026-03-29 09:04:53] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.6482, energy=1523.3013
+[2026-03-29 09:04:54] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.5699, energy=929.8396
+[2026-03-29 09:04:54] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.4860, energy=566.5880
+[2026-03-29 09:04:55] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3071, energy=344.4003
+[2026-03-29 09:04:55] [PHASE 1]   [lam=-10.0, mu=0.1] [RUN 1/3] completed in 2.7s
+[2026-03-29 09:04:55] [PHASE 1]   [lam=-10.0, mu=0.1] [RUN 1/3] raw peaks across 50 nodes: 670
+[2026-03-29 09:04:55] [PHASE 1]   [lam=-10.0, mu=0.1] [RUN 1/3] consistent peaks (>30% nodes): 3
+[2026-03-29 09:04:55] [PHASE 1]     f=0.076380, amp=1.58e-03, nodes=100%
+[2026-03-29 09:04:55] [PHASE 1]     f=0.126233, amp=1.48e-03, nodes=34%
+[2026-03-29 09:04:55] [PHASE 1]     f=0.356033, amp=3.10e-03, nodes=30%
+[2026-03-29 09:04:55] [PHASE 1]   [lam=-10.0, mu=0.1] [RUN 2/3] seed=27049
+[2026-03-29 09:04:55] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.4768, energy=4250.0619
+[2026-03-29 09:04:56] [PHASE 1]     Step 20000/65536 [transient]: max|u|=1.1399, energy=2656.7083
+[2026-03-29 09:04:56] [PHASE 1]     Step 30000/65536 [transient]: max|u|=1.0428, energy=1627.4472
+[2026-03-29 09:04:56] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.5891, energy=994.4614
+[2026-03-29 09:04:57] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.4696, energy=605.7534
+[2026-03-29 09:04:57] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3591, energy=368.6491
+[2026-03-29 09:04:58] [PHASE 1]   [lam=-10.0, mu=0.1] [RUN 2/3] completed in 2.8s
+[2026-03-29 09:04:58] [PHASE 1]   [lam=-10.0, mu=0.1] [RUN 2/3] raw peaks across 50 nodes: 608
+[2026-03-29 09:04:58] [PHASE 1]   [lam=-10.0, mu=0.1] [RUN 2/3] consistent peaks (>30% nodes): 3
+[2026-03-29 09:04:58] [PHASE 1]     f=0.126382, amp=1.81e-03, nodes=58%
+[2026-03-29 09:04:58] [PHASE 1]     f=0.160684, amp=2.05e-03, nodes=30%
+[2026-03-29 09:04:58] [PHASE 1]     f=0.355238, amp=3.64e-03, nodes=36%
+[2026-03-29 09:04:58] [PHASE 1]   [lam=-10.0, mu=0.1] [RUN 3/3] seed=27056
+[2026-03-29 09:04:58] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.6029, energy=4076.4961
+[2026-03-29 09:04:58] [PHASE 1]     Step 20000/65536 [transient]: max|u|=1.0869, energy=2521.6500
+[2026-03-29 09:04:59] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.8580, energy=1548.5109
+[2026-03-29 09:04:59] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.7191, energy=946.6867
+[2026-03-29 09:05:00] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.4310, energy=576.4541
+[2026-03-29 09:05:00] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3138, energy=350.8060
+[2026-03-29 09:05:00] [PHASE 1]   [lam=-10.0, mu=0.1] [RUN 3/3] completed in 2.7s
+[2026-03-29 09:05:00] [PHASE 1]   [lam=-10.0, mu=0.1] [RUN 3/3] raw peaks across 50 nodes: 657
+[2026-03-29 09:05:00] [PHASE 1]   [lam=-10.0, mu=0.1] [RUN 3/3] consistent peaks (>30% nodes): 5
+[2026-03-29 09:05:00] [PHASE 1]     f=0.077013, amp=6.23e-04, nodes=62%
+[2026-03-29 09:05:00] [PHASE 1]     f=0.126018, amp=1.79e-03, nodes=82%
+[2026-03-29 09:05:00] [PHASE 1]     f=0.158730, amp=1.96e-03, nodes=34%
+[2026-03-29 09:05:00] [PHASE 1]     f=0.160233, amp=1.78e-03, nodes=36%
+[2026-03-29 09:05:00] [PHASE 1]     f=0.350842, amp=3.17e-03, nodes=34%
+[2026-03-29 09:05:00] [PHASE 1]   Stable modes (>=2/3 runs): 4
+[2026-03-29 09:05:00] [PHASE 1]     f=0.076697, amp=1.10e-03, consistency=0.81
+[2026-03-29 09:05:00] [PHASE 1]     f=0.126211, amp=1.69e-03, consistency=0.58
+[2026-03-29 09:05:00] [PHASE 1]     f=0.159882, amp=1.93e-03, consistency=0.33
+[2026-03-29 09:05:00] [PHASE 1]     f=0.355635, amp=3.37e-03, consistency=0.33
+[2026-03-29 09:05:00] [PHASE 1]   Ratio matches (within 10%): 1, score=41.56
+[2026-03-29 09:05:00] [PHASE 1]     down/up: target=2.136, measured=2.085, error=0.0241 (2.41%)
+[2026-03-29 09:05:00] [PHASE 1]   No Koide matches found
+[2026-03-29 09:05:00] [PHASE 1] 
+[2026-03-29 09:05:00] [PHASE 1] ============================================================
+[2026-03-29 09:05:00] [PHASE 1] [28/30] lam=-10.0, mu=0.5
+[2026-03-29 09:05:00] [PHASE 1] ============================================================
+[2026-03-29 09:05:00] [PHASE 1]   [lam=-10.0, mu=0.5] [RUN 1/3] seed=28042
+[2026-03-29 09:05:01] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.2373, energy=4073.7590
+[2026-03-29 09:05:01] [PHASE 1]     Step 20000/65536 [transient]: max|u|=1.0635, energy=2487.7642
+[2026-03-29 09:05:02] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.6720, energy=1533.3348
+[2026-03-29 09:05:02] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.4731, energy=936.7297
+[2026-03-29 09:05:03] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3708, energy=570.0750
+[2026-03-29 09:05:03] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.2945, energy=346.6568
+[2026-03-29 09:05:03] [PHASE 1]   [lam=-10.0, mu=0.5] [RUN 1/3] completed in 2.8s
+[2026-03-29 09:05:03] [PHASE 1]   [lam=-10.0, mu=0.5] [RUN 1/3] raw peaks across 50 nodes: 665
+[2026-03-29 09:05:03] [PHASE 1]   [lam=-10.0, mu=0.5] [RUN 1/3] consistent peaks (>30% nodes): 5
+[2026-03-29 09:05:03] [PHASE 1]     f=0.076617, amp=8.76e-04, nodes=90%
+[2026-03-29 09:05:03] [PHASE 1]     f=0.125775, amp=1.32e-03, nodes=70%
+[2026-03-29 09:05:03] [PHASE 1]     f=0.353884, amp=3.46e-03, nodes=36%
+[2026-03-29 09:05:03] [PHASE 1]     f=0.420291, amp=4.14e-03, nodes=30%
+[2026-03-29 09:05:03] [PHASE 1]     f=0.633910, amp=1.61e-02, nodes=34%
+[2026-03-29 09:05:03] [PHASE 1]   [lam=-10.0, mu=0.5] [RUN 2/3] seed=28049
+[2026-03-29 09:05:04] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.3696, energy=4242.4871
+[2026-03-29 09:05:04] [PHASE 1]     Step 20000/65536 [transient]: max|u|=1.1556, energy=2626.3583
+[2026-03-29 09:05:05] [PHASE 1]     Step 30000/65536 [transient]: max|u|=1.0252, energy=1616.6515
+[2026-03-29 09:05:05] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.6839, energy=991.6498
+[2026-03-29 09:05:05] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3842, energy=604.1174
+[2026-03-29 09:05:06] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3136, energy=367.5712
+[2026-03-29 09:05:06] [PHASE 1]   [lam=-10.0, mu=0.5] [RUN 2/3] completed in 2.8s
+[2026-03-29 09:05:06] [PHASE 1]   [lam=-10.0, mu=0.5] [RUN 2/3] raw peaks across 50 nodes: 660
+[2026-03-29 09:05:06] [PHASE 1]   [lam=-10.0, mu=0.5] [RUN 2/3] consistent peaks (>30% nodes): 3
+[2026-03-29 09:05:06] [PHASE 1]     f=0.078270, amp=8.36e-04, nodes=78%
+[2026-03-29 09:05:06] [PHASE 1]     f=0.126965, amp=1.50e-03, nodes=56%
+[2026-03-29 09:05:06] [PHASE 1]     f=0.633929, amp=1.59e-02, nodes=32%
+[2026-03-29 09:05:06] [PHASE 1]   [lam=-10.0, mu=0.5] [RUN 3/3] seed=28056
+[2026-03-29 09:05:06] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.3519, energy=4351.6259
+[2026-03-29 09:05:07] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.9106, energy=2722.3301
+[2026-03-29 09:05:07] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.7108, energy=1662.6409
+[2026-03-29 09:05:08] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.4956, energy=1013.8798
+[2026-03-29 09:05:08] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.4258, energy=617.5030
+[2026-03-29 09:05:09] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3493, energy=375.7351
+[2026-03-29 09:05:09] [PHASE 1]   [lam=-10.0, mu=0.5] [RUN 3/3] completed in 2.8s
+[2026-03-29 09:05:09] [PHASE 1]   [lam=-10.0, mu=0.5] [RUN 3/3] raw peaks across 50 nodes: 620
+[2026-03-29 09:05:09] [PHASE 1]   [lam=-10.0, mu=0.5] [RUN 3/3] consistent peaks (>30% nodes): 4
+[2026-03-29 09:05:09] [PHASE 1]     f=0.078686, amp=5.78e-04, nodes=34%
+[2026-03-29 09:05:09] [PHASE 1]     f=0.126898, amp=1.31e-03, nodes=44%
+[2026-03-29 09:05:09] [PHASE 1]     f=0.353231, amp=3.30e-03, nodes=30%
+[2026-03-29 09:05:09] [PHASE 1]     f=0.633855, amp=2.10e-02, nodes=36%
+[2026-03-29 09:05:09] [PHASE 1]   Stable modes (>=2/3 runs): 4
+[2026-03-29 09:05:09] [PHASE 1]     f=0.078478, amp=7.07e-04, consistency=0.56
+[2026-03-29 09:05:09] [PHASE 1]     f=0.126546, amp=1.38e-03, consistency=0.57
+[2026-03-29 09:05:09] [PHASE 1]     f=0.353558, amp=3.38e-03, consistency=0.33
+[2026-03-29 09:05:09] [PHASE 1]     f=0.633898, amp=1.76e-02, consistency=0.34
+[2026-03-29 09:05:09] [PHASE 1]   Ratio matches (within 10%): 0, score=0.00
+[2026-03-29 09:05:09] [PHASE 1]   No Koide matches found
+[2026-03-29 09:05:09] [PHASE 1] 
+[2026-03-29 09:05:09] [PHASE 1] ============================================================
+[2026-03-29 09:05:09] [PHASE 1] [29/30] lam=-10.0, mu=1.0
+[2026-03-29 09:05:09] [PHASE 1] ============================================================
+[2026-03-29 09:05:09] [PHASE 1]   [lam=-10.0, mu=1.0] [RUN 1/3] seed=29042
+[2026-03-29 09:05:09] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.4317, energy=4278.7679
+[2026-03-29 09:05:10] [PHASE 1]     Step 20000/65536 [transient]: max|u|=1.1030, energy=2642.6188
+[2026-03-29 09:05:10] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.8525, energy=1625.7463
+[2026-03-29 09:05:10] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.5493, energy=994.7965
+[2026-03-29 09:05:11] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.4054, energy=605.7252
+[2026-03-29 09:05:11] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3226, energy=368.5771
+[2026-03-29 09:05:12] [PHASE 1]   [lam=-10.0, mu=1.0] [RUN 1/3] completed in 2.7s
+[2026-03-29 09:05:12] [PHASE 1]   [lam=-10.0, mu=1.0] [RUN 1/3] raw peaks across 50 nodes: 627
+[2026-03-29 09:05:12] [PHASE 1]   [lam=-10.0, mu=1.0] [RUN 1/3] consistent peaks (>30% nodes): 5
+[2026-03-29 09:05:12] [PHASE 1]     f=0.127019, amp=1.32e-03, nodes=70%
+[2026-03-29 09:05:12] [PHASE 1]     f=0.160462, amp=2.44e-03, nodes=36%
+[2026-03-29 09:05:12] [PHASE 1]     f=0.356389, amp=4.04e-03, nodes=34%
+[2026-03-29 09:05:12] [PHASE 1]     f=0.630805, amp=1.65e-02, nodes=30%
+[2026-03-29 09:05:12] [PHASE 1]     f=0.636516, amp=1.54e-02, nodes=30%
+[2026-03-29 09:05:12] [PHASE 1]   [lam=-10.0, mu=1.0] [RUN 2/3] seed=29049
+[2026-03-29 09:05:12] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.4072, energy=4308.4102
+[2026-03-29 09:05:12] [PHASE 1]     Step 20000/65536 [transient]: max|u|=1.1274, energy=2665.0778
+[2026-03-29 09:05:13] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.7698, energy=1641.4611
+[2026-03-29 09:05:13] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.5007, energy=1001.2737
+[2026-03-29 09:05:14] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3607, energy=610.6137
+[2026-03-29 09:05:14] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3477, energy=371.1070
+[2026-03-29 09:05:14] [PHASE 1]   [lam=-10.0, mu=1.0] [RUN 2/3] completed in 2.7s
+[2026-03-29 09:05:14] [PHASE 1]   [lam=-10.0, mu=1.0] [RUN 2/3] raw peaks across 50 nodes: 624
+[2026-03-29 09:05:14] [PHASE 1]   [lam=-10.0, mu=1.0] [RUN 2/3] consistent peaks (>30% nodes): 3
+[2026-03-29 09:05:14] [PHASE 1]     f=0.127376, amp=1.74e-03, nodes=56%
+[2026-03-29 09:05:14] [PHASE 1]     f=0.353770, amp=3.58e-03, nodes=32%
+[2026-03-29 09:05:14] [PHASE 1]     f=0.632313, amp=1.78e-02, nodes=36%
+[2026-03-29 09:05:14] [PHASE 1]   [lam=-10.0, mu=1.0] [RUN 3/3] seed=29056
+[2026-03-29 09:05:15] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.2922, energy=4013.2114
+[2026-03-29 09:05:15] [PHASE 1]     Step 20000/65536 [transient]: max|u|=0.9520, energy=2470.9567
+[2026-03-29 09:05:16] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.6472, energy=1520.0686
+[2026-03-29 09:05:16] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.5130, energy=931.5270
+[2026-03-29 09:05:16] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.4129, energy=566.9919
+[2026-03-29 09:05:17] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3938, energy=344.8963
+[2026-03-29 09:05:17] [PHASE 1]   [lam=-10.0, mu=1.0] [RUN 3/3] completed in 2.7s
+[2026-03-29 09:05:17] [PHASE 1]   [lam=-10.0, mu=1.0] [RUN 3/3] raw peaks across 50 nodes: 622
+[2026-03-29 09:05:17] [PHASE 1]   [lam=-10.0, mu=1.0] [RUN 3/3] consistent peaks (>30% nodes): 4
+[2026-03-29 09:05:17] [PHASE 1]     f=0.125647, amp=1.53e-03, nodes=48%
+[2026-03-29 09:05:17] [PHASE 1]     f=0.159775, amp=2.15e-03, nodes=34%
+[2026-03-29 09:05:17] [PHASE 1]     f=0.353424, amp=3.26e-03, nodes=46%
+[2026-03-29 09:05:17] [PHASE 1]     f=0.585820, amp=1.22e-02, nodes=30%
+[2026-03-29 09:05:17] [PHASE 1]   Stable modes (>=2/3 runs): 4
+[2026-03-29 09:05:17] [PHASE 1]     f=0.127197, amp=1.53e-03, consistency=0.63
+[2026-03-29 09:05:17] [PHASE 1]     f=0.160118, amp=2.30e-03, consistency=0.35
+[2026-03-29 09:05:17] [PHASE 1]     f=0.354528, amp=3.63e-03, consistency=0.37
+[2026-03-29 09:05:17] [PHASE 1]     f=0.633211, amp=1.65e-02, consistency=0.32
+[2026-03-29 09:05:17] [PHASE 1]   Ratio matches (within 10%): 1, score=27.33
+[2026-03-29 09:05:17] [PHASE 1]     down/up: target=2.136, measured=2.214, error=0.0366 (3.66%)
+[2026-03-29 09:05:17] [PHASE 1]   No Koide matches found
+[2026-03-29 09:05:17] [PHASE 1] 
+[2026-03-29 09:05:17] [PHASE 1] ============================================================
+[2026-03-29 09:05:17] [PHASE 1] [30/30] lam=-10.0, mu=2.0
+[2026-03-29 09:05:17] [PHASE 1] ============================================================
+[2026-03-29 09:05:17] [PHASE 1]   [lam=-10.0, mu=2.0] [RUN 1/3] seed=30042
+[2026-03-29 09:05:17] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.1757, energy=4085.4848
+[2026-03-29 09:05:18] [PHASE 1]     Step 20000/65536 [transient]: max|u|=1.1112, energy=2520.2295
+[2026-03-29 09:05:18] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.7999, energy=1546.1587
+[2026-03-29 09:05:19] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.4484, energy=942.0490
+[2026-03-29 09:05:19] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.3909, energy=573.4523
+[2026-03-29 09:05:20] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.3239, energy=348.6126
+[2026-03-29 09:05:20] [PHASE 1]   [lam=-10.0, mu=2.0] [RUN 1/3] completed in 2.7s
+[2026-03-29 09:05:20] [PHASE 1]   [lam=-10.0, mu=2.0] [RUN 1/3] raw peaks across 50 nodes: 624
+[2026-03-29 09:05:20] [PHASE 1]   [lam=-10.0, mu=2.0] [RUN 1/3] consistent peaks (>30% nodes): 6
+[2026-03-29 09:05:20] [PHASE 1]     f=0.125755, amp=1.19e-03, nodes=40%
+[2026-03-29 09:05:20] [PHASE 1]     f=0.158089, amp=1.65e-03, nodes=30%
+[2026-03-29 09:05:20] [PHASE 1]     f=0.352981, amp=4.00e-03, nodes=30%
+[2026-03-29 09:05:20] [PHASE 1]     f=0.357063, amp=3.35e-03, nodes=42%
+[2026-03-29 09:05:20] [PHASE 1]     f=0.565138, amp=1.21e-02, nodes=32%
+[2026-03-29 09:05:20] [PHASE 1]     f=0.631597, amp=1.82e-02, nodes=30%
+[2026-03-29 09:05:20] [PHASE 1]   [lam=-10.0, mu=2.0] [RUN 2/3] seed=30049
+[2026-03-29 09:05:20] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.6736, energy=4059.9956
+[2026-03-29 09:05:21] [PHASE 1]     Step 20000/65536 [transient]: max|u|=1.3600, energy=2511.1667
+[2026-03-29 09:05:21] [PHASE 1]     Step 30000/65536 [transient]: max|u|=0.7402, energy=1547.1670
+[2026-03-29 09:05:21] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.5656, energy=945.2253
+[2026-03-29 09:05:22] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.4305, energy=574.8588
+[2026-03-29 09:05:22] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.2965, energy=349.9278
+[2026-03-29 09:05:22] [PHASE 1]   [lam=-10.0, mu=2.0] [RUN 2/3] completed in 2.7s
+[2026-03-29 09:05:23] [PHASE 1]   [lam=-10.0, mu=2.0] [RUN 2/3] raw peaks across 50 nodes: 679
+[2026-03-29 09:05:23] [PHASE 1]   [lam=-10.0, mu=2.0] [RUN 2/3] consistent peaks (>30% nodes): 5
+[2026-03-29 09:05:23] [PHASE 1]     f=0.076775, amp=1.24e-03, nodes=100%
+[2026-03-29 09:05:23] [PHASE 1]     f=0.125923, amp=1.42e-03, nodes=68%
+[2026-03-29 09:05:23] [PHASE 1]     f=0.160086, amp=2.08e-03, nodes=32%
+[2026-03-29 09:05:23] [PHASE 1]     f=0.355087, amp=4.90e-03, nodes=38%
+[2026-03-29 09:05:23] [PHASE 1]     f=0.631444, amp=1.53e-02, nodes=38%
+[2026-03-29 09:05:23] [PHASE 1]   [lam=-10.0, mu=2.0] [RUN 3/3] seed=30056
+[2026-03-29 09:05:23] [PHASE 1]     Step 10000/65536 [transient]: max|u|=1.5103, energy=4087.4823
+[2026-03-29 09:05:23] [PHASE 1]     Step 20000/65536 [transient]: max|u|=1.3270, energy=2515.4535
+[2026-03-29 09:05:24] [PHASE 1]     Step 30000/65536 [transient]: max|u|=1.0022, energy=1554.1806
+[2026-03-29 09:05:24] [PHASE 1]     Step 40000/65536 [transient]: max|u|=0.5501, energy=951.1938
+[2026-03-29 09:05:25] [PHASE 1]     Step 50000/65536 [recording]: max|u|=0.4113, energy=578.6376
+[2026-03-29 09:05:25] [PHASE 1]     Step 60000/65536 [recording]: max|u|=0.2909, energy=352.1245
+[2026-03-29 09:05:25] [PHASE 1]   [lam=-10.0, mu=2.0] [RUN 3/3] completed in 2.7s
+[2026-03-29 09:05:25] [PHASE 1]   [lam=-10.0, mu=2.0] [RUN 3/3] raw peaks across 50 nodes: 663
+[2026-03-29 09:05:25] [PHASE 1]   [lam=-10.0, mu=2.0] [RUN 3/3] consistent peaks (>30% nodes): 4
+[2026-03-29 09:05:25] [PHASE 1]     f=0.076769, amp=7.62e-04, nodes=76%
+[2026-03-29 09:05:25] [PHASE 1]     f=0.125247, amp=1.35e-03, nodes=34%
+[2026-03-29 09:05:25] [PHASE 1]     f=0.159954, amp=2.44e-03, nodes=40%
+[2026-03-29 09:05:25] [PHASE 1]     f=0.633901, amp=1.36e-02, nodes=34%
+[2026-03-29 09:05:25] [PHASE 1]   Stable modes (>=2/3 runs): 5
+[2026-03-29 09:05:25] [PHASE 1]     f=0.076772, amp=9.99e-04, consistency=0.88
+[2026-03-29 09:05:25] [PHASE 1]     f=0.125642, amp=1.32e-03, consistency=0.47
+[2026-03-29 09:05:25] [PHASE 1]     f=0.160020, amp=2.26e-03, consistency=0.36
+[2026-03-29 09:05:25] [PHASE 1]     f=0.355043, amp=4.08e-03, consistency=0.37
+[2026-03-29 09:05:25] [PHASE 1]     f=0.632314, amp=1.57e-02, consistency=0.34
+[2026-03-29 09:05:25] [PHASE 1]   Ratio matches (within 10%): 1, score=41.36
+[2026-03-29 09:05:25] [PHASE 1]     down/up: target=2.136, measured=2.084, error=0.0242 (2.42%)
+[2026-03-29 09:05:25] [PHASE 1]   No Koide matches found
+[2026-03-29 09:05:25] [PHASE 1] Intermediate results saved (30 combos)
+[2026-03-29 09:05:25] [PHASE 1] 
+[2026-03-29 09:05:25] [PHASE 1] ============================================================
+[2026-03-29 09:05:25] [PHASE 1] PARAMETER SCAN COMPLETE (196s = 3.3 min)
+[2026-03-29 09:05:25] [PHASE 1] ============================================================
+[2026-03-29 09:05:25] [PHASE 1] BEST PARAMETERS: lambda=-5.0, mu=0.5
+[2026-03-29 09:05:25] [PHASE 1]   Score: 285.81
+[2026-03-29 09:05:25] [PHASE 1]   Matches: 1
+[2026-03-29 09:05:25] [PHASE 1]   Stable modes: 4
+[2026-03-29 09:05:25] [PHASE 1]   Matched ratios:
+[2026-03-29 09:05:25] [PHASE 1]     down/up: 2.129 (target 2.136, error 0.35%)
+[2026-03-29 09:05:25] [PHASE 1] VERDICT: INCONCLUSIVE
+[2026-03-29 09:05:25] [PHASE 1] 
+[2026-03-29 09:05:25] [PHASE 1] TOP 5 PARAMETER SETS:
+[2026-03-29 09:05:25] [PHASE 1]   1. lambda=-5.0, mu=0.5: score=285.81, matches=1, modes=4
+[2026-03-29 09:05:25] [PHASE 1]   2. lambda=-5.0, mu=0.1: score=245.10, matches=1, modes=4
+[2026-03-29 09:05:25] [PHASE 1]   3. lambda=-5.0, mu=1.0: score=217.56, matches=1, modes=4
+[2026-03-29 09:05:25] [PHASE 1]   4. lambda=-2.0, mu=0.01: score=84.32, matches=3, modes=6
+[2026-03-29 09:05:25] [PHASE 1]   5. lambda=-2.0, mu=1.0: score=77.63, matches=2, modes=4
+[2026-03-29 09:05:25] [PHASE 1] Results saved to results\phase1_results.json
+[2026-03-29 09:05:25] [PHASE 1] Phase 1 complete.

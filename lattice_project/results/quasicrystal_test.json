@@ -1,0 +1,109 @@
+{
+  "metadata": {
+    "date": "2026-04-01T11:16:59.762677",
+    "experiment": "quasicrystal_test"
+  },
+  "quasicrystal": {
+    "N_nodes": 6319,
+    "R_accept": 1.0,
+    "coord_mean": 12.28865326792214,
+    "coord_std": 1.9792201248144001,
+    "coord_min": 6,
+    "coord_max": 16,
+    "n_interior": 5296,
+    "n_with_coord_12": 1168,
+    "unique_coordinations": 11,
+    "build_time_s": 0.6
+  },
+  "fcc": {
+    "N_cells": 10,
+    "N_nodes": 4000,
+    "coord": 12
+  },
+  "cubic": {
+    "N_cells": 17,
+    "N_nodes": 4913,
+    "coord": 6
+  },
+  "vacuum_energy": {
+    "Quasicrystal": {
+      "N_nodes": 6319,
+      "N_interior": 5296,
+      "n_zero_modes": 1,
+      "n_positive_modes": 6318,
+      "E_vac_per_atom_all": 1.7207319768607536,
+      "E_vac_per_atom_interior": 2.0531165713336677,
+      "eigenvalue_min": 0.094378135750027,
+      "eigenvalue_max": 18.910969989587723,
+      "omega_mean": 3.4420086615331127,
+      "omega_median": 3.6061507033646185
+    },
+    "FCC": {
+      "N_nodes": 4000,
+      "N_interior": 4000,
+      "n_zero_modes": 1,
+      "n_positive_modes": 3999,
+      "E_vac_per_atom_all": 1.706603311151134,
+      "E_vac_per_atom_interior": 1.706603311151134,
+      "eigenvalue_min": 0.3915478696387787,
+      "eigenvalue_max": 16.000000000000032,
+      "omega_mean": 3.414060137336602,
+      "omega_median": 3.607933766612188
+    },
+    "Cubic": {
+      "N_nodes": 4913,
+      "N_interior": 4913,
+      "n_zero_modes": 1,
+      "n_positive_modes": 4912,
+      "E_vac_per_atom_all": 1.1937910502629532,
+      "E_vac_per_atom_interior": 1.1937910502629532,
+      "eigenvalue_min": 0.13505554119126773,
+      "eigenvalue_max": 11.89783859810345,
+      "omega_mean": 2.3880681718004433,
+      "omega_median": 2.4572097423889767
+    }
+  },
+  "comparison": {
+    "qc_over_fcc": 1.008278822393758,
+    "qc_over_cubic": 1.441401304258172,
+    "fcc_over_cubic": 1.42956617975585,
+    "qc_higher_than_fcc": true,
+    "qc_higher_than_cubic": true
+  },
+  "comparison_interior": {
+    "qc_over_fcc": 1.2030426508130962,
+    "qc_over_cubic": 1.7198290864062293
+  },
+  "simulations": {
+    "Quasicrystal": {
+      "status": "ok",
+      "n_freqs": 150,
+      "freq_median": 0.6657621014127317,
+      "freq_mean": 0.674649695595873,
+      "freq_std": 0.07100352275208521,
+      "freq_dominant": 0.6267002359344973,
+      "rms_final": 0.5242650351782501,
+      "time_s": 19.4
+    },
+    "FCC": {
+      "status": "ok",
+      "n_freqs": 150,
+      "freq_median": 0.6567803290069528,
+      "freq_mean": 0.6493012303231132,
+      "freq_std": 0.041825698616663805,
+      "freq_dominant": 0.670238242026864,
+      "rms_final": 0.5256721654914258,
+      "time_s": 8.6
+    },
+    "Cubic": {
+      "status": "ok",
+      "n_freqs": 150,
+      "freq_median": 0.4973570058100006,
+      "freq_mean": 0.49767527859573185,
+      "freq_std": 0.05712300344484823,
+      "freq_dominant": 0.48956799066655304,
+      "rms_final": 0.5322884793995043,
+      "time_s": 7.9
+    }
+  }
+}

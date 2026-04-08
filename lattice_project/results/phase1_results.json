@@ -1,0 +1,3356 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "date": "2026-03-29T09:05:25.806299",
+    "lattice_type": "FCC",
+    "lattice_N": 10,
+    "total_nodes": 4000,
+    "dt": 0.005,
+    "total_steps": 65536,
+    "fft_n": 16384,
+    "damping": 5e-05,
+    "coupling": 1.0,
+    "amplitude": 0.5,
+    "n_runs_per_combo": 3,
+    "elapsed_seconds": 196.3
+  },
+  "parameter_scan": [
+    {
+      "lambda": -0.1,
+      "mu": 0.01,
+      "runs": [
+        {
+          "seed": 1042,
+          "status": "ok",
+          "time_seconds": 2.81,
+          "raw_peaks": 622,
+          "consistent_peaks": 3,
+          "peaks": [
+            {
+              "freq": 0.09996294793711716,
+              "amp": 0.0012899262630670573,
+              "consistency": 0.64
+            },
+            {
+              "freq": 0.14020442556890905,
+              "amp": 0.0014168377098113137,
+              "consistency": 0.72
+            },
+            {
+              "freq": 0.6334111340000068,
+              "amp": 0.009144761262085774,
+              "consistency": 0.32
+            }
+          ]
+        },
+        {
+          "seed": 1049,
+          "status": "ok",
+          "time_seconds": 2.87,
+          "raw_peaks": 598,
+          "consistent_peaks": 3,
+          "peaks": [
+            {
+              "freq": 0.1000581045598471,
+              "amp": 0.0013047893688221577,
+              "consistency": 0.58
+            },
+            {
+              "freq": 0.14018827895900987,
+              "amp": 0.0015791023695482418,
+              "consistency": 0.72
+            },
+            {
+              "freq": 0.6305276120382132,
+              "amp": 0.01227424897433091,
+              "consistency": 0.38
+            }
+          ]
+        },
+        {
+          "seed": 1056,
+          "status": "ok",
+          "time_seconds": 2.77,
+          "raw_peaks": 606,
+          "consistent_peaks": 3,
+          "peaks": [
+            {
+              "freq": 0.0999849358542593,
+              "amp": 0.0012944325523254411,
+              "consistency": 0.72
+            },
+            {
+              "freq": 0.14018052610724074,
+              "amp": 0.000954663765746498,
+              "consistency": 0.5
+            },
+            {
+              "freq": 0.6311685163574164,
+              "amp": 0.013215707383504685,
+              "consistency": 0.4
+            }
+          ]
+        }
+      ],
+      "stable_modes": [
+        {
+          "frequency": 0.10000199611707451,
+          "amplitude": 0.001296382728071552,
+          "consistency": 0.6466666666666666
+        },
+        {
+          "frequency": 0.14019107687838656,
+          "amplitude": 0.0013168679483686844,
+          "consistency": 0.6466666666666666
+        },
+        {
+          "frequency": 0.6317024207985454,
+          "amplitude": 0.011544905873307124,
+          "consistency": 0.3666666666666667
+        }
+      ],
+      "ratios": [],
+      "koide_triplets": [],
+      "score": 0.0,
+      "n_matches": 0,
+      "n_stable_modes": 3
+    },
+    {
+      "lambda": -0.1,
+      "mu": 0.1,
+      "runs": [
+        {
+          "seed": 2042,
+          "status": "ok",
+          "time_seconds": 2.79,
+          "raw_peaks": 596,
+          "consistent_peaks": 4,
+          "peaks": [
+            {
+              "freq": 0.10001127497755236,
+              "amp": 0.0016437777199127558,
+              "consistency": 0.72
+            },
+            {
+              "freq": 0.14014679355437984,
+              "amp": 0.0012983650519016545,
+              "consistency": 0.62
+            },
+            {
+              "freq": 0.3819021039941726,
+              "amp": 0.004967926580959028,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.6287465747387211,
+              "amp": 0.015185999891170136,
+              "consistency": 0.34
+            }
+          ]
+        },
+        {
+          "seed": 2049,
+          "status": "ok",
+          "time_seconds": 2.78,
+          "raw_peaks": 596,
+          "consistent_peaks": 3,
+          "peaks": [
+            {
+              "freq": 0.1401192581939704,
+              "amp": 0.0014497202521884015,
+              "consistency": 0.64
+            },
+            {
+              "freq": 0.3483788249308024,
+              "amp": 0.0049478313739217674,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.5279385103819398,
+              "amp": 0.008918250146302788,
+              "consistency": 0.3
+            }
+          ]
+        },
+        {
+          "seed": 2056,
+          "status": "ok",
+          "time_seconds": 2.91,
+          "raw_peaks": 593,
+          "consistent_peaks": 3,
+          "peaks": [
+            {
+              "freq": 0.09985038590338705,
+              "amp": 0.0010323315550870512,
+              "consistency": 0.52
+            },
+            {
+              "freq": 0.14025806232923818,
+              "amp": 0.0010509536696486012,
+              "consistency": 0.66
+            },
+            {
+              "freq": 0.6283262388396267,
+              "amp": 0.011503498315727178,
+              "consistency": 0.34
+            }
+          ]
+        }
+      ],
+      "stable_modes": [
+        {
+          "frequency": 0.0999308304404697,
+          "amplitude": 0.0013380546374999035,
+          "consistency": 0.62
+        },
+        {
+          "frequency": 0.14017470469252946,
+          "amplitude": 0.0012663463245795525,
+          "consistency": 0.64
+        },
+        {
+          "frequency": 0.6285364067891739,
+          "amplitude": 0.013344749103448657,
+          "consistency": 0.34
+        }
+      ],
+      "ratios": [],
+      "koide_triplets": [],
+      "score": 0.0,
+      "n_matches": 0,
+      "n_stable_modes": 3
+    },
+    {
+      "lambda": -0.1,
+      "mu": 0.5,
+      "runs": [
+        {
+          "seed": 3042,
+          "status": "unstable",
+          "time_seconds": 0.17
+        },
+        {
+          "seed": 3049,
+          "status": "unstable",
+          "time_seconds": 0.25
+        },
+        {
+          "seed": 3056,
+          "status": "unstable",
+          "time_seconds": 0.17
+        }
+      ],
+      "stable_modes": [],
+      "ratios": [],
+      "koide_triplets": [],
+      "score": 0.0,
+      "n_matches": 0,
+      "n_stable_modes": 0
+    },
+    {
+      "lambda": -0.1,
+      "mu": 1.0,
+      "runs": [
+        {
+          "seed": 4042,
+          "status": "unstable",
+          "time_seconds": 0.04
+        },
+        {
+          "seed": 4049,
+          "status": "unstable",
+          "time_seconds": 0.04
+        },
+        {
+          "seed": 4056,
+          "status": "unstable",
+          "time_seconds": 0.05
+        }
+      ],
+      "stable_modes": [],
+      "ratios": [],
+      "koide_triplets": [],
+      "score": 0.0,
+      "n_matches": 0,
+      "n_stable_modes": 0
+    },
+    {
+      "lambda": -0.1,
+      "mu": 2.0,
+      "runs": [
+        {
+          "seed": 5042,
+          "status": "unstable",
+          "time_seconds": 0.05
+        },
+        {
+          "seed": 5049,
+          "status": "unstable",
+          "time_seconds": 0.04
+        },
+        {
+          "seed": 5056,
+          "status": "unstable",
+          "time_seconds": 0.04
+        }
+      ],
+      "stable_modes": [],
+      "ratios": [],
+      "koide_triplets": [],
+      "score": 0.0,
+      "n_matches": 0,
+      "n_stable_modes": 0
+    },
+    {
+      "lambda": -0.5,
+      "mu": 0.01,
+      "runs": [
+        {
+          "seed": 6042,
+          "status": "ok",
+          "time_seconds": 2.81,
+          "raw_peaks": 617,
+          "consistent_peaks": 5,
+          "peaks": [
+            {
+              "freq": 0.10121215833168687,
+              "amp": 0.0013635154137394698,
+              "consistency": 0.74
+            },
+            {
+              "freq": 0.14090979868573553,
+              "amp": 0.0012283264921450297,
+              "consistency": 0.4
+            },
+            {
+              "freq": 0.23850323727535658,
+              "amp": 0.0024438951438947244,
+              "consistency": 0.38
+            },
+            {
+              "freq": 0.3479366394387211,
+              "amp": 0.004253867634996348,
+              "consistency": 0.32
+            },
+            {
+              "freq": 0.6309109444620585,
+              "amp": 0.01099797355168425,
+              "consistency": 0.36
+            }
+          ]
+        },
+        {
+          "seed": 6049,
+          "status": "ok",
+          "time_seconds": 2.81,
+          "raw_peaks": 606,
+          "consistent_peaks": 3,
+          "peaks": [
+            {
+              "freq": 0.1010216656927644,
+              "amp": 0.0009447023383642605,
+              "consistency": 0.44
+            },
+            {
+              "freq": 0.14115017786748732,
+              "amp": 0.001505850926608678,
+              "consistency": 0.44
+            },
+            {
+              "freq": 0.626726083601174,
+              "amp": 0.01418763398054244,
+              "consistency": 0.38
+            }
+          ]
+        },
+        {
+          "seed": 6056,
+          "status": "ok",
+          "time_seconds": 3.58,
+          "raw_peaks": 644,
+          "consistent_peaks": 5,
+          "peaks": [
+            {
+              "freq": 0.10095285524812589,
+              "amp": 0.0018677368312896856,
+              "consistency": 0.7
+            },
+            {
+              "freq": 0.1409328127107807,
+              "amp": 0.001862150061455493,
+              "consistency": 0.9
+            },
+            {
+              "freq": 0.41115122095453815,
+              "amp": 0.0055103915477330906,
+              "consistency": 0.32
+            },
+            {
+              "freq": 0.6115643761014569,
+              "amp": 0.012646172994036963,
+              "consistency": 0.34
+            },
+            {
+              "freq": 0.6331191674705636,
+              "amp": 0.00863935329942776,
+              "consistency": 0.4
+            }
+          ]
+        }
+      ],
+      "stable_modes": [
+        {
+          "frequency": 0.10106222642419238,
+          "amplitude": 0.0013919848611311386,
+          "consistency": 0.6266666666666666
+        },
+        {
+          "frequency": 0.1409975964213345,
+          "amplitude": 0.0015321091600697335,
+          "consistency": 0.58
+        },
+        {
+          "frequency": 0.6302520651779321,
+          "amplitude": 0.011274986943884818,
+          "consistency": 0.38000000000000006
+        }
+      ],
+      "ratios": [],
+      "koide_triplets": [],
+      "score": 0.0,
+      "n_matches": 0,
+      "n_stable_modes": 3
+    },
+    {
+      "lambda": -0.5,
+      "mu": 0.1,
+      "runs": [
+        {
+          "seed": 7042,
+          "status": "ok",
+          "time_seconds": 3.24,
+          "raw_peaks": 610,
+          "consistent_peaks": 5,
+          "peaks": [
+            {
+              "freq": 0.10091168113003413,
+              "amp": 0.0011350756298665892,
+              "consistency": 0.52
+            },
+            {
+              "freq": 0.14094046530671048,
+              "amp": 0.0018668431537446697,
+              "consistency": 0.58
+            },
+            {
+              "freq": 0.23861491879762595,
+              "amp": 0.003057750662711766,
+              "consistency": 0.34
+            },
+            {
+              "freq": 0.34804324691263916,
+              "amp": 0.004025535806559423,
+              "consistency": 0.38
+            },
+            {
+              "freq": 0.6296828085626742,
+              "amp": 0.01431471752482286,
+              "consistency": 0.36
+            }
+          ]
+        },
+        {
+          "seed": 7049,
+          "status": "ok",
+          "time_seconds": 3.2,
+          "raw_peaks": 591,
+          "consistent_peaks": 6,
+          "peaks": [
+            {
+              "freq": 0.10119520706627254,
+              "amp": 0.0012481077925464918,
+              "consistency": 0.44
+            },
+            {
+              "freq": 0.140985134598563,
+              "amp": 0.002251823876744144,
+              "consistency": 0.62
+            },
+            {
+              "freq": 0.34951668273031217,
+              "amp": 0.0035392551622933192,
+              "consistency": 0.32
+            },
+            {
+              "freq": 0.5264764446635675,
+              "amp": 0.009939973981258034,
+              "consistency": 0.32
+            },
+            {
+              "freq": 0.5821383851604722,
+              "amp": 0.01159311799289835,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.6297305530759408,
+              "amp": 0.014746846781628761,
+              "consistency": 0.36
+            }
+          ]
+        },
+        {
+          "seed": 7056,
+          "status": "ok",
+          "time_seconds": 3.0,
+          "raw_peaks": 608,
+          "consistent_peaks": 5,
+          "peaks": [
+            {
+              "freq": 0.10116087246305275,
+              "amp": 0.001602527875973236,
+              "consistency": 0.8
+            },
+            {
+              "freq": 0.1410143894385181,
+              "amp": 0.001395222081810381,
+              "consistency": 0.46
+            },
+            {
+              "freq": 0.3488911563558089,
+              "amp": 0.003273918373288843,
+              "consistency": 0.36
+            },
+            {
+              "freq": 0.45272553098907464,
+              "amp": 0.005737693664828485,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.6220624410052312,
+              "amp": 0.01611323998575204,
+              "consistency": 0.34
+            }
+          ]
+        }
+      ],
+      "stable_modes": [
+        {
+          "frequency": 0.1010892535531198,
+          "amplitude": 0.0013285704327954389,
+          "consistency": 0.5866666666666667
+        },
+        {
+          "frequency": 0.1409799964479305,
+          "amplitude": 0.001837963037433065,
+          "consistency": 0.5533333333333333
+        },
+        {
+          "frequency": 0.34881702866625347,
+          "amplitude": 0.0036129031140471946,
+          "consistency": 0.35333333333333333
+        },
+        {
+          "frequency": 0.6297066808193075,
+          "amplitude": 0.01453078215322581,
+          "consistency": 0.36
+        }
+      ],
+      "ratios": [
+        {
+          "name": "bottom/charm",
+          "target": 3.266,
+          "measured": 3.4505846705353216,
+          "error": 0.05651704547927788,
+          "f1": 0.1010892535531198,
+          "f2": 0.34881702866625347
+        }
+      ],
+      "koide_triplets": [],
+      "score": 17.693777010453466,
+      "n_matches": 1,
+      "n_stable_modes": 4
+    },
+    {
+      "lambda": -0.5,
+      "mu": 0.5,
+      "runs": [
+        {
+          "seed": 8042,
+          "status": "ok",
+          "time_seconds": 3.11,
+          "raw_peaks": 576,
+          "consistent_peaks": 3,
+          "peaks": [
+            {
+              "freq": 0.10112597146554028,
+              "amp": 0.0009993587986658,
+              "consistency": 0.68
+            },
+            {
+              "freq": 0.14124429317903123,
+              "amp": 0.001086884706854335,
+              "consistency": 0.32
+            },
+            {
+              "freq": 0.6296497252373422,
+              "amp": 0.012609496147060844,
+              "consistency": 0.44
+            }
+          ]
+        },
+        {
+          "seed": 8049,
+          "status": "ok",
+          "time_seconds": 2.87,
+          "raw_peaks": 626,
+          "consistent_peaks": 6,
+          "peaks": [
+            {
+              "freq": 0.10114546009200624,
+              "amp": 0.001206821801759685,
+              "consistency": 0.82
+            },
+            {
+              "freq": 0.14087402721710374,
+              "amp": 0.002010735981892575,
+              "consistency": 0.62
+            },
+            {
+              "freq": 0.3480371361056184,
+              "amp": 0.0038869948875643345,
+              "consistency": 0.4
+            },
+            {
+              "freq": 0.41262644112328356,
+              "amp": 0.004972731463558911,
+              "consistency": 0.32
+            },
+            {
+              "freq": 0.416423831282342,
+              "amp": 0.004751015354305852,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.632176033363058,
+              "amp": 0.013718095667557386,
+              "consistency": 0.3
+            }
+          ]
+        },
+        {
+          "seed": 8056,
+          "status": "ok",
+          "time_seconds": 2.88,
+          "raw_peaks": 603,
+          "consistent_peaks": 3,
+          "peaks": [
+            {
+              "freq": 0.10113444907672317,
+              "amp": 0.001196075395442758,
+              "consistency": 0.7
+            },
+            {
+              "freq": 0.14098738264123772,
+              "amp": 0.0013274208105926888,
+              "consistency": 0.56
+            },
+            {
+              "freq": 0.629765802216578,
+              "amp": 0.012361468440367552,
+              "consistency": 0.36
+            }
+          ]
+        }
+      ],
+      "stable_modes": [
+        {
+          "frequency": 0.10113529354475657,
+          "amplitude": 0.0011340853319560809,
+          "consistency": 0.7333333333333333
+        },
+        {
+          "frequency": 0.1410352343457909,
+          "amplitude": 0.0014750138331131998,
+          "consistency": 0.5000000000000001
+        },
+        {
+          "frequency": 0.630530520272326,
+          "amplitude": 0.012896353418328593,
+          "consistency": 0.3666666666666667
+        }
+      ],
+      "ratios": [],
+      "koide_triplets": [],
+      "score": 0.0,
+      "n_matches": 0,
+      "n_stable_modes": 3
+    },
+    {
+      "lambda": -0.5,
+      "mu": 1.0,
+      "runs": [
+        {
+          "seed": 9042,
+          "status": "unstable",
+          "time_seconds": 0.04
+        },
+        {
+          "seed": 9049,
+          "status": "unstable",
+          "time_seconds": 0.17
+        },
+        {
+          "seed": 9056,
+          "status": "unstable",
+          "time_seconds": 0.04
+        }
+      ],
+      "stable_modes": [],
+      "ratios": [],
+      "koide_triplets": [],
+      "score": 0.0,
+      "n_matches": 0,
+      "n_stable_modes": 0
+    },
+    {
+      "lambda": -0.5,
+      "mu": 2.0,
+      "runs": [
+        {
+          "seed": 10042,
+          "status": "unstable",
+          "time_seconds": 0.05
+        },
+        {
+          "seed": 10049,
+          "status": "unstable",
+          "time_seconds": 0.04
+        },
+        {
+          "seed": 10056,
+          "status": "unstable",
+          "time_seconds": 0.04
+        }
+      ],
+      "stable_modes": [],
+      "ratios": [],
+      "koide_triplets": [],
+      "score": 0.0,
+      "n_matches": 0,
+      "n_stable_modes": 0
+    },
+    {
+      "lambda": -1.0,
+      "mu": 0.01,
+      "runs": [
+        {
+          "seed": 11042,
+          "status": "ok",
+          "time_seconds": 2.84,
+          "raw_peaks": 637,
+          "consistent_peaks": 6,
+          "peaks": [
+            {
+              "freq": 0.10253811654397821,
+              "amp": 0.001367353356390037,
+              "consistency": 0.84
+            },
+            {
+              "freq": 0.1418310568403099,
+              "amp": 0.0018391681924611316,
+              "consistency": 0.46
+            },
+            {
+              "freq": 0.17139370721412722,
+              "amp": 0.0017146864551342985,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.23917952920540267,
+              "amp": 0.0030706860873546214,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.3452664940055712,
+              "amp": 0.0038172848832258325,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.6284462372673411,
+              "amp": 0.01183175933435411,
+              "consistency": 0.38
+            }
+          ]
+        },
+        {
+          "seed": 11049,
+          "status": "ok",
+          "time_seconds": 2.89,
+          "raw_peaks": 635,
+          "consistent_peaks": 3,
+          "peaks": [
+            {
+              "freq": 0.10243622588590041,
+              "amp": 0.0017711466220371765,
+              "consistency": 0.82
+            },
+            {
+              "freq": 0.14181333028572873,
+              "amp": 0.0022340356506691667,
+              "consistency": 0.68
+            },
+            {
+              "freq": 0.6296442124974448,
+              "amp": 0.013382126588205054,
+              "consistency": 0.4
+            }
+          ]
+        },
+        {
+          "seed": 11056,
+          "status": "ok",
+          "time_seconds": 2.84,
+          "raw_peaks": 685,
+          "consistent_peaks": 6,
+          "peaks": [
+            {
+              "freq": 0.023112758838357398,
+              "amp": 0.0016391939036890027,
+              "consistency": 1.0
+            },
+            {
+              "freq": 0.10241274622083638,
+              "amp": 0.0012520026725678212,
+              "consistency": 0.78
+            },
+            {
+              "freq": 0.14207750529977706,
+              "amp": 0.001783121472382855,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.44439053872560624,
+              "amp": 0.005696319051632709,
+              "consistency": 0.38
+            },
+            {
+              "freq": 0.5246751390755756,
+              "amp": 0.008384524209743564,
+              "consistency": 0.4
+            },
+            {
+              "freq": 0.6309588381602014,
+              "amp": 0.01114468273759513,
+              "consistency": 0.46
+            }
+          ]
+        }
+      ],
+      "stable_modes": [
+        {
+          "frequency": 0.10246236288357168,
+          "amplitude": 0.0014635008836650116,
+          "consistency": 0.8133333333333334
+        },
+        {
+          "frequency": 0.1419072974752719,
+          "amplitude": 0.0019521084385043842,
+          "consistency": 0.48000000000000004
+        },
+        {
+          "frequency": 0.6296830959749958,
+          "amplitude": 0.012119522886718097,
+          "consistency": 0.41333333333333333
+        }
+      ],
+      "ratios": [],
+      "koide_triplets": [],
+      "score": 0.0,
+      "n_matches": 0,
+      "n_stable_modes": 3
+    },
+    {
+      "lambda": -1.0,
+      "mu": 0.1,
+      "runs": [
+        {
+          "seed": 12042,
+          "status": "ok",
+          "time_seconds": 2.85,
+          "raw_peaks": 633,
+          "consistent_peaks": 5,
+          "peaks": [
+            {
+              "freq": 0.02332452614156606,
+              "amp": 0.0005316505866799156,
+              "consistency": 0.56
+            },
+            {
+              "freq": 0.10242617786195099,
+              "amp": 0.0013080475744076062,
+              "consistency": 0.86
+            },
+            {
+              "freq": 0.17186462942787212,
+              "amp": 0.002451239758421846,
+              "consistency": 0.7
+            },
+            {
+              "freq": 0.2390714955462701,
+              "amp": 0.0022997390716206823,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.6301448782089861,
+              "amp": 0.015164831912102801,
+              "consistency": 0.58
+            }
+          ]
+        },
+        {
+          "seed": 12049,
+          "status": "ok",
+          "time_seconds": 2.78,
+          "raw_peaks": 634,
+          "consistent_peaks": 3,
+          "peaks": [
+            {
+              "freq": 0.10238663921602356,
+              "amp": 0.0014550663482574085,
+              "consistency": 0.78
+            },
+            {
+              "freq": 0.14176320116758867,
+              "amp": 0.0014126508399432698,
+              "consistency": 0.32
+            },
+            {
+              "freq": 0.1720077815595426,
+              "amp": 0.00234684122617969,
+              "consistency": 0.32
+            }
+          ]
+        },
+        {
+          "seed": 12056,
+          "status": "ok",
+          "time_seconds": 2.93,
+          "raw_peaks": 708,
+          "consistent_peaks": 8,
+          "peaks": [
+            {
+              "freq": 0.02339184684137401,
+              "amp": 0.0010378767903733187,
+              "consistency": 1.0
+            },
+            {
+              "freq": 0.10221757722675427,
+              "amp": 0.0010064091976001285,
+              "consistency": 0.72
+            },
+            {
+              "freq": 0.14207663206432022,
+              "amp": 0.0021491099530469445,
+              "consistency": 0.76
+            },
+            {
+              "freq": 0.17204692033403507,
+              "amp": 0.0014973966285953216,
+              "consistency": 0.38
+            },
+            {
+              "freq": 0.34500575371533154,
+              "amp": 0.0036121525243756275,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.41585222697665897,
+              "amp": 0.005355799375377203,
+              "consistency": 0.34
+            },
+            {
+              "freq": 0.5814318626741962,
+              "amp": 0.012670106748922052,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.6299569026975508,
+              "amp": 0.011599449764501136,
+              "consistency": 0.46
+            }
+          ]
+        }
+      ],
+      "stable_modes": [
+        {
+          "frequency": 0.023358186491470034,
+          "amplitude": 0.0007847636885266172,
+          "consistency": 0.78
+        },
+        {
+          "frequency": 0.10234346476824292,
+          "amplitude": 0.0012565077067550477,
+          "consistency": 0.7866666666666666
+        },
+        {
+          "frequency": 0.14191991661595443,
+          "amplitude": 0.001780880396495107,
+          "consistency": 0.54
+        },
+        {
+          "frequency": 0.17197311044048327,
+          "amplitude": 0.0020984925377322858,
+          "consistency": 0.4666666666666666
+        },
+        {
+          "frequency": 0.6300508904532685,
+          "amplitude": 0.013382140838301968,
+          "consistency": 0.52
+        }
+      ],
+      "ratios": [],
+      "koide_triplets": [],
+      "score": 0.0,
+      "n_matches": 0,
+      "n_stable_modes": 5
+    },
+    {
+      "lambda": -1.0,
+      "mu": 0.5,
+      "runs": [
+        {
+          "seed": 13042,
+          "status": "ok",
+          "time_seconds": 2.97,
+          "raw_peaks": 659,
+          "consistent_peaks": 5,
+          "peaks": [
+            {
+              "freq": 0.02295667056953541,
+              "amp": 0.0010854096157438013,
+              "consistency": 1.0
+            },
+            {
+              "freq": 0.14188374293435538,
+              "amp": 0.001787969877344847,
+              "consistency": 0.48
+            },
+            {
+              "freq": 0.17199861793849436,
+              "amp": 0.0016109764091811367,
+              "consistency": 0.44
+            },
+            {
+              "freq": 0.41452920429279755,
+              "amp": 0.005206893709462798,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.6295562996464884,
+              "amp": 0.01108274840058743,
+              "consistency": 0.42
+            }
+          ]
+        },
+        {
+          "seed": 13049,
+          "status": "ok",
+          "time_seconds": 2.79,
+          "raw_peaks": 663,
+          "consistent_peaks": 5,
+          "peaks": [
+            {
+              "freq": 0.023040830876616736,
+              "amp": 0.0005408865612711628,
+              "consistency": 0.72
+            },
+            {
+              "freq": 0.10246351973184278,
+              "amp": 0.0013791526608950431,
+              "consistency": 0.78
+            },
+            {
+              "freq": 0.14187018247148478,
+              "amp": 0.0014535213396848063,
+              "consistency": 0.5
+            },
+            {
+              "freq": 0.23868632086125147,
+              "amp": 0.0032521369614519546,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.6284965021058417,
+              "amp": 0.013354534821032214,
+              "consistency": 0.3
+            }
+          ]
+        },
+        {
+          "seed": 13056,
+          "status": "ok",
+          "time_seconds": 3.13,
+          "raw_peaks": 608,
+          "consistent_peaks": 5,
+          "peaks": [
+            {
+              "freq": 0.10248968382324625,
+              "amp": 0.0013813375574918086,
+              "consistency": 0.74
+            },
+            {
+              "freq": 0.14209511055397295,
+              "amp": 0.0014863742561567138,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.17152987027269503,
+              "amp": 0.0016792955023271186,
+              "consistency": 0.52
+            },
+            {
+              "freq": 0.41338301641537734,
+              "amp": 0.005860229164895928,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.6324731142847225,
+              "amp": 0.012844203956880679,
+              "consistency": 0.46
+            }
+          ]
+        }
+      ],
+      "stable_modes": [
+        {
+          "frequency": 0.022998750723076073,
+          "amplitude": 0.000813148088507482,
+          "consistency": 0.86
+        },
+        {
+          "frequency": 0.10247660177754452,
+          "amplitude": 0.001380245109193426,
+          "consistency": 0.76
+        },
+        {
+          "frequency": 0.14194967865327104,
+          "amplitude": 0.001575955157728789,
+          "consistency": 0.4266666666666667
+        },
+        {
+          "frequency": 0.1717642441055947,
+          "amplitude": 0.0016451359557541276,
+          "consistency": 0.48
+        },
+        {
+          "frequency": 0.4139561103540874,
+          "amplitude": 0.005533561437179363,
+          "consistency": 0.3
+        },
+        {
+          "frequency": 0.6301753053456842,
+          "amplitude": 0.01242716239283344,
+          "consistency": 0.3933333333333333
+        }
+      ],
+      "ratios": [],
+      "koide_triplets": [],
+      "score": 0.0,
+      "n_matches": 0,
+      "n_stable_modes": 6
+    },
+    {
+      "lambda": -1.0,
+      "mu": 1.0,
+      "runs": [
+        {
+          "seed": 14042,
+          "status": "ok",
+          "time_seconds": 2.87,
+          "raw_peaks": 647,
+          "consistent_peaks": 5,
+          "peaks": [
+            {
+              "freq": 0.022706886253376305,
+              "amp": 0.0004542109317533505,
+              "consistency": 0.52
+            },
+            {
+              "freq": 0.10225126206273004,
+              "amp": 0.0006861306480715671,
+              "consistency": 0.54
+            },
+            {
+              "freq": 0.14181050156537417,
+              "amp": 0.0013428778624281895,
+              "consistency": 0.52
+            },
+            {
+              "freq": 0.3466627546027316,
+              "amp": 0.003551812999900768,
+              "consistency": 0.38
+            },
+            {
+              "freq": 0.6306070910860104,
+              "amp": 0.010553147992603444,
+              "consistency": 0.34
+            }
+          ]
+        },
+        {
+          "seed": 14049,
+          "status": "ok",
+          "time_seconds": 2.83,
+          "raw_peaks": 622,
+          "consistent_peaks": 3,
+          "peaks": [
+            {
+              "freq": 0.10229581988284993,
+              "amp": 0.0012362040566431655,
+              "consistency": 0.72
+            },
+            {
+              "freq": 0.14182977042932324,
+              "amp": 0.0015652878146743372,
+              "consistency": 0.54
+            },
+            {
+              "freq": 0.6305762402444954,
+              "amp": 0.010918611162939233,
+              "consistency": 0.36
+            }
+          ]
+        },
+        {
+          "seed": 14056,
+          "status": "unstable",
+          "time_seconds": 0.05
+        }
+      ],
+      "stable_modes": [
+        {
+          "frequency": 0.10227354097278998,
+          "amplitude": 0.0009611673523573663,
+          "consistency": 0.63
+        },
+        {
+          "frequency": 0.14182013599734872,
+          "amplitude": 0.0014540828385512634,
+          "consistency": 0.53
+        },
+        {
+          "frequency": 0.6305916656652529,
+          "amplitude": 0.010735879577771338,
+          "consistency": 0.35
+        }
+      ],
+      "ratios": [],
+      "koide_triplets": [],
+      "score": 0.0,
+      "n_matches": 0,
+      "n_stable_modes": 3
+    },
+    {
+      "lambda": -1.0,
+      "mu": 2.0,
+      "runs": [
+        {
+          "seed": 15042,
+          "status": "unstable",
+          "time_seconds": 0.05
+        },
+        {
+          "seed": 15049,
+          "status": "unstable",
+          "time_seconds": 0.04
+        },
+        {
+          "seed": 15056,
+          "status": "unstable",
+          "time_seconds": 0.04
+        }
+      ],
+      "stable_modes": [],
+      "ratios": [],
+      "koide_triplets": [],
+      "score": 0.0,
+      "n_matches": 0,
+      "n_stable_modes": 0
+    },
+    {
+      "lambda": -2.0,
+      "mu": 0.01,
+      "runs": [
+        {
+          "seed": 16042,
+          "status": "ok",
+          "time_seconds": 2.82,
+          "raw_peaks": 686,
+          "consistent_peaks": 6,
+          "peaks": [
+            {
+              "freq": 0.03358859906504055,
+              "amp": 0.0010063327603708366,
+              "consistency": 1.0
+            },
+            {
+              "freq": 0.10486402742117186,
+              "amp": 0.0011994294422160193,
+              "consistency": 0.74
+            },
+            {
+              "freq": 0.1441171132432417,
+              "amp": 0.0016544835669537806,
+              "consistency": 0.5
+            },
+            {
+              "freq": 0.2403892056979652,
+              "amp": 0.002184164296678299,
+              "consistency": 0.34
+            },
+            {
+              "freq": 0.5279855422892795,
+              "amp": 0.008846153310390547,
+              "consistency": 0.34
+            },
+            {
+              "freq": 0.6281575583270507,
+              "amp": 0.016040512067571375,
+              "consistency": 0.36
+            }
+          ]
+        },
+        {
+          "seed": 16049,
+          "status": "ok",
+          "time_seconds": 2.81,
+          "raw_peaks": 645,
+          "consistent_peaks": 7,
+          "peaks": [
+            {
+              "freq": 0.10508830012173463,
+              "amp": 0.001100722648342977,
+              "consistency": 0.76
+            },
+            {
+              "freq": 0.14332321267070267,
+              "amp": 0.0018655288149197061,
+              "consistency": 0.44
+            },
+            {
+              "freq": 0.23999093188848528,
+              "amp": 0.0028431580907646264,
+              "consistency": 0.4
+            },
+            {
+              "freq": 0.3486293347168282,
+              "amp": 0.003963628892561647,
+              "consistency": 0.32
+            },
+            {
+              "freq": 0.41499837718390375,
+              "amp": 0.005384886335040127,
+              "consistency": 0.32
+            },
+            {
+              "freq": 0.6253852335067801,
+              "amp": 0.014808482959951455,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.6321569779468017,
+              "amp": 0.01460614984595696,
+              "consistency": 0.34
+            }
+          ]
+        },
+        {
+          "seed": 16056,
+          "status": "ok",
+          "time_seconds": 2.85,
+          "raw_peaks": 690,
+          "consistent_peaks": 6,
+          "peaks": [
+            {
+              "freq": 0.033845540496707065,
+              "amp": 0.0006780581565138768,
+              "consistency": 0.86
+            },
+            {
+              "freq": 0.10511023199003797,
+              "amp": 0.000999415320247991,
+              "consistency": 0.82
+            },
+            {
+              "freq": 0.14343337039728446,
+              "amp": 0.0017579748775728848,
+              "consistency": 0.4
+            },
+            {
+              "freq": 0.14474321920604105,
+              "amp": 0.0017051289466480293,
+              "consistency": 0.34
+            },
+            {
+              "freq": 0.3493687585554809,
+              "amp": 0.00454652736749271,
+              "consistency": 0.34
+            },
+            {
+              "freq": 0.6306446182818419,
+              "amp": 0.013416959149983941,
+              "consistency": 0.32
+            }
+          ]
+        }
+      ],
+      "stable_modes": [
+        {
+          "frequency": 0.03371706978087381,
+          "amplitude": 0.0008421954584423567,
+          "consistency": 0.9299999999999999
+        },
+        {
+          "frequency": 0.10502085317764816,
+          "amplitude": 0.001099855803602329,
+          "consistency": 0.7733333333333333
+        },
+        {
+          "frequency": 0.14390422887931748,
+          "amplitude": 0.0017457790515236003,
+          "consistency": 0.42000000000000004
+        },
+        {
+          "frequency": 0.24019006879322524,
+          "amplitude": 0.002513661193721463,
+          "consistency": 0.37
+        },
+        {
+          "frequency": 0.34899904663615455,
+          "amplitude": 0.004255078130027179,
+          "consistency": 0.33
+        },
+        {
+          "frequency": 0.6290860970156187,
+          "amplitude": 0.014718026005865931,
+          "consistency": 0.33
+        }
+      ],
+      "ratios": [
+        {
+          "name": "bottom/charm",
+          "target": 3.266,
+          "measured": 3.3231404628355548,
+          "error": 0.01749554893923905,
+          "f1": 0.10502085317764816,
+          "f2": 0.34899904663615455
+        },
+        {
+          "name": "down/up",
+          "target": 2.136,
+          "measured": 2.2870702486765313,
+          "error": 0.0707257718523086,
+          "f1": 0.10502085317764816,
+          "f2": 0.24019006879322524
+        },
+        {
+          "name": "strange/down",
+          "target": 20.21,
+          "measured": 18.657792658259737,
+          "error": 0.07680392586542621,
+          "f1": 0.03371706978087381,
+          "f2": 0.6290860970156187
+        }
+      ],
+      "koide_triplets": [],
+      "score": 84.31668020556212,
+      "n_matches": 3,
+      "n_stable_modes": 6
+    },
+    {
+      "lambda": -2.0,
+      "mu": 0.1,
+      "runs": [
+        {
+          "seed": 17042,
+          "status": "ok",
+          "time_seconds": 2.78,
+          "raw_peaks": 641,
+          "consistent_peaks": 5,
+          "peaks": [
+            {
+              "freq": 0.10487775836885586,
+              "amp": 0.0017459843331688407,
+              "consistency": 0.82
+            },
+            {
+              "freq": 0.14350839401915227,
+              "amp": 0.0017339715934775609,
+              "consistency": 0.44
+            },
+            {
+              "freq": 0.17375798215134747,
+              "amp": 0.001461292218335742,
+              "consistency": 0.32
+            },
+            {
+              "freq": 0.3490180072403358,
+              "amp": 0.0044690624529194305,
+              "consistency": 0.32
+            },
+            {
+              "freq": 0.526065063968454,
+              "amp": 0.008573416300726057,
+              "consistency": 0.34
+            }
+          ]
+        },
+        {
+          "seed": 17049,
+          "status": "ok",
+          "time_seconds": 2.73,
+          "raw_peaks": 703,
+          "consistent_peaks": 6,
+          "peaks": [
+            {
+              "freq": 0.032567166415508046,
+              "amp": 0.0007187204250588079,
+              "consistency": 0.92
+            },
+            {
+              "freq": 0.10478701072104396,
+              "amp": 0.0014136299201787156,
+              "consistency": 0.9
+            },
+            {
+              "freq": 0.14291558038507746,
+              "amp": 0.0019626270700506465,
+              "consistency": 0.34
+            },
+            {
+              "freq": 0.14421946625741022,
+              "amp": 0.0023439807318155824,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.17401045890317832,
+              "amp": 0.0021351935473062364,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.34978821026951656,
+              "amp": 0.0034479080632829227,
+              "consistency": 0.3
+            }
+          ]
+        },
+        {
+          "seed": 17056,
+          "status": "ok",
+          "time_seconds": 2.73,
+          "raw_peaks": 658,
+          "consistent_peaks": 4,
+          "peaks": [
+            {
+              "freq": 0.032712485365875524,
+              "amp": 0.00040237602904593273,
+              "consistency": 0.32
+            },
+            {
+              "freq": 0.10472041098690416,
+              "amp": 0.001649346968590805,
+              "consistency": 0.9
+            },
+            {
+              "freq": 0.14352037734487838,
+              "amp": 0.0021477757053010287,
+              "consistency": 0.6
+            },
+            {
+              "freq": 0.6319530234718467,
+              "amp": 0.012833559844945249,
+              "consistency": 0.46
+            }
+          ]
+        }
+      ],
+      "stable_modes": [
+        {
+          "frequency": 0.03263982589069178,
+          "amplitude": 0.0005605482270523703,
+          "consistency": 0.62
+        },
+        {
+          "frequency": 0.10479506002560134,
+          "amplitude": 0.0016029870739794538,
+          "consistency": 0.8733333333333334
+        },
+        {
+          "frequency": 0.14354095450162957,
+          "amplitude": 0.0020470887751612046,
+          "consistency": 0.42
+        },
+        {
+          "frequency": 0.17388422052726288,
+          "amplitude": 0.0017982428828209893,
+          "consistency": 0.31
+        },
+        {
+          "frequency": 0.3494031087549262,
+          "amplitude": 0.003958485258101177,
+          "consistency": 0.31
+        }
+      ],
+      "ratios": [
+        {
+          "name": "bottom/charm",
+          "target": 3.266,
+          "measured": 3.2106500928207087,
+          "error": 0.016947307770756686,
+          "f1": 0.03263982589069178,
+          "f2": 0.10479506002560134
+        },
+        {
+          "name": "down/up",
+          "target": 2.136,
+          "measured": 2.0094008973065165,
+          "error": 0.05926924283402791,
+          "f1": 0.17388422052726288,
+          "f2": 0.3494031087549262
+        }
+      ],
+      "koide_triplets": [],
+      "score": 75.87857984898952,
+      "n_matches": 2,
+      "n_stable_modes": 5
+    },
+    {
+      "lambda": -2.0,
+      "mu": 0.5,
+      "runs": [
+        {
+          "seed": 18042,
+          "status": "ok",
+          "time_seconds": 2.72,
+          "raw_peaks": 663,
+          "consistent_peaks": 5,
+          "peaks": [
+            {
+              "freq": 0.03304906435701495,
+              "amp": 0.0004443894930810198,
+              "consistency": 0.38
+            },
+            {
+              "freq": 0.10494229050701182,
+              "amp": 0.0018788955350683314,
+              "consistency": 0.82
+            },
+            {
+              "freq": 0.1432152063713432,
+              "amp": 0.001736424574558396,
+              "consistency": 0.48
+            },
+            {
+              "freq": 0.1447780840913538,
+              "amp": 0.001428446287116046,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.6344620776326394,
+              "amp": 0.012238194890572318,
+              "consistency": 0.3
+            }
+          ]
+        },
+        {
+          "seed": 18049,
+          "status": "ok",
+          "time_seconds": 2.81,
+          "raw_peaks": 655,
+          "consistent_peaks": 4,
+          "peaks": [
+            {
+              "freq": 0.03308652764209324,
+              "amp": 0.001508546742871345,
+              "consistency": 1.0
+            },
+            {
+              "freq": 0.10482662203233414,
+              "amp": 0.0008633026789915962,
+              "consistency": 0.52
+            },
+            {
+              "freq": 0.14343491621847573,
+              "amp": 0.0019540970300672748,
+              "consistency": 0.48
+            },
+            {
+              "freq": 0.6253281479001346,
+              "amp": 0.014122693947820253,
+              "consistency": 0.3
+            }
+          ]
+        },
+        {
+          "seed": 18056,
+          "status": "ok",
+          "time_seconds": 2.75,
+          "raw_peaks": 634,
+          "consistent_peaks": 5,
+          "peaks": [
+            {
+              "freq": 0.10489062963572125,
+              "amp": 0.000870549574463777,
+              "consistency": 0.66
+            },
+            {
+              "freq": 0.1437071456824027,
+              "amp": 0.0016426160805235398,
+              "consistency": 0.4
+            },
+            {
+              "freq": 0.14493816611692867,
+              "amp": 0.0017129357236064778,
+              "consistency": 0.46
+            },
+            {
+              "freq": 0.348721422750258,
+              "amp": 0.0037620204521242335,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.629957062152646,
+              "amp": 0.013464303628124367,
+              "consistency": 0.34
+            }
+          ]
+        }
+      ],
+      "stable_modes": [
+        {
+          "frequency": 0.03306779599955409,
+          "amplitude": 0.0009764681179761825,
+          "consistency": 0.69
+        },
+        {
+          "frequency": 0.10488651405835574,
+          "amplitude": 0.0012042492628412348,
+          "consistency": 0.6666666666666666
+        },
+        {
+          "frequency": 0.1440147036961008,
+          "amplitude": 0.001694903939174347,
+          "consistency": 0.42400000000000004
+        },
+        {
+          "frequency": 0.6276426050263904,
+          "amplitude": 0.01379349878797231,
+          "consistency": 0.32
+        }
+      ],
+      "ratios": [
+        {
+          "name": "bottom/charm",
+          "target": 3.266,
+          "measured": 3.1718628619751406,
+          "error": 0.028823373553233146,
+          "f1": 0.03306779599955409,
+          "f2": 0.10488651405835574
+        },
+        {
+          "name": "strange/down",
+          "target": 20.21,
+          "measured": 18.98047892381016,
+          "error": 0.06083726255268878,
+          "f1": 0.03306779599955409,
+          "f2": 0.6276426050263904
+        }
+      ],
+      "koide_triplets": [],
+      "score": 51.13135963457417,
+      "n_matches": 2,
+      "n_stable_modes": 4
+    },
+    {
+      "lambda": -2.0,
+      "mu": 1.0,
+      "runs": [
+        {
+          "seed": 19042,
+          "status": "ok",
+          "time_seconds": 2.84,
+          "raw_peaks": 693,
+          "consistent_peaks": 4,
+          "peaks": [
+            {
+              "freq": 0.03256369958675146,
+              "amp": 0.0010543041040819358,
+              "consistency": 1.0
+            },
+            {
+              "freq": 0.10468164511147016,
+              "amp": 0.0015387191068226029,
+              "consistency": 0.96
+            },
+            {
+              "freq": 0.1429429311769308,
+              "amp": 0.0019578542707114894,
+              "consistency": 0.32
+            },
+            {
+              "freq": 0.6306658282423823,
+              "amp": 0.013498755733323445,
+              "consistency": 0.4
+            }
+          ]
+        },
+        {
+          "seed": 19049,
+          "status": "ok",
+          "time_seconds": 2.78,
+          "raw_peaks": 629,
+          "consistent_peaks": 5,
+          "peaks": [
+            {
+              "freq": 0.10466462779285017,
+              "amp": 0.0013201957159008364,
+              "consistency": 0.74
+            },
+            {
+              "freq": 0.14307199005230034,
+              "amp": 0.002367335781608535,
+              "consistency": 0.34
+            },
+            {
+              "freq": 0.3490981052145878,
+              "amp": 0.0045148897823890895,
+              "consistency": 0.5
+            },
+            {
+              "freq": 0.41116834405910213,
+              "amp": 0.004581394984847457,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.6295751072112787,
+              "amp": 0.012990809774931215,
+              "consistency": 0.36
+            }
+          ]
+        },
+        {
+          "seed": 19056,
+          "status": "ok",
+          "time_seconds": 2.84,
+          "raw_peaks": 675,
+          "consistent_peaks": 5,
+          "peaks": [
+            {
+              "freq": 0.032719816239033285,
+              "amp": 0.0006017049637789754,
+              "consistency": 0.8
+            },
+            {
+              "freq": 0.10469108321035557,
+              "amp": 0.001802203301702264,
+              "consistency": 0.92
+            },
+            {
+              "freq": 0.14376212078876927,
+              "amp": 0.0019819615361438797,
+              "consistency": 0.62
+            },
+            {
+              "freq": 0.5267420761475218,
+              "amp": 0.007468431882912134,
+              "consistency": 0.36
+            },
+            {
+              "freq": 0.6303217028636499,
+              "amp": 0.012929212315141658,
+              "consistency": 0.4
+            }
+          ]
+        }
+      ],
+      "stable_modes": [
+        {
+          "frequency": 0.03264175791289237,
+          "amplitude": 0.0008280045339304556,
+          "consistency": 0.9
+        },
+        {
+          "frequency": 0.10467911870489198,
+          "amplitude": 0.0015537060414752342,
+          "consistency": 0.8733333333333334
+        },
+        {
+          "frequency": 0.14325901400600013,
+          "amplitude": 0.0021023838628213016,
+          "consistency": 0.4266666666666667
+        },
+        {
+          "frequency": 0.6301875461057703,
+          "amplitude": 0.013139592607798773,
+          "consistency": 0.3866666666666667
+        }
+      ],
+      "ratios": [
+        {
+          "name": "bottom/charm",
+          "target": 3.266,
+          "measured": 3.2069081262178996,
+          "error": 0.0180930415744337,
+          "f1": 0.03264175791289237,
+          "f2": 0.10467911870489198
+        },
+        {
+          "name": "strange/down",
+          "target": 20.21,
+          "measured": 19.30617670125137,
+          "error": 0.04472158826069422,
+          "f1": 0.03264175791289237,
+          "f2": 0.6301875461057703
+        }
+      ],
+      "koide_triplets": [],
+      "score": 77.63043234040055,
+      "n_matches": 2,
+      "n_stable_modes": 4
+    },
+    {
+      "lambda": -2.0,
+      "mu": 2.0,
+      "runs": [
+        {
+          "seed": 20042,
+          "status": "unstable",
+          "time_seconds": 0.04
+        },
+        {
+          "seed": 20049,
+          "status": "unstable",
+          "time_seconds": 0.04
+        },
+        {
+          "seed": 20056,
+          "status": "unstable",
+          "time_seconds": 0.04
+        }
+      ],
+      "stable_modes": [],
+      "ratios": [],
+      "koide_triplets": [],
+      "score": 0.0,
+      "n_matches": 0,
+      "n_stable_modes": 0
+    },
+    {
+      "lambda": -5.0,
+      "mu": 0.01,
+      "runs": [
+        {
+          "seed": 21042,
+          "status": "ok",
+          "time_seconds": 2.83,
+          "raw_peaks": 690,
+          "consistent_peaks": 6,
+          "peaks": [
+            {
+              "freq": 0.05357583072884525,
+              "amp": 0.0017162559896068534,
+              "consistency": 1.0
+            },
+            {
+              "freq": 0.11302052219681744,
+              "amp": 0.0015345695759430577,
+              "consistency": 0.68
+            },
+            {
+              "freq": 0.14951384865022438,
+              "amp": 0.0020532439080985436,
+              "consistency": 0.52
+            },
+            {
+              "freq": 0.17786972543976187,
+              "amp": 0.0021476604389294,
+              "consistency": 0.34
+            },
+            {
+              "freq": 0.5290537246782376,
+              "amp": 0.008104250415569834,
+              "consistency": 0.42
+            },
+            {
+              "freq": 0.6307990786985261,
+              "amp": 0.013987983767736512,
+              "consistency": 0.42
+            }
+          ]
+        },
+        {
+          "seed": 21049,
+          "status": "ok",
+          "time_seconds": 2.83,
+          "raw_peaks": 675,
+          "consistent_peaks": 5,
+          "peaks": [
+            {
+              "freq": 0.054415361554492676,
+              "amp": 0.0011368516704497991,
+              "consistency": 0.96
+            },
+            {
+              "freq": 0.11360783811051177,
+              "amp": 0.0019483458186288897,
+              "consistency": 0.9
+            },
+            {
+              "freq": 0.14993633480828256,
+              "amp": 0.0018668639771980467,
+              "consistency": 0.66
+            },
+            {
+              "freq": 0.34721745677065613,
+              "amp": 0.00334002131944542,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.6319244320644126,
+              "amp": 0.016888563299691028,
+              "consistency": 0.32
+            }
+          ]
+        },
+        {
+          "seed": 21056,
+          "status": "ok",
+          "time_seconds": 2.73,
+          "raw_peaks": 643,
+          "consistent_peaks": 5,
+          "peaks": [
+            {
+              "freq": 0.05442182926880643,
+              "amp": 0.0005221272376886819,
+              "consistency": 0.44
+            },
+            {
+              "freq": 0.11361580208645032,
+              "amp": 0.0014860078357366822,
+              "consistency": 0.66
+            },
+            {
+              "freq": 0.15035427193014206,
+              "amp": 0.0020075663862268744,
+              "consistency": 0.7
+            },
+            {
+              "freq": 0.4141470351634537,
+              "amp": 0.005538540248128357,
+              "consistency": 0.38
+            },
+            {
+              "freq": 0.63180138415262,
+              "amp": 0.012901980341910077,
+              "consistency": 0.32
+            }
+          ]
+        }
+      ],
+      "stable_modes": [
+        {
+          "frequency": 0.054418595411649555,
+          "amplitude": 0.0008294894540692405,
+          "consistency": 0.7
+        },
+        {
+          "frequency": 0.11341472079792651,
+          "amplitude": 0.00165630774343621,
+          "consistency": 0.7466666666666667
+        },
+        {
+          "frequency": 0.149934818462883,
+          "amplitude": 0.001975891423841155,
+          "consistency": 0.6266666666666667
+        },
+        {
+          "frequency": 0.6315082983051863,
+          "amplitude": 0.014592842469779205,
+          "consistency": 0.35333333333333333
+        }
+      ],
+      "ratios": [
+        {
+          "name": "down/up",
+          "target": 2.136,
+          "measured": 2.0841170180891417,
+          "error": 0.024289785538791377,
+          "f1": 0.054418595411649555,
+          "f2": 0.11341472079792651
+        }
+      ],
+      "koide_triplets": [],
+      "score": 41.16956892859246,
+      "n_matches": 1,
+      "n_stable_modes": 4
+    },
+    {
+      "lambda": -5.0,
+      "mu": 0.1,
+      "runs": [
+        {
+          "seed": 22042,
+          "status": "ok",
+          "time_seconds": 2.73,
+          "raw_peaks": 653,
+          "consistent_peaks": 5,
+          "peaks": [
+            {
+              "freq": 0.054099315575171086,
+              "amp": 0.0006462473863790113,
+              "consistency": 0.78
+            },
+            {
+              "freq": 0.11347688583708271,
+              "amp": 0.0020863495918863845,
+              "consistency": 0.8
+            },
+            {
+              "freq": 0.14988618886374216,
+              "amp": 0.00237807983266523,
+              "consistency": 0.66
+            },
+            {
+              "freq": 0.34913731319444424,
+              "amp": 0.0037292492264737274,
+              "consistency": 0.38
+            },
+            {
+              "freq": 0.6063370078411947,
+              "amp": 0.016612225140369894,
+              "consistency": 0.32
+            }
+          ]
+        },
+        {
+          "seed": 22049,
+          "status": "ok",
+          "time_seconds": 2.79,
+          "raw_peaks": 643,
+          "consistent_peaks": 5,
+          "peaks": [
+            {
+              "freq": 0.05267648318607601,
+              "amp": 0.00044976622782589356,
+              "consistency": 0.36
+            },
+            {
+              "freq": 0.11304016692583954,
+              "amp": 0.0015779113192287372,
+              "consistency": 0.74
+            },
+            {
+              "freq": 0.1495361075241441,
+              "amp": 0.00199752118095014,
+              "consistency": 0.82
+            },
+            {
+              "freq": 0.5274340203301415,
+              "amp": 0.009536380805803983,
+              "consistency": 0.32
+            },
+            {
+              "freq": 0.6315225130611313,
+              "amp": 0.016638888971519283,
+              "consistency": 0.52
+            }
+          ]
+        },
+        {
+          "seed": 22056,
+          "status": "ok",
+          "time_seconds": 2.74,
+          "raw_peaks": 681,
+          "consistent_peaks": 6,
+          "peaks": [
+            {
+              "freq": 0.05273568596167911,
+              "amp": 0.0010083017386998995,
+              "consistency": 1.0
+            },
+            {
+              "freq": 0.11260152852114585,
+              "amp": 0.0013821466414932206,
+              "consistency": 0.72
+            },
+            {
+              "freq": 0.14923347879726323,
+              "amp": 0.0016437967311567327,
+              "consistency": 0.5
+            },
+            {
+              "freq": 0.17780561475225115,
+              "amp": 0.001534484810093175,
+              "consistency": 0.32
+            },
+            {
+              "freq": 0.1795229991105846,
+              "amp": 0.0018223415050778258,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.6313427968567498,
+              "amp": 0.01695295675406448,
+              "consistency": 0.32
+            }
+          ]
+        }
+      ],
+      "stable_modes": [
+        {
+          "frequency": 0.05270608457387756,
+          "amplitude": 0.0007290339832628965,
+          "consistency": 0.6799999999999999
+        },
+        {
+          "frequency": 0.11303952709468938,
+          "amplitude": 0.0016821358508694473,
+          "consistency": 0.7533333333333333
+        },
+        {
+          "frequency": 0.1495519250617165,
+          "amplitude": 0.0020064659149240343,
+          "consistency": 0.66
+        },
+        {
+          "frequency": 0.6314326549589405,
+          "amplitude": 0.01679592286279188,
+          "consistency": 0.42000000000000004
+        }
+      ],
+      "ratios": [
+        {
+          "name": "down/up",
+          "target": 2.136,
+          "measured": 2.144714941521469,
+          "error": 0.0040800288021857105,
+          "f1": 0.05270608457387756,
+          "f2": 0.11303952709468938
+        }
+      ],
+      "koide_triplets": [],
+      "score": 245.09630899279202,
+      "n_matches": 1,
+      "n_stable_modes": 4
+    },
+    {
+      "lambda": -5.0,
+      "mu": 0.5,
+      "runs": [
+        {
+          "seed": 23042,
+          "status": "ok",
+          "time_seconds": 2.71,
+          "raw_peaks": 665,
+          "consistent_peaks": 6,
+          "peaks": [
+            {
+              "freq": 0.05332050095907123,
+              "amp": 0.0005884532365426357,
+              "consistency": 0.74
+            },
+            {
+              "freq": 0.11294254848052813,
+              "amp": 0.0015476384676415716,
+              "consistency": 0.6
+            },
+            {
+              "freq": 0.14999133999410527,
+              "amp": 0.0015135887584918103,
+              "consistency": 0.4
+            },
+            {
+              "freq": 0.17819244321834152,
+              "amp": 0.0020518957272768193,
+              "consistency": 0.34
+            },
+            {
+              "freq": 0.5270257825421051,
+              "amp": 0.007498383581545245,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.6295787623323547,
+              "amp": 0.014839066962968328,
+              "consistency": 0.52
+            }
+          ]
+        },
+        {
+          "seed": 23049,
+          "status": "ok",
+          "time_seconds": 2.78,
+          "raw_peaks": 679,
+          "consistent_peaks": 6,
+          "peaks": [
+            {
+              "freq": 0.05318545579914653,
+              "amp": 0.001086399486339671,
+              "consistency": 1.0
+            },
+            {
+              "freq": 0.1128653534595375,
+              "amp": 0.0017981916675949598,
+              "consistency": 0.56
+            },
+            {
+              "freq": 0.1137902338557179,
+              "amp": 0.0017270110043161443,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.14962390895122954,
+              "amp": 0.002239671679797865,
+              "consistency": 0.64
+            },
+            {
+              "freq": 0.3522099028982227,
+              "amp": 0.004221863046198626,
+              "consistency": 0.38
+            },
+            {
+              "freq": 0.6291000971314821,
+              "amp": 0.014291855708448051,
+              "consistency": 0.42
+            }
+          ]
+        },
+        {
+          "seed": 23056,
+          "status": "ok",
+          "time_seconds": 2.72,
+          "raw_peaks": 659,
+          "consistent_peaks": 6,
+          "peaks": [
+            {
+              "freq": 0.054621612195493746,
+              "amp": 0.0005553203470781214,
+              "consistency": 0.54
+            },
+            {
+              "freq": 0.11380338076204745,
+              "amp": 0.0018028744619348308,
+              "consistency": 0.78
+            },
+            {
+              "freq": 0.14957588859230642,
+              "amp": 0.001528611154493304,
+              "consistency": 0.38
+            },
+            {
+              "freq": 0.15070154835675104,
+              "amp": 0.0019377733368049297,
+              "consistency": 0.4
+            },
+            {
+              "freq": 0.39213936363304325,
+              "amp": 0.003954961258141748,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.6292486363062584,
+              "amp": 0.013471471907260921,
+              "consistency": 0.34
+            }
+          ]
+        }
+      ],
+      "stable_modes": [
+        {
+          "frequency": 0.05325297837910888,
+          "amplitude": 0.0008374263614411533,
+          "consistency": 0.87
+        },
+        {
+          "frequency": 0.11335037913945775,
+          "amplitude": 0.0017189289003718767,
+          "consistency": 0.56
+        },
+        {
+          "frequency": 0.14997317147359807,
+          "amplitude": 0.0018049112323969773,
+          "consistency": 0.45499999999999996
+        },
+        {
+          "frequency": 0.6293091652566983,
+          "amplitude": 0.014200798192892434,
+          "consistency": 0.4266666666666667
+        }
+      ],
+      "ratios": [
+        {
+          "name": "down/up",
+          "target": 2.136,
+          "measured": 2.1285265648902194,
+          "error": 0.0034987992086988355,
+          "f1": 0.05325297837910888,
+          "f2": 0.11335037913945775
+        }
+      ],
+      "koide_triplets": [],
+      "score": 285.8123431358294,
+      "n_matches": 1,
+      "n_stable_modes": 4
+    },
+    {
+      "lambda": -5.0,
+      "mu": 1.0,
+      "runs": [
+        {
+          "seed": 24042,
+          "status": "ok",
+          "time_seconds": 2.7,
+          "raw_peaks": 686,
+          "consistent_peaks": 5,
+          "peaks": [
+            {
+              "freq": 0.0537917057061045,
+              "amp": 0.001387063277586386,
+              "consistency": 1.0
+            },
+            {
+              "freq": 0.11324620127940184,
+              "amp": 0.0016672846271612617,
+              "consistency": 0.76
+            },
+            {
+              "freq": 0.15024895159635698,
+              "amp": 0.0017946463477878745,
+              "consistency": 0.42
+            },
+            {
+              "freq": 0.585916113927158,
+              "amp": 0.013956616063984795,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.6281763523009736,
+              "amp": 0.01338364381357326,
+              "consistency": 0.36
+            }
+          ]
+        },
+        {
+          "seed": 24049,
+          "status": "ok",
+          "time_seconds": 2.75,
+          "raw_peaks": 672,
+          "consistent_peaks": 3,
+          "peaks": [
+            {
+              "freq": 0.05339020551460391,
+              "amp": 0.0015384370884024576,
+              "consistency": 1.0
+            },
+            {
+              "freq": 0.11312255172902362,
+              "amp": 0.0016367575807392555,
+              "consistency": 0.72
+            },
+            {
+              "freq": 0.1499319425162632,
+              "amp": 0.002540544385095224,
+              "consistency": 0.72
+            }
+          ]
+        },
+        {
+          "seed": 24056,
+          "status": "ok",
+          "time_seconds": 2.73,
+          "raw_peaks": 675,
+          "consistent_peaks": 5,
+          "peaks": [
+            {
+              "freq": 0.05292896627856231,
+              "amp": 0.0007393238749362951,
+              "consistency": 0.94
+            },
+            {
+              "freq": 0.1127121469024176,
+              "amp": 0.0014170085939179853,
+              "consistency": 0.62
+            },
+            {
+              "freq": 0.15024112052567246,
+              "amp": 0.0021533391534946634,
+              "consistency": 0.8
+            },
+            {
+              "freq": 0.3497733014835449,
+              "amp": 0.003266289878787536,
+              "consistency": 0.36
+            },
+            {
+              "freq": 0.6322974570848429,
+              "amp": 0.014529515127256542,
+              "consistency": 0.4
+            }
+          ]
+        }
+      ],
+      "stable_modes": [
+        {
+          "frequency": 0.05315958589658311,
+          "amplitude": 0.0011388804816693764,
+          "consistency": 0.97
+        },
+        {
+          "frequency": 0.11302696663694768,
+          "amplitude": 0.0015736836006061674,
+          "consistency": 0.6999999999999998
+        },
+        {
+          "frequency": 0.15014067154609756,
+          "amplitude": 0.002162843295459254,
+          "consistency": 0.6466666666666666
+        },
+        {
+          "frequency": 0.6302369046929082,
+          "amplitude": 0.013956579470414902,
+          "consistency": 0.38
+        }
+      ],
+      "ratios": [
+        {
+          "name": "down/up",
+          "target": 2.136,
+          "measured": 2.1261822252872857,
+          "error": 0.004596336475989882,
+          "f1": 0.05315958589658311,
+          "f2": 0.11302696663694768
+        }
+      ],
+      "koide_triplets": [],
+      "score": 217.56457675014678,
+      "n_matches": 1,
+      "n_stable_modes": 4
+    },
+    {
+      "lambda": -5.0,
+      "mu": 2.0,
+      "runs": [
+        {
+          "seed": 25042,
+          "status": "ok",
+          "time_seconds": 2.74,
+          "raw_peaks": 695,
+          "consistent_peaks": 6,
+          "peaks": [
+            {
+              "freq": 0.053788251312625796,
+              "amp": 0.0008080121069135143,
+              "consistency": 0.96
+            },
+            {
+              "freq": 0.11302860393117531,
+              "amp": 0.0018814792652106045,
+              "consistency": 0.82
+            },
+            {
+              "freq": 0.14954346114873404,
+              "amp": 0.0025330091486206307,
+              "consistency": 0.54
+            },
+            {
+              "freq": 0.38161581006891115,
+              "amp": 0.0037424492061403293,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.4140691011042452,
+              "amp": 0.005345311197320063,
+              "consistency": 0.32
+            },
+            {
+              "freq": 0.6303974329732183,
+              "amp": 0.01335068441773643,
+              "consistency": 0.34
+            }
+          ]
+        },
+        {
+          "seed": 25049,
+          "status": "ok",
+          "time_seconds": 2.71,
+          "raw_peaks": 624,
+          "consistent_peaks": 6,
+          "peaks": [
+            {
+              "freq": 0.11233961493461152,
+              "amp": 0.0009719436057072744,
+              "consistency": 0.44
+            },
+            {
+              "freq": 0.14862453777853116,
+              "amp": 0.001823373192167695,
+              "consistency": 0.36
+            },
+            {
+              "freq": 0.15003893968302867,
+              "amp": 0.002027122079329994,
+              "consistency": 0.38
+            },
+            {
+              "freq": 0.3510377229249755,
+              "amp": 0.003844525563733296,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.5825053760167562,
+              "amp": 0.012724038304752504,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.6356075825853297,
+              "amp": 0.01264701933582871,
+              "consistency": 0.3
+            }
+          ]
+        },
+        {
+          "seed": 25056,
+          "status": "ok",
+          "time_seconds": 2.66,
+          "raw_peaks": 677,
+          "consistent_peaks": 6,
+          "peaks": [
+            {
+              "freq": 0.05289448349578099,
+              "amp": 0.0014018281215760191,
+              "consistency": 1.0
+            },
+            {
+              "freq": 0.11271866527982748,
+              "amp": 0.00210205609606109,
+              "consistency": 0.54
+            },
+            {
+              "freq": 0.14865407782986553,
+              "amp": 0.001618665137684877,
+              "consistency": 0.36
+            },
+            {
+              "freq": 0.15003805869746695,
+              "amp": 0.0019613614382972895,
+              "consistency": 0.4
+            },
+            {
+              "freq": 0.3485988682255096,
+              "amp": 0.004012660183872594,
+              "consistency": 0.34
+            },
+            {
+              "freq": 0.6312730201442454,
+              "amp": 0.01479686912633856,
+              "consistency": 0.36
+            }
+          ]
+        }
+      ],
+      "stable_modes": [
+        {
+          "frequency": 0.1126956280485381,
+          "amplitude": 0.0016518263223263229,
+          "consistency": 0.6
+        },
+        {
+          "frequency": 0.14937981502752526,
+          "amplitude": 0.001992706199220097,
+          "consistency": 0.40800000000000003
+        },
+        {
+          "frequency": 0.3498182955752426,
+          "amplitude": 0.003928592873802945,
+          "consistency": 0.32
+        },
+        {
+          "frequency": 0.6324260119009311,
+          "amplitude": 0.0135981909599679,
+          "consistency": 0.3333333333333333
+        }
+      ],
+      "ratios": [
+        {
+          "name": "bottom/charm",
+          "target": 3.266,
+          "measured": 3.1040981946928374,
+          "error": 0.049571893847875866,
+          "f1": 0.1126956280485381,
+          "f2": 0.3498182955752426
+        },
+        {
+          "name": "down/up",
+          "target": 2.136,
+          "measured": 2.341804316137249,
+          "error": 0.09635033527024761,
+          "f1": 0.14937981502752526,
+          "f2": 0.3498182955752426
+        }
+      ],
+      "koide_triplets": [],
+      "score": 30.551512399384976,
+      "n_matches": 2,
+      "n_stable_modes": 4
+    },
+    {
+      "lambda": -10.0,
+      "mu": 0.01,
+      "runs": [
+        {
+          "seed": 26042,
+          "status": "ok",
+          "time_seconds": 2.72,
+          "raw_peaks": 631,
+          "consistent_peaks": 5,
+          "peaks": [
+            {
+              "freq": 0.07949587072695422,
+              "amp": 0.0005989921605376147,
+              "consistency": 0.4
+            },
+            {
+              "freq": 0.12726634420507954,
+              "amp": 0.001739645682053873,
+              "consistency": 0.52
+            },
+            {
+              "freq": 0.3529315303220987,
+              "amp": 0.004223830226922128,
+              "consistency": 0.38
+            },
+            {
+              "freq": 0.6298834588738598,
+              "amp": 0.016063052844034545,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.6353323495694514,
+              "amp": 0.021865415121067655,
+              "consistency": 0.32
+            }
+          ]
+        },
+        {
+          "seed": 26049,
+          "status": "ok",
+          "time_seconds": 2.72,
+          "raw_peaks": 666,
+          "consistent_peaks": 4,
+          "peaks": [
+            {
+              "freq": 0.07856214177621096,
+              "amp": 0.0006441103435364108,
+              "consistency": 0.5
+            },
+            {
+              "freq": 0.12660282826306257,
+              "amp": 0.0015181894931091755,
+              "consistency": 0.62
+            },
+            {
+              "freq": 0.35687598908396556,
+              "amp": 0.0033158152507555797,
+              "consistency": 0.36
+            },
+            {
+              "freq": 0.395099479972426,
+              "amp": 0.004322567557985012,
+              "consistency": 0.34
+            }
+          ]
+        },
+        {
+          "seed": 26056,
+          "status": "ok",
+          "time_seconds": 2.66,
+          "raw_peaks": 671,
+          "consistent_peaks": 5,
+          "peaks": [
+            {
+              "freq": 0.07663830186397154,
+              "amp": 0.001115057226298561,
+              "consistency": 0.98
+            },
+            {
+              "freq": 0.12512197692009747,
+              "amp": 0.0015235695701762992,
+              "consistency": 0.32
+            },
+            {
+              "freq": 0.1264441820330568,
+              "amp": 0.001490133266886229,
+              "consistency": 0.36
+            },
+            {
+              "freq": 0.15989864335639595,
+              "amp": 0.002189054984040617,
+              "consistency": 0.38
+            },
+            {
+              "freq": 0.6329030212810993,
+              "amp": 0.018637281932994,
+              "consistency": 0.4
+            }
+          ]
+        }
+      ],
+      "stable_modes": [
+        {
+          "frequency": 0.1267711181670663,
+          "amplitude": 0.0015826561473497591,
+          "consistency": 0.5
+        },
+        {
+          "frequency": 0.6327062765748035,
+          "amplitude": 0.018855249966032068,
+          "consistency": 0.34
+        }
+      ],
+      "ratios": [],
+      "koide_triplets": [],
+      "score": 0.0,
+      "n_matches": 0,
+      "n_stable_modes": 2
+    },
+    {
+      "lambda": -10.0,
+      "mu": 0.1,
+      "runs": [
+        {
+          "seed": 27042,
+          "status": "ok",
+          "time_seconds": 2.72,
+          "raw_peaks": 670,
+          "consistent_peaks": 3,
+          "peaks": [
+            {
+              "freq": 0.07637998651785367,
+              "amp": 0.001577574269744131,
+              "consistency": 1.0
+            },
+            {
+              "freq": 0.12623331031373064,
+              "amp": 0.0014797688818014925,
+              "consistency": 0.34
+            },
+            {
+              "freq": 0.35603277745999956,
+              "amp": 0.0030987853671160903,
+              "consistency": 0.3
+            }
+          ]
+        },
+        {
+          "seed": 27049,
+          "status": "ok",
+          "time_seconds": 2.79,
+          "raw_peaks": 608,
+          "consistent_peaks": 3,
+          "peaks": [
+            {
+              "freq": 0.12638184042212577,
+              "amp": 0.0018147510342164457,
+              "consistency": 0.58
+            },
+            {
+              "freq": 0.16068366990622956,
+              "amp": 0.002049665426034853,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.35523820369602344,
+              "amp": 0.003644713421261369,
+              "consistency": 0.36
+            }
+          ]
+        },
+        {
+          "seed": 27056,
+          "status": "ok",
+          "time_seconds": 2.75,
+          "raw_peaks": 657,
+          "consistent_peaks": 5,
+          "peaks": [
+            {
+              "freq": 0.07701344520422032,
+              "amp": 0.0006230435287016396,
+              "consistency": 0.62
+            },
+            {
+              "freq": 0.12601751314326343,
+              "amp": 0.0017883846525760733,
+              "consistency": 0.82
+            },
+            {
+              "freq": 0.1587304183034685,
+              "amp": 0.0019593491781940836,
+              "consistency": 0.34
+            },
+            {
+              "freq": 0.16023266955395682,
+              "amp": 0.001780268481883658,
+              "consistency": 0.36
+            },
+            {
+              "freq": 0.3508424636116493,
+              "amp": 0.003170548126895042,
+              "consistency": 0.34
+            }
+          ]
+        }
+      ],
+      "stable_modes": [
+        {
+          "frequency": 0.07669671586103699,
+          "amplitude": 0.0011003088992228853,
+          "consistency": 0.81
+        },
+        {
+          "frequency": 0.1262108879597066,
+          "amplitude": 0.0016943015228646705,
+          "consistency": 0.58
+        },
+        {
+          "frequency": 0.15988225258788497,
+          "amplitude": 0.001929761028704198,
+          "consistency": 0.3333333333333333
+        },
+        {
+          "frequency": 0.35563549057801147,
+          "amplitude": 0.0033717493941887297,
+          "consistency": 0.32999999999999996
+        }
+      ],
+      "ratios": [
+        {
+          "name": "down/up",
+          "target": 2.136,
+          "measured": 2.0846036338448672,
+          "error": 0.024061969173751346,
+          "f1": 0.07669671586103699,
+          "f2": 0.15988225258788497
+        }
+      ],
+      "koide_triplets": [],
+      "score": 41.55935837083846,
+      "n_matches": 1,
+      "n_stable_modes": 4
+    },
+    {
+      "lambda": -10.0,
+      "mu": 0.5,
+      "runs": [
+        {
+          "seed": 28042,
+          "status": "ok",
+          "time_seconds": 2.76,
+          "raw_peaks": 665,
+          "consistent_peaks": 5,
+          "peaks": [
+            {
+              "freq": 0.07661727001826936,
+              "amp": 0.0008759897214398628,
+              "consistency": 0.9
+            },
+            {
+              "freq": 0.1257745693297442,
+              "amp": 0.0013223543127099803,
+              "consistency": 0.7
+            },
+            {
+              "freq": 0.35388441561871126,
+              "amp": 0.0034571965238492323,
+              "consistency": 0.36
+            },
+            {
+              "freq": 0.42029077146261967,
+              "amp": 0.00413502096019749,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.6339097987820425,
+              "amp": 0.01606825431379096,
+              "consistency": 0.34
+            }
+          ]
+        },
+        {
+          "seed": 28049,
+          "status": "ok",
+          "time_seconds": 2.76,
+          "raw_peaks": 660,
+          "consistent_peaks": 3,
+          "peaks": [
+            {
+              "freq": 0.07827042126148276,
+              "amp": 0.0008357547876591222,
+              "consistency": 0.78
+            },
+            {
+              "freq": 0.1269649011637933,
+              "amp": 0.0015034167793017397,
+              "consistency": 0.56
+            },
+            {
+              "freq": 0.6339289724782156,
+              "amp": 0.015881083787323155,
+              "consistency": 0.32
+            }
+          ]
+        },
+        {
+          "seed": 28056,
+          "status": "ok",
+          "time_seconds": 2.77,
+          "raw_peaks": 620,
+          "consistent_peaks": 4,
+          "peaks": [
+            {
+              "freq": 0.07868606519393181,
+              "amp": 0.0005779281253739726,
+              "consistency": 0.34
+            },
+            {
+              "freq": 0.12689793670503208,
+              "amp": 0.001311092557640169,
+              "consistency": 0.44
+            },
+            {
+              "freq": 0.3532306684907293,
+              "amp": 0.0032994964741953152,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.6338552677983254,
+              "amp": 0.020968930038033354,
+              "consistency": 0.36
+            }
+          ]
+        }
+      ],
+      "stable_modes": [
+        {
+          "frequency": 0.07847824322770729,
+          "amplitude": 0.0007068414565165474,
+          "consistency": 0.56
+        },
+        {
+          "frequency": 0.1265458023995232,
+          "amplitude": 0.001378954549883963,
+          "consistency": 0.5666666666666667
+        },
+        {
+          "frequency": 0.3535575420547203,
+          "amplitude": 0.003378346499022274,
+          "consistency": 0.32999999999999996
+        },
+        {
+          "frequency": 0.6338980130195278,
+          "amplitude": 0.017639422713049156,
+          "consistency": 0.34
+        }
+      ],
+      "ratios": [],
+      "koide_triplets": [],
+      "score": 0.0,
+      "n_matches": 0,
+      "n_stable_modes": 4
+    },
+    {
+      "lambda": -10.0,
+      "mu": 1.0,
+      "runs": [
+        {
+          "seed": 29042,
+          "status": "ok",
+          "time_seconds": 2.66,
+          "raw_peaks": 627,
+          "consistent_peaks": 5,
+          "peaks": [
+            {
+              "freq": 0.12701894418973914,
+              "amp": 0.0013200991120761705,
+              "consistency": 0.7
+            },
+            {
+              "freq": 0.1604621096683523,
+              "amp": 0.0024418693875247754,
+              "consistency": 0.36
+            },
+            {
+              "freq": 0.35638927552020294,
+              "amp": 0.0040402937889556486,
+              "consistency": 0.34
+            },
+            {
+              "freq": 0.6308045565804614,
+              "amp": 0.016488514994241817,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.6365162187760532,
+              "amp": 0.01536745347237767,
+              "consistency": 0.3
+            }
+          ]
+        },
+        {
+          "seed": 29049,
+          "status": "ok",
+          "time_seconds": 2.73,
+          "raw_peaks": 624,
+          "consistent_peaks": 3,
+          "peaks": [
+            {
+              "freq": 0.1273756833690581,
+              "amp": 0.0017359671659593168,
+              "consistency": 0.56
+            },
+            {
+              "freq": 0.3537696678027384,
+              "amp": 0.0035752380301418765,
+              "consistency": 0.32
+            },
+            {
+              "freq": 0.6323133720854042,
+              "amp": 0.017752786257664993,
+              "consistency": 0.36
+            }
+          ]
+        },
+        {
+          "seed": 29056,
+          "status": "ok",
+          "time_seconds": 2.67,
+          "raw_peaks": 622,
+          "consistent_peaks": 4,
+          "peaks": [
+            {
+              "freq": 0.1256471045609363,
+              "amp": 0.0015272466781561151,
+              "consistency": 0.48
+            },
+            {
+              "freq": 0.15977454703238275,
+              "amp": 0.0021528336334855932,
+              "consistency": 0.34
+            },
+            {
+              "freq": 0.3534244161050586,
+              "amp": 0.0032607585913682546,
+              "consistency": 0.46
+            },
+            {
+              "freq": 0.5858204210334182,
+              "amp": 0.012231667666245432,
+              "consistency": 0.3
+            }
+          ]
+        }
+      ],
+      "stable_modes": [
+        {
+          "frequency": 0.12719731377939864,
+          "amplitude": 0.0015280331390177438,
+          "consistency": 0.63
+        },
+        {
+          "frequency": 0.16011832835036754,
+          "amplitude": 0.0022973515105051846,
+          "consistency": 0.35
+        },
+        {
+          "frequency": 0.354527786476,
+          "amplitude": 0.0036254301368219264,
+          "consistency": 0.37333333333333335
+        },
+        {
+          "frequency": 0.6332113824806397,
+          "amplitude": 0.016536251574761494,
+          "consistency": 0.32
+        }
+      ],
+      "ratios": [
+        {
+          "name": "down/up",
+          "target": 2.136,
+          "measured": 2.2141611777274477,
+          "error": 0.03659231167015336,
+          "f1": 0.16011832835036754,
+          "f2": 0.354527786476
+        }
+      ],
+      "koide_triplets": [],
+      "score": 27.328145021667307,
+      "n_matches": 1,
+      "n_stable_modes": 4
+    },
+    {
+      "lambda": -10.0,
+      "mu": 2.0,
+      "runs": [
+        {
+          "seed": 30042,
+          "status": "ok",
+          "time_seconds": 2.67,
+          "raw_peaks": 624,
+          "consistent_peaks": 6,
+          "peaks": [
+            {
+              "freq": 0.1257554607928331,
+              "amp": 0.0011867511287245317,
+              "consistency": 0.4
+            },
+            {
+              "freq": 0.15808865808150915,
+              "amp": 0.001651619920904087,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.3529808157300609,
+              "amp": 0.0040014529004132795,
+              "consistency": 0.3
+            },
+            {
+              "freq": 0.3570625553777502,
+              "amp": 0.0033505425500481656,
+              "consistency": 0.42
+            },
+            {
+              "freq": 0.5651383820508363,
+              "amp": 0.012142901629159432,
+              "consistency": 0.32
+            },
+            {
+              "freq": 0.6315971362771851,
+              "amp": 0.018212387716355347,
+              "consistency": 0.3
+            }
+          ]
+        },
+        {
+          "seed": 30049,
+          "status": "ok",
+          "time_seconds": 2.7,
+          "raw_peaks": 679,
+          "consistent_peaks": 5,
+          "peaks": [
+            {
+              "freq": 0.07677488567631455,
+              "amp": 0.0012366130186885968,
+              "consistency": 1.0
+            },
+            {
+              "freq": 0.12592349439004044,
+              "amp": 0.0014212085056506192,
+              "consistency": 0.68
+            },
+            {
+              "freq": 0.1600857264291377,
+              "amp": 0.0020776682408546665,
+              "consistency": 0.32
+            },
+            {
+              "freq": 0.3550868829910967,
+              "amp": 0.004902430364819305,
+              "consistency": 0.38
+            },
+            {
+              "freq": 0.6314438791197635,
+              "amp": 0.01525639126479488,
+              "consistency": 0.38
+            }
+          ]
+        },
+        {
+          "seed": 30056,
+          "status": "ok",
+          "time_seconds": 2.74,
+          "raw_peaks": 663,
+          "consistent_peaks": 4,
+          "peaks": [
+            {
+              "freq": 0.07676929639895996,
+              "amp": 0.0007621443489849667,
+              "consistency": 0.76
+            },
+            {
+              "freq": 0.12524674427546856,
+              "amp": 0.001349572297442665,
+              "consistency": 0.34
+            },
+            {
+              "freq": 0.1599542453319514,
+              "amp": 0.0024354206396196487,
+              "consistency": 0.4
+            },
+            {
+              "freq": 0.6339006824440209,
+              "amp": 0.01361797668507248,
+              "consistency": 0.34
+            }
+          ]
+        }
+      ],
+      "stable_modes": [
+        {
+          "frequency": 0.07677209103763726,
+          "amplitude": 0.0009993786838367817,
+          "consistency": 0.88
+        },
+        {
+          "frequency": 0.12564189981944737,
+          "amplitude": 0.0013191773106059387,
+          "consistency": 0.47333333333333333
+        },
+        {
+          "frequency": 0.16001998588054456,
+          "amplitude": 0.0022565444402371576,
+          "consistency": 0.36
+        },
+        {
+          "frequency": 0.3550434180329693,
+          "amplitude": 0.0040848086050935825,
+          "consistency": 0.36666666666666664
+        },
+        {
+          "frequency": 0.6323138992803231,
+          "amplitude": 0.015695585222074235,
+          "consistency": 0.34
+        }
+      ],
+      "ratios": [
+        {
+          "name": "down/up",
+          "target": 2.136,
+          "measured": 2.084351015033514,
+          "error": 0.024180236407531034,
+          "f1": 0.07677209103763726,
+          "f2": 0.16001998588054456
+        }
+      ],
+      "koide_triplets": [],
+      "score": 41.35608863148029,
+      "n_matches": 1,
+      "n_stable_modes": 5
+    }
+  ],
+  "best_parameters": {
+    "lambda": -5.0,
+    "mu": 0.5,
+    "score": 285.8123431358294,
+    "n_matches": 1
+  },
+  "verdict": "INCONCLUSIVE"
+}

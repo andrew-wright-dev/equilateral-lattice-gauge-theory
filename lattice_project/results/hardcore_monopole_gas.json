@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "date": "2026-04-07T18:55:00.513028"
+  },
+  "part1_hardcore": {
+    "R_core": 1.4142135623730951,
+    "V_excl": 11.847687835088978,
+    "eta_semiclassical": 2.3589473010586898e-45,
+    "eta_MC": 95.84779458586983,
+    "correction": 1.1794736505293449e-45,
+    "conclusion": "ZERO (eta ~ 10^-47)"
+  },
+  "part2_interaction": {
+    "sum_Vn_above_Rcore": -32.496,
+    "dm_over_m": 1.6175382184735685e-45,
+    "conclusion": "ZERO (zeta ~ 10^-48)"
+  },
+  "part3_O1_constant": {
+    "C0_textbook": 0.8105694691387022,
+    "C0_needed": 0.791635894085961,
+    "C0_FCC": 0.8148754127365928,
+    "ratio": 0.9766416380413887
+  },
+  "conclusion": {
+    "m_fcc": 0.526,
+    "m_expt": 0.511,
+    "residual_pct": 2.9,
+    "source": "O(1) prefactor discretisation effect",
+    "C0_textbook": 0.8105694691387022,
+    "C0_needed": 0.791635894085961
+  }
+}

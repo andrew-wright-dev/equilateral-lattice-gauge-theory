@@ -1,0 +1,156 @@
+{
+  "metadata": {
+    "date": "2026-03-29T23:38:51.291612",
+    "N": 35,
+    "lambda": -6.25,
+    "mu": 0.01,
+    "total_steps": 65536,
+    "fft_n": 16384,
+    "sample_nodes": 400
+  },
+  "sweep": [
+    {
+      "damping": 1e-06,
+      "status": "ok",
+      "n_modes": 55,
+      "freq_min": 0.28992675965184106,
+      "freq_max": 0.790436763983898,
+      "max_ratio": 2.726332556998516,
+      "spacing": {
+        "n_modes": 55,
+        "mean_spacing": 0.00926870378392698,
+        "std_spacing": 0.012817918938340245,
+        "spacing_cv": 1.3829246502157098,
+        "has_structure": "True",
+        "median_spacing": 0.006286032686684817,
+        "small_gaps": 0,
+        "large_gaps": 7,
+        "fft_bin_width": 0.01220703125
+      },
+      "matches": {
+        "down/up": {
+          "target": 2.136,
+          "measured": 2.1254361399612978,
+          "error": 0.00494562735894305,
+          "f1": 0.28992675965184106,
+          "f2": 0.616220812905896
+        }
+      },
+      "n_matches": 1,
+      "sim_time": 611.4847898483276
+    },
+    {
+      "damping": 2e-06,
+      "status": "ok",
+      "n_modes": 51,
+      "freq_min": 0.370864353225463,
+      "freq_max": 0.7879505799449884,
+      "max_ratio": 2.124632828936143,
+      "spacing": {
+        "n_modes": 51,
+        "mean_spacing": 0.008341724534390508,
+        "std_spacing": 0.004668166398627666,
+        "spacing_cv": 0.559616465322269,
+        "has_structure": "True",
+        "median_spacing": 0.006371443079886019,
+        "small_gaps": 0,
+        "large_gaps": 9,
+        "fft_bin_width": 0.01220703125
+      },
+      "matches": {
+        "down/up": {
+          "target": 2.136,
+          "measured": 2.124632828936143,
+          "error": 0.005321709299558617,
+          "f1": 0.370864353225463,
+          "f2": 0.7879505799449884
+        }
+      },
+      "n_matches": 1,
+      "sim_time": 635.9196569919586
+    },
+    {
+      "damping": 5e-06,
+      "status": "ok",
+      "n_modes": 49,
+      "freq_min": 0.33938161900762964,
+      "freq_max": 0.7572585829129267,
+      "max_ratio": 2.2312893229963136,
+      "spacing": {
+        "n_modes": 49,
+        "mean_spacing": 0.008705770081360356,
+        "std_spacing": 0.009895011979959682,
+        "spacing_cv": 1.136603871625966,
+        "has_structure": "True",
+        "median_spacing": 0.006373759979060034,
+        "small_gaps": 0,
+        "large_gaps": 5,
+        "fft_bin_width": 0.01220703125
+      },
+      "matches": {
+        "down/up": {
+          "target": 2.136,
+          "measured": 2.1462939473271705,
+          "error": 0.004819263729948676,
+          "f1": 0.33938161900762964,
+          "f2": 0.7284127147101713
+        }
+      },
+      "n_matches": 1,
+      "sim_time": 675.3751151561737
+    },
+    {
+      "damping": 1e-05,
+      "status": "ok",
+      "n_modes": 41,
+      "freq_min": 0.354295628799158,
+      "freq_max": 0.7267482729220468,
+      "max_ratio": 2.0512482058705377,
+      "spacing": {
+        "n_modes": 41,
+        "mean_spacing": 0.009311316103072221,
+        "std_spacing": 0.007173097422949292,
+        "spacing_cv": 0.7703634312857841,
+        "has_structure": "True",
+        "median_spacing": 0.006373719179163795,
+        "small_gaps": 0,
+        "large_gaps": 7,
+        "fft_bin_width": 0.01220703125
+      },
+      "matches": {
+        "down/up": {
+          "target": 2.136,
+          "measured": 2.0512482058705377,
+          "error": 0.039677806240385034,
+          "f1": 0.354295628799158,
+          "f2": 0.7267482729220468
+        }
+      },
+      "n_matches": 1,
+      "sim_time": 602.766713142395
+    },
+    {
+      "damping": 2e-05,
+      "status": "ok",
+      "n_modes": 39,
+      "freq_min": 0.3631742803534967,
+      "freq_max": 0.6497700164950382,
+      "max_ratio": 1.789141058839802,
+      "spacing": {
+        "n_modes": 39,
+        "mean_spacing": 0.007541993056356355,
+        "std_spacing": 0.004800588407114497,
+        "spacing_cv": 0.6365145620319267,
+        "has_structure": "True",
+        "median_spacing": 0.00585466346250918,
+        "small_gaps": 0,
+        "large_gaps": 5,
+        "fft_bin_width": 0.01220703125
+      },
+      "matches": {},
+      "n_matches": 0,
+      "sim_time": 588.934220790863
+    }
+  ],
+  "recommended_damping": 5e-06
+}

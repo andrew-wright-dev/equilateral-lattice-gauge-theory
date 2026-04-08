@@ -1,0 +1,126 @@
+{
+  "metadata": {
+    "date": "2026-04-07T12:24:15.837442",
+    "N_lat": 12,
+    "N_nodes": 6912,
+    "lambda": -9.869604401089358,
+    "mu": 0.007,
+    "sigma": 1.5,
+    "dt": 0.01,
+    "n_steps": 2000,
+    "damping": 0.001,
+    "target_muon_ratio": 206.768,
+    "target_tau_ratio": 3477.23
+  },
+  "channels": {
+    "T1u": {
+      "info": {
+        "dim": 3,
+        "C2": 2,
+        "label": "p-wave triplet (charged)"
+      },
+      "amplitude_scan": {
+        "mode_0": {
+          "threshold_A": 0.3,
+          "threshold_H": 1.0757062797052703,
+          "threshold_PR": 0.2280133614277649
+        },
+        "mode_1": {
+          "threshold_A": 0.3,
+          "threshold_H": 0.8682689809894013,
+          "threshold_PR": 0.22833104723269643,
+          "ratio_to_ground": 0.8071617665254273
+        },
+        "mode_2": {
+          "threshold_A": 0.3,
+          "threshold_H": 2.484328423729599,
+          "threshold_PR": 0.28174462652830945,
+          "ratio_to_ground": 2.3094858425575735
+        }
+      },
+      "variational": []
+    },
+    "T2u": {
+      "info": {
+        "dim": 3,
+        "C2": 6,
+        "label": "f-wave triplet (neutrino?)"
+      },
+      "amplitude_scan": {
+        "mode_0": {
+          "threshold_A": 0.3,
+          "threshold_H": 3.330109350685365,
+          "threshold_PR": 0.2589289263658838
+        },
+        "mode_1": {
+          "threshold_A": 0.3,
+          "threshold_H": 2.88807853794264,
+          "threshold_PR": 0.2418830077647855,
+          "ratio_to_ground": 0.8672623730353626
+        },
+        "mode_2": {
+          "threshold_A": 0.3,
+          "threshold_H": 4.191131726377666,
+          "threshold_PR": 0.22444365520692913,
+          "ratio_to_ground": 1.2585567874866017
+        }
+      },
+      "variational": []
+    },
+    "A1g": {
+      "info": {
+        "dim": 1,
+        "C2": 0,
+        "label": "s-wave singlet"
+      },
+      "amplitude_scan": {
+        "mode_0": {
+          "threshold_A": 0.3,
+          "threshold_H": 0.4564343167334223,
+          "threshold_PR": 0.2140403631198084
+        },
+        "mode_1": {
+          "threshold_A": 0.3,
+          "threshold_H": 0.38234126539040925,
+          "threshold_PR": 0.23002506521301397,
+          "ratio_to_ground": 0.8376698494686441
+        },
+        "mode_2": {
+          "threshold_A": 0.3,
+          "threshold_H": 5.610234396284781,
+          "threshold_PR": 0.2795289043951535,
+          "ratio_to_ground": 12.291438637733728
+        }
+      },
+      "variational": []
+    },
+    "T2g": {
+      "info": {
+        "dim": 3,
+        "C2": 6,
+        "label": "d-wave triplet (gluon?)"
+      },
+      "amplitude_scan": {
+        "mode_0": {
+          "threshold_A": 0.3,
+          "threshold_H": 1.7219770727702324,
+          "threshold_PR": 0.22851560077294134
+        },
+        "mode_1": {
+          "threshold_A": 0.3,
+          "threshold_H": 1.5932861596197945,
+          "threshold_PR": 0.24877033920892433,
+          "ratio_to_ground": 0.9252656059215665
+        },
+        "mode_2": {
+          "threshold_A": 0.3,
+          "threshold_H": 3.1015392727759825,
+          "threshold_PR": 0.2669719751231604,
+          "ratio_to_ground": 1.80115015572558
+        }
+      },
+      "variational": []
+    }
+  },
+  "runtime_s": 335.1149389743805
+}

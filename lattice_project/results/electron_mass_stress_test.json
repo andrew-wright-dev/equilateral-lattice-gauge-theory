@@ -1,0 +1,34 @@
+{
+  "metadata": {
+    "date": "2026-04-07T18:26:14.867514"
+  },
+  "verdict": {
+    "Factor1_S0": {
+      "verified": true,
+      "S_std": 108.78632506859404,
+      "S_alt": 108.78632506860356,
+      "construction_independent": true,
+      "sensitivity": "0.258 MeV/unit"
+    },
+    "Factor2_lam_neg": {
+      "verified": true,
+      "lambda_neg_dense": -30.127856653292213,
+      "methods_agree": true,
+      "eigenvector_PR": 0.0007720963100345049
+    },
+    "Factor3_det_ratio": {
+      "verified": true,
+      "det_ratio": 20.999014658572573,
+      "regulator_independent": true
+    },
+    "Factor4_div2": {
+      "justified": "physically motivated, requires interpretive step",
+      "without_div2": 1.0087706338211788,
+      "with_div2": 0.5043853169105894,
+      "options_tested": 4
+    }
+  },
+  "robustness": "ROBUST contingent on /2 interpretation",
+  "m_with_div2": 0.5043853169105894,
+  "m_without_div2": 1.0087706338211788
+}

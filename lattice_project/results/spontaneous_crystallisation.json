@@ -1,0 +1,326 @@
+{
+  "metadata": {
+    "date": "2026-04-01T05:21:24.175979",
+    "test_type": "spontaneous_crystallisation_proper",
+    "n_particles": 4000,
+    "box": 17.09975946676697,
+    "density": 0.8,
+    "dt": 0.002,
+    "total_steps": 290000,
+    "elapsed_minutes": 143.8
+  },
+  "protocol": {
+    "melt": {
+      "steps": 20000,
+      "T": 3.0
+    },
+    "equil": {
+      "steps": 20000,
+      "T": 1.5
+    },
+    "anneal": {
+      "steps": 200000,
+      "T_start": 1.5,
+      "T_end": 0.3
+    },
+    "freeze": {
+      "steps": 50000,
+      "T": 0.3
+    }
+  },
+  "checkpoints": [
+    {
+      "step": 20000,
+      "phase": "EQUIL",
+      "T_target": 1.5,
+      "T_measured": 1.5,
+      "PE": 32245530.36538854,
+      "avg_coord": 7.332,
+      "n_peaks": 0,
+      "n_fcc_peaks": 0,
+      "peaks": []
+    },
+    {
+      "step": 40000,
+      "phase": "ANNEAL",
+      "T_target": 1.5,
+      "T_measured": 1.5000000000000002,
+      "PE": 33202498.242014393,
+      "avg_coord": 7.386,
+      "n_peaks": 0,
+      "n_fcc_peaks": 0,
+      "peaks": []
+    },
+    {
+      "step": 50000,
+      "phase": "ANNEAL",
+      "T_target": 1.44,
+      "T_measured": 1.44,
+      "PE": 32829121.318806168,
+      "avg_coord": 7.386,
+      "n_peaks": 0,
+      "n_fcc_peaks": 0,
+      "peaks": []
+    },
+    {
+      "step": 60000,
+      "phase": "ANNEAL",
+      "T_target": 1.38,
+      "T_measured": 1.38,
+      "PE": 37251506.494113505,
+      "avg_coord": 7.294,
+      "n_peaks": 0,
+      "n_fcc_peaks": 0,
+      "peaks": []
+    },
+    {
+      "step": 70000,
+      "phase": "ANNEAL",
+      "T_target": 1.32,
+      "T_measured": 1.32,
+      "PE": 32042764.974557698,
+      "avg_coord": 7.258,
+      "n_peaks": 0,
+      "n_fcc_peaks": 0,
+      "peaks": []
+    },
+    {
+      "step": 80000,
+      "phase": "ANNEAL",
+      "T_target": 1.26,
+      "T_measured": 1.2599999999999998,
+      "PE": 32541823.07177676,
+      "avg_coord": 7.528,
+      "n_peaks": 0,
+      "n_fcc_peaks": 0,
+      "peaks": []
+    },
+    {
+      "step": 90000,
+      "phase": "ANNEAL",
+      "T_target": 1.2,
+      "T_measured": 1.2,
+      "PE": 35521249.96728696,
+      "avg_coord": 7.436,
+      "n_peaks": 0,
+      "n_fcc_peaks": 0,
+      "peaks": []
+    },
+    {
+      "step": 100000,
+      "phase": "ANNEAL",
+      "T_target": 1.1400000000000001,
+      "T_measured": 1.1400000000000003,
+      "PE": 34894449.31346115,
+      "avg_coord": 7.032,
+      "n_peaks": 0,
+      "n_fcc_peaks": 0,
+      "peaks": []
+    },
+    {
+      "step": 110000,
+      "phase": "ANNEAL",
+      "T_target": 1.08,
+      "T_measured": 1.08,
+      "PE": 35183764.4267209,
+      "avg_coord": 7.154,
+      "n_peaks": 0,
+      "n_fcc_peaks": 0,
+      "peaks": []
+    },
+    {
+      "step": 120000,
+      "phase": "ANNEAL",
+      "T_target": 1.02,
+      "T_measured": 1.0200000000000002,
+      "PE": 33532019.605866987,
+      "avg_coord": 7.19,
+      "n_peaks": 0,
+      "n_fcc_peaks": 0,
+      "peaks": []
+    },
+    {
+      "step": 130000,
+      "phase": "ANNEAL",
+      "T_target": 0.96,
+      "T_measured": 0.96,
+      "PE": 30859599.310775556,
+      "avg_coord": 7.252,
+      "n_peaks": 0,
+      "n_fcc_peaks": 0,
+      "peaks": []
+    },
+    {
+      "step": 140000,
+      "phase": "ANNEAL",
+      "T_target": 0.9,
+      "T_measured": 0.9000000000000001,
+      "PE": 34521375.28345123,
+      "avg_coord": 7.522,
+      "n_peaks": 0,
+      "n_fcc_peaks": 0,
+      "peaks": []
+    },
+    {
+      "step": 150000,
+      "phase": "ANNEAL",
+      "T_target": 0.84,
+      "T_measured": 0.8399999999999997,
+      "PE": 34315542.89900911,
+      "avg_coord": 7.158,
+      "n_peaks": 0,
+      "n_fcc_peaks": 0,
+      "peaks": []
+    },
+    {
+      "step": 160000,
+      "phase": "ANNEAL",
+      "T_target": 0.78,
+      "T_measured": 0.78,
+      "PE": 35518786.71584858,
+      "avg_coord": 7.468,
+      "n_peaks": 0,
+      "n_fcc_peaks": 0,
+      "peaks": []
+    },
+    {
+      "step": 170000,
+      "phase": "ANNEAL",
+      "T_target": 0.72,
+      "T_measured": 0.7199999999999999,
+      "PE": 31115590.93664189,
+      "avg_coord": 7.4,
+      "n_peaks": 0,
+      "n_fcc_peaks": 0,
+      "peaks": []
+    },
+    {
+      "step": 180000,
+      "phase": "ANNEAL",
+      "T_target": 0.66,
+      "T_measured": 0.6599999999999998,
+      "PE": 32828470.76522308,
+      "avg_coord": 7.342,
+      "n_peaks": 0,
+      "n_fcc_peaks": 0,
+      "peaks": []
+    },
+    {
+      "step": 190000,
+      "phase": "ANNEAL",
+      "T_target": 0.6000000000000001,
+      "T_measured": 0.6000000000000002,
+      "PE": 33120843.99926071,
+      "avg_coord": 7.192,
+      "n_peaks": 0,
+      "n_fcc_peaks": 0,
+      "peaks": []
+    },
+    {
+      "step": 200000,
+      "phase": "ANNEAL",
+      "T_target": 0.54,
+      "T_measured": 0.54,
+      "PE": 35333748.18597847,
+      "avg_coord": 7.406,
+      "n_peaks": 0,
+      "n_fcc_peaks": 0,
+      "peaks": []
+    },
+    {
+      "step": 210000,
+      "phase": "ANNEAL",
+      "T_target": 0.48,
+      "T_measured": 0.48,
+      "PE": 34753598.60423036,
+      "avg_coord": 7.416,
+      "n_peaks": 0,
+      "n_fcc_peaks": 0,
+      "peaks": []
+    },
+    {
+      "step": 220000,
+      "phase": "ANNEAL",
+      "T_target": 0.41999999999999993,
+      "T_measured": 0.41999999999999993,
+      "PE": 38101611.35037651,
+      "avg_coord": 7.622,
+      "n_peaks": 0,
+      "n_fcc_peaks": 0,
+      "peaks": []
+    },
+    {
+      "step": 230000,
+      "phase": "ANNEAL",
+      "T_target": 0.3600000000000001,
+      "T_measured": 0.36000000000000015,
+      "PE": 30446172.521294273,
+      "avg_coord": 7.436,
+      "n_peaks": 0,
+      "n_fcc_peaks": 0,
+      "peaks": []
+    },
+    {
+      "step": 240000,
+      "phase": "FREEZE",
+      "T_target": 0.3,
+      "T_measured": 0.3,
+      "PE": 33475362.925033957,
+      "avg_coord": 7.274,
+      "n_peaks": 0,
+      "n_fcc_peaks": 0,
+      "peaks": []
+    },
+    {
+      "step": 250000,
+      "phase": "FREEZE",
+      "T_target": 0.3,
+      "T_measured": 0.3000000000000001,
+      "PE": 36555352.531119905,
+      "avg_coord": 7.316,
+      "n_peaks": 0,
+      "n_fcc_peaks": 0,
+      "peaks": []
+    },
+    {
+      "step": 260000,
+      "phase": "FREEZE",
+      "T_target": 0.3,
+      "T_measured": 0.3,
+      "PE": 33395188.94292122,
+      "avg_coord": 7.08,
+      "n_peaks": 0,
+      "n_fcc_peaks": 0,
+      "peaks": []
+    },
+    {
+      "step": 270000,
+      "phase": "FREEZE",
+      "T_target": 0.3,
+      "T_measured": 0.3,
+      "PE": 32104436.604353536,
+      "avg_coord": 7.522,
+      "n_peaks": 0,
+      "n_fcc_peaks": 0,
+      "peaks": []
+    },
+    {
+      "step": 280000,
+      "phase": "FREEZE",
+      "T_target": 0.3,
+      "T_measured": 0.3,
+      "PE": 32730063.89394898,
+      "avg_coord": 7.388,
+      "n_peaks": 0,
+      "n_fcc_peaks": 0,
+      "peaks": []
+    }
+  ],
+  "final_analysis": {
+    "Q6": 0.2796572992518235,
+    "Q4": 0.0,
+    "structure": "AMORPHOUS",
+    "g_r_peaks": []
+  },
+  "verdict": "AMORPHOUS"
+}

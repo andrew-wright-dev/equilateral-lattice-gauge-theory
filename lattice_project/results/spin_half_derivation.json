@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "date": "2026-04-04T00:42:34.620833"
+  },
+  "O_star_irreps": {
+    "bosonic": {
+      "A1": 1,
+      "A2": 1,
+      "E": 2,
+      "T1": 3,
+      "T2": 3
+    },
+    "spinorial": {
+      "E'": 2,
+      "E''": 2,
+      "G'": 4
+    },
+    "total_elements": 48
+  },
+  "fcc_sublattice": {
+    "sites": 4,
+    "decomposition": "E'(2) + E''(2)",
+    "interpretation": "1 Dirac fermion with minimal taste doubling"
+  },
+  "plaquette_families": {
+    "total": 24,
+    "families": 3,
+    "per_family": 8,
+    "generations": 3
+  },
+  "dirac_spectrum": {
+    "smallest_eigenvalues": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "n_zero_modes": 20
+  }
+}

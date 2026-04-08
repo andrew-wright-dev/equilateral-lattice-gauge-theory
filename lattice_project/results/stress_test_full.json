@@ -1,0 +1,177 @@
+{
+  "metadata": {
+    "date": "2026-04-07T17:32:35.930437",
+    "total_passes": 41,
+    "total_tests": 47,
+    "all_pass": false
+  },
+  "tests": {
+    "Test 1: One-loop BZ integral": {
+      "passes": 5,
+      "total": 5,
+      "status": "PASS"
+    },
+    "Test 2: O_h decomposition": {
+      "passes": 10,
+      "total": 10,
+      "status": "PASS"
+    },
+    "Test 3: Parity selection rule": {
+      "passes": 7,
+      "total": 7,
+      "status": "PASS"
+    },
+    "Test 4: Casimir and lambda": {
+      "passes": 2,
+      "total": 3,
+      "status": "PARTIAL (2/3)"
+    },
+    "Test 5: FCC uniqueness": {
+      "passes": 4,
+      "total": 5,
+      "status": "PARTIAL (4/5)"
+    },
+    "Test 6: Dark energy": {
+      "passes": 0,
+      "total": 3,
+      "status": "PARTIAL (0/3)"
+    },
+    "Test 7: Monopole action": {
+      "passes": 2,
+      "total": 2,
+      "status": "PASS"
+    },
+    "Test 8: Speed of light / Lorentz": {
+      "passes": 4,
+      "total": 4,
+      "status": "PASS"
+    },
+    "Test 9: SU(3) verification": {
+      "passes": 3,
+      "total": 4,
+      "status": "PARTIAL (3/4)"
+    },
+    "Test 10: Cross-consistency": {
+      "passes": 4,
+      "total": 4,
+      "status": "PASS"
+    }
+  },
+  "details": {
+    "Test 1: One-loop BZ integral": {
+      "n_nn": 12,
+      "I1_N128": 0.11134248715749198,
+      "Pi1_N128": -0.23487521218092405,
+      "two_Pi1_N128": -0.4697504243618481,
+      "I1_N256": 0.11169879677793695,
+      "Pi1_N256": -0.23843794574274052,
+      "two_Pi1_N256": -0.47687589148548104,
+      "one_over_alpha": 137.03299493991207,
+      "alpha_ppm": 21.928982806920978
+    },
+    "Test 2: O_h decomposition": {
+      "dims": {
+        "A1g": 1,
+        "T1u": 3,
+        "Eg": 2,
+        "T2g": 3,
+        "T2u": 3
+      },
+      "partitions": [
+        [
+          5,
+          4,
+          3
+        ],
+        [
+          6,
+          3,
+          3
+        ],
+        [
+          6,
+          4,
+          2
+        ],
+        [
+          6,
+          5,
+          1
+        ],
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          8,
+          3,
+          1
+        ],
+        [
+          9,
+          2,
+          1
+        ]
+      ]
+    },
+    "Test 3: Parity selection rule": {
+      "T1u_T2u_ratio": 4.005978261055555,
+      "sig_bub": {
+        "A1g": -9.82475170909099e-20,
+        "T1u": 0.014850097217918535,
+        "Eg": -9.822740383271222e-20,
+        "T2g": 0.0,
+        "T2u": 0.0037069839749968112
+      }
+    },
+    "Test 4: Casimir and lambda": {
+      "C2_paper": {
+        "A1g": 0,
+        "T1u": 2,
+        "Eg": 6,
+        "T2g": 6,
+        "T2u": 6
+      },
+      "C2_O3": {
+        "A1g": 0,
+        "T1u": 2,
+        "Eg": 6,
+        "T2g": 6,
+        "T2u": 12
+      },
+      "sum_paper": 54,
+      "sum_O3": 72,
+      "casimir_ambiguity": true,
+      "lambda_over_gsq": -108.0
+    },
+    "Test 5: FCC uniqueness": {
+      "SC_z": 6,
+      "SC_v2": 1.0,
+      "SC_aniso": 1.0,
+      "BCC_z": 8,
+      "BCC_v2": 1.0,
+      "BCC_aniso": 0.0,
+      "FCC_z": 12,
+      "FCC_v2": 1.0,
+      "FCC_aniso": 0.25
+    },
+    "Test 6: Dark energy": {
+      "p_fit": 0.7045879348973886,
+      "E_vac_converged": 2.4130604834892826,
+      "rho_ratio": 2.9347136423221385
+    },
+    "Test 7: Monopole action": {
+      "S0_measured": 108.71,
+      "S0_coulomb": 48.254400000000004
+    },
+    "Test 8: Speed of light / Lorentz": {
+      "dt_fermi": 6.98710772420846e-21
+    },
+    "Test 9: SU(3) verification": {
+      "su3_unit_err": 1.3322676295501878e-15,
+      "su3_det_err": 1.22156069063769e-15
+    },
+    "Test 10: Cross-consistency": {}
+  }
+}

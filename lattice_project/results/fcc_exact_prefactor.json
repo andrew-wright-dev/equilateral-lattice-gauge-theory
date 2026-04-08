@@ -1,0 +1,114 @@
+{
+  "metadata": {
+    "date": "2026-04-07T21:06:36.567174",
+    "description": "Exact O(1) prefactor from Hessian eigenvalues on FCC",
+    "C0_textbook": 0.8105694691387022
+  },
+  "part1": {
+    "6": {
+      "S0": 108.78632506859404,
+      "lambda_neg": 30.127856653292213,
+      "det_ratio": 20.998998379405784,
+      "A": 115.05493784328446,
+      "C0": 0.8096366251881976,
+      "ratio_to_textbook": 0.9988491499050712
+    },
+    "8": {
+      "S0": 108.73788746498221,
+      "lambda_neg": 30.123605013274286,
+      "det_ratio": 20.96381706112688,
+      "A": 114.87364053621978,
+      "C0": 0.8089984830444001,
+      "ratio_to_textbook": 0.9980618735912032
+    }
+  },
+  "part2": {
+    "6": {
+      "C0": 0.8096366251881976,
+      "m_scalar_exact_MeV": 0.5037677095284804,
+      "m_fermion_exact_MeV": 0.48536026645065034,
+      "ratio_to_me": 0.9498263478832009,
+      "m_scalar_textbook_MeV": 0.5043481386317018,
+      "m_fermion_textbook_MeV": 0.485919486938321
+    },
+    "8": {
+      "C0": 0.8089984830444001,
+      "m_scalar_exact_MeV": 0.5157105072928174,
+      "m_fermion_exact_MeV": 0.49686667981424276,
+      "ratio_to_me": 0.9723438371336043,
+      "m_scalar_textbook_MeV": 0.5167119603889884,
+      "m_fermion_textbook_MeV": 0.49783154026957116
+    },
+    "extrapolation": {
+      "C0_inf": 0.8081780145738034,
+      "C0_err": 0.0008204684705966914,
+      "m_scalar_inf_MeV": 0.5151874850374518,
+      "m_fermion_inf_MeV": 0.4963627685543062
+    }
+  },
+  "part3": {
+    "C0_textbook": 0.8105694691387022,
+    "C0_exact_N8": 0.8089984830444001,
+    "deviation_pct": -0.19381264087967587,
+    "m_fermion_textbook": 0.49783154026957116,
+    "m_fermion_exact": 0.49686667981424276,
+    "gap_textbook_pct": -2.576797805637132,
+    "gap_exact_pct": -2.7656162866395717,
+    "closes_gap": false
+  },
+  "part4": {
+    "beta_scan": [
+      {
+        "beta": 15.0,
+        "S0": 74.5609717135652,
+        "lambda_neg": 20.649307404217197,
+        "S0_over_beta": 4.970731447571013,
+        "det_ratio_needed": 30.779510545417203,
+        "det_ratio_needed_over_21": 1.4656909783532002
+      },
+      {
+        "beta": 18.0,
+        "S0": 89.47316605627807,
+        "lambda_neg": 24.779168885060365,
+        "S0_over_beta": 4.970731447571004,
+        "det_ratio_needed": 25.64959212118143,
+        "det_ratio_needed_over_21": 1.2214091486276872
+      },
+      {
+        "beta": 21.88537566674496,
+        "S0": 108.78632506859404,
+        "lambda_neg": 30.127856653292213,
+        "S0_over_beta": 4.970731447570987,
+        "det_ratio_needed": 21.095943940446972,
+        "det_ratio_needed_over_21": 1.0045687590689034
+      },
+      {
+        "beta": 25.0,
+        "S0": 124.2682861892749,
+        "lambda_neg": 34.41551234036163,
+        "S0_over_beta": 4.970731447570996,
+        "det_ratio_needed": 18.467706327250728,
+        "det_ratio_needed_over_21": 0.8794145870119394
+      },
+      {
+        "beta": 30.0,
+        "S0": 149.1219434271304,
+        "lambda_neg": 41.298614808434394,
+        "S0_over_beta": 4.970731447571013,
+        "det_ratio_needed": 15.389755272708602,
+        "det_ratio_needed_over_21": 0.7328454891766001
+      }
+    ],
+    "C0_physical": 0.8096366251881976,
+    "C0_physical_ratio": 0.9988491499050712
+  },
+  "summary": {
+    "C0_textbook": 0.8105694691387022,
+    "C0_FCC_N8": 0.8089984830444001,
+    "C0_FCC_extrap": 0.8081780145738034,
+    "ratio_to_textbook": 0.9980618735912032,
+    "prefactor_confirmed": true,
+    "precision_pct": 0.19381264087967587,
+    "m_fermion_definitive_MeV": 0.49686667981424276
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "metadata": {
+    "date": "2026-04-01T00:29:34.285561",
+    "test_type": "factor_of_2"
+  },
+  "eigenvalue_count": {
+    "total": 3998,
+    "nonzero": 3998,
+    "unique": 114,
+    "degeneracies": 3884,
+    "degeneracy_dist": {
+      "5": 1,
+      "6": 8,
+      "8": 4,
+      "12": 8,
+      "24": 59,
+      "48": 27,
+      "57": 1,
+      "72": 1,
+      "112": 1,
+      "216": 4
+    }
+  },
+  "coupling_sweep": [
+    {
+      "lam": -0.5,
+      "E_corrected": 1.668,
+      "ratio": 1.75
+    },
+    {
+      "lam": -1,
+      "E_corrected": 1.629,
+      "ratio": 1.709
+    },
+    {
+      "lam": -2,
+      "E_corrected": 1.552,
+      "ratio": 1.628
+    },
+    {
+      "lam": -4,
+      "E_corrected": 1.398,
+      "ratio": 1.467
+    },
+    {
+      "lam": -6.875,
+      "E_corrected": 1.177,
+      "ratio": 1.234
+    },
+    {
+      "lam": -10,
+      "E_corrected": 0.936,
+      "ratio": 0.982
+    },
+    {
+      "lam": -15,
+      "E_corrected": 0.55,
+      "ratio": 0.577
+    },
+    {
+      "lam": -20,
+      "E_corrected": 0.165,
+      "ratio": 0.173
+    },
+    {
+      "lam": -30,
+      "E_corrected": -0.606,
+      "ratio": -0.636
+    },
+    {
+      "lam": -50,
+      "E_corrected": -2.148,
+      "ratio": -2.253
+    }
+  ],
+  "lam_exact": -9.7716,
+  "quantum_correction": {
+    "E_tree": 1.7065,
+    "correction": -0.53,
+    "E_1loop": 1.1766,
+    "ratio_tree": 1.7901,
+    "ratio_1loop": 1.2342
+  }
+}

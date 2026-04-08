@@ -1,0 +1,77 @@
+{
+  "metadata": {
+    "date": "2026-04-07T13:40:32.951388",
+    "description": "SU(3) Wilson gauge theory on FCC -- FIRST EVER",
+    "beta_values": [
+      5.5,
+      6.0
+    ],
+    "n_therm": 300,
+    "n_meas": 100,
+    "meas_interval": 5
+  },
+  "fcc": {
+    "5.5": {
+      "beta": 5.5,
+      "lattice_type": "FCC",
+      "N": 4,
+      "N_nodes": 256,
+      "N_links": 1536,
+      "N_plaq": 2048,
+      "plaq_size": 3,
+      "avg_plaq": 0.45975532027547883,
+      "err_plaq": 0.0006784124036993479,
+      "n_configs": 100,
+      "step_size": 0.2552563125000001,
+      "plaq_mean": 0.45975532027547883,
+      "plaq_std": 0.006784124036993479
+    },
+    "6.0": {
+      "beta": 6.0,
+      "lattice_type": "FCC",
+      "N": 4,
+      "N_nodes": 256,
+      "N_links": 1536,
+      "N_plaq": 2048,
+      "plaq_size": 3,
+      "avg_plaq": 0.5035290437748813,
+      "err_plaq": 0.0006884901879463916,
+      "n_configs": 100,
+      "step_size": 0.2552563125000001,
+      "plaq_mean": 0.5035290437748813,
+      "plaq_std": 0.0068849018794639155
+    }
+  },
+  "cubic": {
+    "5.5": {
+      "beta": 5.5,
+      "lattice_type": "Cubic",
+      "N": 6,
+      "N_nodes": 216,
+      "N_links": 648,
+      "N_plaq": 648,
+      "plaq_size": 4,
+      "avg_plaq": 0.4161857111127906,
+      "err_plaq": 0.0011202641578872468,
+      "n_configs": 100,
+      "step_size": 0.2552563125000001,
+      "plaq_mean": 0.4161857111127906,
+      "plaq_std": 0.011202641578872468
+    },
+    "6.0": {
+      "beta": 6.0,
+      "lattice_type": "Cubic",
+      "N": 6,
+      "N_nodes": 216,
+      "N_links": 648,
+      "N_plaq": 648,
+      "plaq_size": 4,
+      "avg_plaq": 0.458113330395713,
+      "err_plaq": 0.0010352291425639753,
+      "n_configs": 100,
+      "step_size": 0.2552563125000001,
+      "plaq_mean": 0.458113330395713,
+      "plaq_std": 0.010352291425639752
+    }
+  }
+}

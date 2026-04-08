@@ -1,0 +1,40 @@
+{
+  "metadata": {
+    "date": "2026-04-07T20:42:31.204102",
+    "description": "Derivation of the /2 factor in the electron mass"
+  },
+  "part1": {
+    "m_textbook_planck": 7.760510757876394e-23,
+    "m_textbook_MeV": 0.9474885189398867,
+    "what_it_is": "Debye screening mass = photon mass in confined phase"
+  },
+  "part2": {
+    "m_no_correction": 1.0086962772634036,
+    "m_div_sqrt2": 0.7132559778105785,
+    "m_div_2": 0.5043481386317018,
+    "sqrt2_discrepancy_pct": 39.580712995707444,
+    "div2_discrepancy_pct": -1.3015313178819987
+  },
+  "part3": {
+    "required_prefactor": 0.41062920223683247,
+    "textbook_prefactor": 0.8105694691387022,
+    "ratio_required_to_textbook": 0.5065934727015567,
+    "four_over_pi2": 0.4052847345693511
+  },
+  "part4_verdict": {
+    "factor_derived": "1/sqrt(2)",
+    "factor_derived_value": 0.7071067811865475,
+    "factor_used_previously": "1/2",
+    "factor_used_value": 0.5,
+    "mass_no_factor_MeV": 1.0086962772634036,
+    "mass_sqrt2_MeV": 0.7132559778105785,
+    "mass_half_MeV": 0.5043481386317018,
+    "mass_experiment_MeV": 0.51099895,
+    "discrepancy_no_factor_pct": 97.39693736423601,
+    "discrepancy_sqrt2_pct": 39.580712995707444,
+    "discrepancy_half_pct": -1.3015313178819987,
+    "is_theorem": false,
+    "best_derivable_factor": "1/sqrt(2)",
+    "conclusion": "The /2 cannot be derived from first principles. The Debye screening decomposition gives /sqrt(2) = 0.707, not /2 = 0.5. With /sqrt(2): mass = 0.7133 MeV (+39.6% from experiment). With /2: mass = 0.5043 MeV (-1.3% from experiment). The /2 remains phenomenologically motivated but not proven."
+  }
+}

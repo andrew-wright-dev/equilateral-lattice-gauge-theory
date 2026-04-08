@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "date": "2026-04-07T13:23:52.225991",
+    "S0": 108.713,
+    "beta": 21.88537566674496,
+    "g_sq": 0.09138522593601257
+  },
+  "results": {
+    "6": {
+      "N": 6,
+      "N_links": 5184,
+      "S_mono": 108.78632506859404,
+      "Q_mono": 1.0,
+      "n_neg_mono": 1,
+      "n_zero_mono": 866,
+      "n_pos_mono": 4317,
+      "neg_eigenvalue": -30.12785665329247,
+      "n_zero_vac": 866,
+      "n_extra_zero": 0,
+      "log_det_ratio": 3.044475515598606,
+      "det_ratio": 20.99901465849618,
+      "sqrt_det_ratio": 4.582468184122633,
+      "m_textbook_mev": 1.0464410487858895,
+      "A_needed": 15.8944966785634,
+      "R_needed_for_electron": 0.23845820225324973
+    },
+    "8": {
+      "N": 8,
+      "N_links": 12288,
+      "S_mono": 108.73788746498221,
+      "Q_mono": 1.0,
+      "n_neg_mono": 1,
+      "n_zero_mono": 2050,
+      "n_pos_mono": 10237,
+      "neg_eigenvalue": -30.123605013274464,
+      "n_zero_vac": 2050,
+      "n_extra_zero": 0,
+      "log_det_ratio": 3.042797880989383,
+      "det_ratio": 20.96381551864866,
+      "sqrt_det_ratio": 4.5786259422067515,
+      "m_textbook_mev": 1.0464410487858895,
+      "A_needed": 15.8944966785634,
+      "R_needed_for_electron": 0.23845820225324973
+    }
+  }
+}

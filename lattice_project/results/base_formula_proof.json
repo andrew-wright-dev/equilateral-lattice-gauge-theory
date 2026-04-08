@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "date": "2026-04-03T21:07:40.548486"
+  },
+  "part_a": {
+    "N_p": 4,
+    "all_same": true,
+    "N_p_from_common_nbs": 4,
+    "N_links": 12288,
+    "N_tri": 16384
+  },
+  "part_b": {
+    "S_eff_single": "beta * 4 * theta^2 / 2",
+    "variance_mean_field": "1/(beta * 4)",
+    "variance_full": "(1/beta) * (M^{-1})_{aa}"
+  },
+  "part_c": {
+    "N_p": 4,
+    "n_zero_modes": 2050,
+    "n_phys_modes": 10238,
+    "Tr_Minv": 3696.2809202782305,
+    "diag_Minv": 0.30080411135076746,
+    "mean_field_1_over_Np": 0.25,
+    "ratio_exact_to_MF": 1.2032164454030698
+  },
+  "part_d": {
+    "g2_bare": 0.09138522593601257,
+    "g2_corrected": 0.09170364135739241,
+    "theta2_exact": 0.013792416173069954,
+    "theta2_target": 0.09138522593601257,
+    "ratio": 0.15092610464986242
+  },
+  "part_e": {
+    "beta": 21.809384779013207,
+    "theta2_mc": 3.1934298914335177,
+    "theta2_err": 0.009997994537791481,
+    "theta2_target": 0.09138522593601257,
+    "ratio_mc_to_target": 34.944706419717555,
+    "g2_over_2": 0.045851820678696205
+  },
+  "conclusion": {
+    "g2_is_definition": true,
+    "geometric_input": "g^2 = (equilateral_angle)^2 / coordination = pi^2/108",
+    "renormalised": "g^2_eff = 8*pi^2/861 (one-loop corrected)",
+    "theta2_ratio_exact": 0.15092610464986242,
+    "theta2_ratio_mc": 34.944706419717555
+  }
+}
