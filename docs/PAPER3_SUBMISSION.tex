@@ -1,0 +1,219 @@
+\documentclass[aps,prd,twocolumn,superscriptaddress,nofootinbib]{revtex4-2}
+
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{bm}
+
+\begin{document}
+
+\title{Speed of light isotropy and Lorentz violation bounds on the equilateral close-packed (face-centred cubic) lattice}
+
+\author{Andrew Wright}
+\affiliation{Independent Researcher, London, United Kingdom. ORCID: 0009-0004-2414-4647}
+\email{andrew-wright90@outlook.com}
+
+\date{\today}
+
+\begin{abstract}
+We derive the speed of light from the geometry of the equilateral close-packed (face-centred cubic, FCC) lattice proposed as fundamental spacetime structure in Papers~I and~II. The lattice dispersion relation $\omega^2(\mathbf{k}) = \sum_j (1 - \cos(\mathbf{k} \cdot \mathbf{d}_j))$ over the 12 nearest-neighbour vectors gives an isotropic group velocity $v^2 = 1$ in all directions, as a consequence of the octahedral ($O_h$) point group symmetry. The isotropy is exact at $k^2$ order; at $k^4$ order the anisotropy coefficient is $c_4 = 1/144$. Because $O_h$ preserves CPT, all odd-dimension Lorentz-violating operators vanish identically, and the lowest-dimension Lorentz-violating operator is dimension~6, suppressed by two powers of the Planck mass. Five major experimental Lorentz violation constraints are satisfied with margins of $10^5$ to $10^{52}$. The onset energy for detectable Lorentz violation is 2.3~EeV, three orders of magnitude above the highest-energy photon ever observed. The body-centred cubic (BCC) lattice has exactly zero $k^4$ anisotropy but cannot host the Standard Model gauge structure. The speed of light on the equilateral close-packed lattice is isotropic as a geometric consequence of octahedral symmetry; the numerical value $v = 1$ follows from the unit convention $a_{\text{nn}} = L_\text{Planck}$.
+\end{abstract}
+
+\maketitle
+
+
+%===================================================================
+\section{Introduction}
+\label{sec:intro}
+%===================================================================
+
+Papers~I~\cite{Wright2026a} and~II~\cite{Wright2026b} proposed that spacetime at the Planck scale has the geometry of an equilateral close-packed (face-centred cubic, FCC) lattice with gauge coupling $g^2 = \pi^2/108$, deriving the fine structure constant (26~ppm), dark energy fraction (0.39\%, Paper~VI), and electron mass (0.6\%) from this single geometric axiom. The present note addresses a foundational question: does the equilateral close-packed lattice produce an isotropic speed of light, and if so, what are the predicted Lorentz violation signatures?
+
+The speed of light on a discrete lattice is not guaranteed to be isotropic. A simple square lattice, for example, has different group velocities along the axes and along the diagonals. For any discrete spacetime hypothesis to be consistent with observation, the lattice must produce a speed of light that is direction-independent to extraordinarily high precision; current observational bounds constrain Lorentz violation to parts in $10^{24}$ or better~\cite{KosteleckyRussell2011}.
+
+%===================================================================
+\section{Dispersion relation on the equilateral close-packed lattice}
+\label{sec:dispersion}
+%===================================================================
+
+\subsection{The lattice Laplacian}
+
+The equilateral close-packed lattice has 12 nearest-neighbour vectors $\mathbf{d}_j$ at distance $a/\sqrt{2}$, where $a$ is the conventional cell edge. These vectors point from each node to its 12 equidistant neighbours, forming equilateral triangles on every face of the coordination shell (the cuboctahedron). The 12 vectors are:
+\begin{align}
+\mathbf{d}_{1\text{--}4} &= \tfrac{a}{2}(\pm 1, \pm 1, 0) \\
+\mathbf{d}_{5\text{--}8} &= \tfrac{a}{2}(\pm 1, 0, \pm 1) \\
+\mathbf{d}_{9\text{--}12} &= \tfrac{a}{2}(0, \pm 1, \pm 1)
+\end{align}
+
+The lattice Laplacian acting on a scalar field $\phi$ is $\Delta\phi(\mathbf{x}) = \sum_{j=1}^{12} [\phi(\mathbf{x} + \mathbf{d}_j) - \phi(\mathbf{x})]$. For a plane wave $\phi = e^{i\mathbf{k}\cdot\mathbf{x}}$, the dispersion relation is:
+\begin{equation}
+\omega^2(\mathbf{k}) = \sum_{j=1}^{12} \bigl(1 - \cos(\mathbf{k}\cdot\mathbf{d}_j)\bigr).
+\label{eq:dispersion}
+\end{equation}
+
+\subsection{Taylor expansion and the speed of light}
+
+Expanding $\cos(\mathbf{k}\cdot\mathbf{d}_j) = 1 - (\mathbf{k}\cdot\mathbf{d}_j)^2/2 + (\mathbf{k}\cdot\mathbf{d}_j)^4/24 - \cdots$, Eq.~(\ref{eq:dispersion}) becomes:
+\begin{equation}
+\omega^2(\mathbf{k}) = \tfrac{1}{2}\sum_j (\mathbf{k}\cdot\mathbf{d}_j)^2 - \tfrac{1}{24}\sum_j (\mathbf{k}\cdot\mathbf{d}_j)^4 + O(k^6).
+\end{equation}
+The $k^2$ term determines the speed of light. By direct computation of the rank-2 tensor $T_{\alpha\beta} = \sum_j d_{j,\alpha}\, d_{j,\beta}$: $\sum_j d_{j,x}^2 = 2a^2$ (8 of 12 vectors have nonzero $x$-component $\pm a/2$), and all cross terms vanish: $\sum_j d_{j,x}\, d_{j,y} = 0$.
+
+Therefore $\sum_j (\mathbf{k}\cdot\mathbf{d}_j)^2 = 2a^2(k_x^2 + k_y^2 + k_z^2) = 2a^2|\mathbf{k}|^2$.
+
+The group velocity is $v^2 = a^2/2$ in dimensional units, where $a$ is the conventional cubic cell edge. The nearest-neighbour distance is $a_{\text{nn}} = a/\sqrt{2}$. Papers~I and~II identify $a_{\text{nn}} = L_\text{Planck}$, giving $a = \sqrt{2}\, L_\text{Planck}$. Substituting:
+\begin{equation}
+v^2 = \frac{a^2}{2} = \frac{2\, L_\text{Planck}^2}{2} = 1
+\end{equation}
+in Planck units. The speed of light is exactly~1 in all directions. We emphasise that the isotropy (direction-independence of $v$) is the non-trivial physical content; the numerical value $v = 1$ follows from the identification $a_{\text{nn}} = L_\text{Planck}$ and the choice of Planck units.
+
+\subsection{Why isotropy is exact: the $O_h$ theorem}
+
+The isotropy at $k^2$ order is guaranteed by a theorem. The octahedral point group $O_h$ (order 48) contains all permutations of $(x, y, z)$ and all sign changes. Any rank-2 tensor $T_{\alpha\beta}$ invariant under $O_h$ must be proportional to $\delta_{\alpha\beta}$. The $k^2$ coefficient $\sum_j d_{j,\alpha}\, d_{j,\beta}$ is such a tensor. Therefore $v^2_{\alpha\beta} = v^2 \delta_{\alpha\beta}$: the speed of light is identical in every direction. This theorem applies to all three cubic-family Bravais lattices.
+
+
+%===================================================================
+\section{Anisotropy at $k^4$ order}
+\label{sec:k4}
+%===================================================================
+
+\subsection{The $k^4$ tensor}
+
+The $k^4$ coefficient of the dispersion relation involves the rank-4 tensor $T_{\alpha\beta\gamma\delta} = \sum_j d_{j,\alpha}\, d_{j,\beta}\, d_{j,\gamma}\, d_{j,\delta}$. For $O_h$ symmetry, this tensor has two independent components: $T_{xxxx}$ and $T_{xxyy}$. On the equilateral close-packed lattice:
+\begin{align}
+T_{xxxx} &= \sum_j d_{j,x}^4 = 8 \times \tfrac{a^4}{16} = \tfrac{a^4}{2} \\
+T_{xxyy} &= \sum_j d_{j,x}^2\, d_{j,y}^2 = 4 \times \tfrac{a^4}{16} = \tfrac{a^4}{4}
+\end{align}
+Perfect isotropy at $k^4$ order requires $T_{xxxx} = 3\, T_{xxyy}$ (the isotropic condition for a rank-4 tensor in three dimensions). On the equilateral close-packed lattice, $T_{xxxx}/T_{xxyy} = 2$, not~3. The fractional anisotropy is
+\begin{equation}
+\frac{\delta\omega^2}{\omega^2} = \frac{1}{144} \left(\frac{E}{E_\text{Planck}}\right)^2
+\end{equation}
+where $1/144$ is the anisotropy coefficient from the Taylor expansion.
+
+\subsection{Comparison across cubic lattices}
+
+\begin{table}[h]
+\caption{$k^4$ anisotropy across the three cubic-family Bravais lattices. BCC has exactly zero $k^4$ anisotropy.}
+\begin{ruledtabular}
+\begin{tabular}{lcccc}
+Lattice & $z$ & $T_{xxxx}/T_{xxyy}$ & $c_4$ (observable) \\
+\hline
+Simple cubic & 6 & $\infty$ & 0.083 \\
+Body-centred cubic & 8 & 3.00 (exact) & 0.000 \\
+Face-centred cubic & 12 & 2.00 & 0.010 \\
+\end{tabular}
+\end{ruledtabular}
+\label{tab:aniso}
+\end{table}
+
+The Taylor coefficient $1/144 = 0.00694$ in the dispersion formula and the observable anisotropy $c_4 = 0.010$ in Table~\ref{tab:aniso} differ because the latter includes the angular dependence of the $k^4$ tensor evaluated at the maximum-anisotropy direction, giving a slightly larger value.
+
+BCC has \emph{exactly} zero $k^4$ anisotropy: $T_{xxxx}/T_{xxyy} = 3$ precisely. FCC has the second-smallest anisotropy; SC has the largest. When the full dispersion relation is evaluated across the entire Brillouin zone, FCC has the smallest fractional spread: $\Delta\omega^2/\omega^2_\text{max} = 0.007\%$, versus BCC's 0.028\%. Higher-order terms partially cancel the $k^4$ anisotropy on FCC.
+
+%===================================================================
+\section{CPT preservation and operator dimension}
+\label{sec:cpt}
+%===================================================================
+
+The $O_h$ group includes spatial inversion (parity). Combined with time reversal (a symmetry of the lattice Laplacian), the equilateral close-packed lattice preserves CPT. In the Standard Model Extension framework~\cite{KosteleckyRussell2011}, Lorentz-violating operators of odd mass dimension ($d = 3, 5, 7, \ldots$) are CPT-odd, while those of even dimension ($d = 4, 6, 8, \ldots$) are CPT-even. The most stringently constrained operators experimentally are the CPT-odd ones at $d = 3$ and $d = 5$.
+
+Because the equilateral close-packed lattice preserves CPT, \emph{all} odd-dimension Lorentz-violating operators vanish identically. The lowest-dimension Lorentz-violating operator is $d = 6$, corresponding to the $k^4$ anisotropy and suppressed by two powers of the Planck mass:
+\begin{equation}
+\delta\mathcal{L} \sim \frac{c_4}{M_\text{Planck}^2}\, F_{\mu\nu}\, \partial^4 F^{\mu\nu}.
+\end{equation}
+
+%===================================================================
+\section{Experimental Lorentz violation bounds}
+\label{sec:bounds}
+%===================================================================
+
+\subsection{The FCC prediction}
+
+The physical Lorentz violation at energy $E$ is:
+\begin{equation}
+\frac{\delta v}{v} = \frac{1}{144}\left(\frac{E}{E_\text{Planck}}\right)^2.
+\end{equation}
+At $E = 1$~PeV ($10^6$~GeV, the highest photon energy observed): $\delta v/v = 4.7 \times 10^{-29}$.
+
+
+\subsection{Five experimental constraints}
+
+\begin{table}[h]
+\caption{Five major Lorentz violation bounds compared with FCC predictions.}
+\begin{ruledtabular}
+\begin{tabular}{lccc}
+Constraint & Bound & FCC & Margin \\
+\hline
+Fermi-LAT time delay~\cite{Vasileiou2015} & $\delta t < 10^{-3}$~s & $7\times 10^{-21}$~s & $10^{18}$ \\
+Vac.\ Cherenkov~\cite{MAGIC2008} & $\delta v < 10^{-19}$ & $\sim 10^{-29}$ & $10^{10}$ \\
+Photon decay~\cite{Stecker2009} & $E > 10$~PeV & $\sim 10^{67}$~eV & $10^{52}$ \\
+Birefringence~\cite{Laurent2011} & $\xi < 10^{-7}$ & 0 (CPT) & Exact \\
+Synchrotron~\cite{Stecker2014} & $\delta v < 10^{-24}$ & $\sim 10^{-29}$ & $10^{5}$ \\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+All five bounds are satisfied. The birefringence bound is satisfied \emph{exactly} because CPT preservation eliminates vacuum birefringence at all orders.
+
+\subsection{Onset energy}
+
+The lattice structure becomes detectable when $\delta v/v \sim 1$:
+\begin{equation}
+E_\text{onset} = \sqrt{144}\, E_\text{Planck} = 12 \times 1.22 \times 10^{19}\;\text{GeV} = 2.3\;\text{EeV}.
+\end{equation}
+The highest-energy photon ever observed ($\sim$1~PeV) and the highest-energy cosmic ray ($\sim 3 \times 10^{11}$~GeV) are both far below this threshold.
+
+%===================================================================
+\section{The BCC isotropy puzzle}
+\label{sec:bcc}
+%===================================================================
+
+BCC has zero $k^4$ anisotropy, surpassing FCC at every Taylor order. If isotropy alone selected the fundamental lattice, BCC would be preferred.
+
+However, Paper~II~\cite{Wright2026b} showed that the $O_h$ decomposition of BCC's 8 nearest-neighbour vectors gives $8 = A_{1g}(1) + T_{1u}(3) + A_{2u}(1) + T_{2g}(3)$, which cannot be partitioned as $8{+}3{+}1$ to match $\mathrm{SU}(3) \times \mathrm{SU}(2) \times \mathrm{U}(1)$; the maximum grouping is $3{+}3 = 6 < 8$. BCC is more isotropic but cannot host the Standard Model.
+
+The equilateral close-packed lattice's slightly larger $k^4$ anisotropy ($c_4 = 0.010$ vs $0.000$) is the price paid for the correct gauge structure. The anisotropy is undetectable; the gauge structure is not.
+
+
+%===================================================================
+\section{Discussion}
+\label{sec:discussion}
+%===================================================================
+
+The speed of light on the equilateral close-packed lattice is $v = 1$ in all directions, arising from the $O_h$ symmetry group. This is not unique to FCC; all cubic-family lattices share this property. What distinguishes the equilateral close-packed lattice is the combination of: (i)~exact isotropy at $k^2$ order; (ii)~CPT preservation eliminating the most constrained Lorentz-violating operators; (iii)~compatibility with the Standard Model gauge structure (unique to FCC among Bravais lattices); and (iv)~small $k^4$ anisotropy with all experimental bounds satisfied by margins of $10^5$ to $10^{52}$.
+
+The derivation requires only the 12 nearest-neighbour vectors and the $O_h$ symmetry theorem. There are no free parameters and no tuning. The isotropy is a geometric output; the numerical value $v = 1$ follows from the unit convention.
+
+%===================================================================
+\section{Conclusions}
+\label{sec:conclusions}
+%===================================================================
+
+The equilateral close-packed (face-centred cubic) lattice produces an exactly isotropic speed of light at leading order, with $k^4$ anisotropy coefficient $c_4 = 1/144$. CPT preservation from $O_h$ symmetry eliminates all odd-dimension Lorentz-violating operators. Five major experimental bounds are satisfied with margins of $10^5$ to $10^{52}$. The onset energy for detectable Lorentz violation (2.3~EeV) is three orders of magnitude above the highest-energy photon ever observed. The isotropy of the speed of light is a geometric consequence of octahedral symmetry; the numerical value $v = 1$ follows from the lattice spacing identification $a_{\text{nn}} = L_\text{Planck}$ established in Papers~I and~II.
+
+\begin{acknowledgments}
+Computational work was performed using Claude (Anthropic) as an AI collaborator. The author (A.W.) is the sole intellectual author. This work extends the framework of Papers~I and~II, publicly available at Zenodo DOI: 10.5281/zenodo.19441006 and 10.5281/zenodo.19469280. All source code is available at \url{https://github.com/andrew-wright-dev/equilateral-lattice-gauge-theory}.
+\end{acknowledgments}
+
+\begin{thebibliography}{10}
+
+\bibitem{Wright2026a} A.~Wright, ``Properties of compact U(1) gauge theory on the equilateral close-packed lattice,'' submitted to Phys.\ Rev.\ D (2026); Zenodo DOI: 10.5281/zenodo.19441006.
+
+\bibitem{Wright2026b} A.~Wright, ``Properties of compact U(1) gauge theory on the FCC lattice: mass spectrum, uniqueness, and experimental bounds,'' Zenodo DOI: 10.5281/zenodo.19469280 (2026).
+
+\bibitem{KosteleckyRussell2011} V.~A.~Kosteleck\'{y} and N.~Russell, ``Data tables for Lorentz and CPT violation,'' Rev.\ Mod.\ Phys.\ \textbf{83}, 11 (2011).
+
+\bibitem{Vasileiou2015} V.~Vasileiou \textit{et al.} (Fermi-LAT Collaboration), ``A Planck-scale limit on spacetime fuzziness and stochastic Lorentz invariance violation,'' Nature Phys.\ \textbf{11}, 344 (2015).
+
+\bibitem{MAGIC2008} MAGIC Collaboration, ``Bounds on Lorentz invariance violation from MAGIC observation of GRB~090510,'' Phys.\ Lett.\ B \textbf{668}, 253 (2008).
+
+\bibitem{Stecker2009} F.~W.~Stecker and S.~T.~Scully, ``Searching for new physics with ultrahigh energy cosmic rays,'' New J.\ Phys.\ \textbf{11}, 085003 (2009).
+
+\bibitem{Laurent2011} P.~Laurent \textit{et al.}, ``Constraints on Lorentz invariance violation using integral/IBIS observations of GRB041219A,'' Phys.\ Rev.\ D \textbf{83}, 121301 (2011).
+
+\bibitem{Stecker2014} F.~W.~Stecker, ``Limiting superluminal electron and neutrino velocities using the 2010 Crab Nebula flare and the IceCube PeV neutrino events,'' Astropart.\ Phys.\ \textbf{56}, 16 (2014).
+
+\end{thebibliography}
+
+\end{document}
+

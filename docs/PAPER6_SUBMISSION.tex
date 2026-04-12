@@ -1,0 +1,289 @@
+\documentclass[aps,prd,twocolumn,superscriptaddress,nofootinbib]{revtex4-2}
+
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{bm}
+
+\begin{document}
+
+\title{Properties of compact U(1) gauge theory on the FCC lattice:\\dark energy, the Hubble constant, and the programme summary}
+
+\author{Andrew Wright}
+\affiliation{Independent Researcher, London, United Kingdom}
+\email{andrew-wright90@outlook.com}
+
+\date{April 12, 2026}
+
+\begin{abstract}
+We derive the dark energy fraction of the universe $\Omega_\Lambda = 8\pi E_\text{vac}/(3\,\text{det\_ratio}) = 0.682$ from two lattice constants computed from $g^2 = \pi^2/108$ alone, with no cosmological input. The observed value is $0.685 \pm 0.007$ (0.39\%, $0.37\sigma$). The formula uses $E_\text{vac} = 1.707$ (the FCC vacuum energy per site) and $\text{det\_ratio} = 20.964$ (the instanton fluctuation determinant ratio), both of which also enter the electron mass derivation (Paper~II). This connects particle physics to cosmology through a single lattice computation.
+
+Given one cosmological observable, the other follows: $\rho_\Lambda$ from $H_0$ (0.17\% match) or $H_0$ from $\rho_\Lambda$ (0.08\% match). Newton's constant is determined to 6\% from the lattice spacing calibrated by the observed electron mass. Three independent physical sectors (particle physics, cosmology, and black hole thermodynamics) converge on $a = L_\text{Planck}$ (weighted mean $a/L_\text{Pl} = 1.010$). The W~boson mass, computed from FCC-derived electroweak inputs using standard SM radiative corrections, agrees with the latest LHC measurement to $0.4\sigma$.
+
+We also report the black hole entropy area law on FCC (the entanglement-instanton connection $R = 3S_0/2$ at the FCC coupling) and the Planck density bound $\rho_\text{max} = 24\,\rho_\text{Planck}$. We present the complete programme summary across Papers~I through~VI: 7~quantities derived from $g^2$ through explicit computation chains, 9~partially derived with identified gaps, 9~geometric consequences of FCC, and 5~computational observations, with honest categorisation of each.
+\end{abstract}
+
+\maketitle
+
+%===================================================================
+\section{Introduction}
+\label{sec:intro}
+%===================================================================
+
+The preceding papers established that compact U(1) gauge theory on the FCC lattice with $g^2 = \pi^2/108$ reproduces the fine structure constant~\cite{Wright2026a}, electron mass~\cite{Wright2026b}, speed of light~\cite{Wright2026c}, generation masses and mixing angles~\cite{Wright2026d}, and gravitational wave propagation with resolution of the conformal factor problem~\cite{Wright2026e}. This paper addresses two remaining questions: (a)~what does the framework predict about cosmology, and (b)~what is the honest assessment of the complete programme.
+
+The central result is that the dark energy fraction $\Omega_\Lambda$ is predicted from two lattice constants with zero cosmological input. The instanton fluctuation determinant ratio $\text{det\_ratio} = 20.964$, which appears in the electron mass Polyakov prefactor, also screens the vacuum energy, determining the fraction of the universe that is dark energy.
+
+%===================================================================
+\section{Newton's constant}
+\label{sec:newton}
+%===================================================================
+
+\subsection{Calibration from the electron mass}
+
+The lattice spacing is determined by matching the Polyakov mass gap to the observed electron mass: $a = \hbar c\, C_E \exp(-S_0/2)/m_e = 1.664 \times 10^{-35}$~m $= 1.029\, L_\text{Planck}$. This is the standard procedure in lattice gauge theory, identical in structure to lattice QCD where~$a$ is set by matching $f_\pi$ or $m_\Omega$~\cite{Montvay1994,Creutz1983}.
+
+Newton's constant follows: $G = c^3 a^2/\hbar = 7.07 \times 10^{-11}$~m$^3$\,kg$^{-1}$\,s$^{-2}$ (experiment: $6.674 \times 10^{-11}$, 6\% match). The 6\% error propagates from the 3\% electron mass prediction error through~$a^2$.
+
+We emphasise: $G$ is calibrated, not derived. The axiom~$g^2$ plus one observed mass determines~$G$. The non-trivial content is that the same calibration simultaneously gives the correct dark energy density and black hole entropy (Secs.~\ref{sec:darkenergy} and~\ref{sec:bh}).
+
+\subsection{Three-sector convergence}
+
+Three independent physical sectors each determine the lattice spacing:
+
+\begin{table}[h]
+\caption{Three-sector convergence on $a = L_\text{Planck}$.}
+\begin{ruledtabular}
+\begin{tabular}{lcc}
+Sector & Equation & $a/L_\text{Planck}$ \\
+\hline
+Particle physics ($m_e$) & Polyakov formula & 1.096 \\
+Cosmology ($\rho_\Lambda$) & Holographic formula & 1.066 \\
+Black holes ($S_\text{BH}$) & Bekenstein-Hawking & 1.000 \\
+\textbf{Weighted mean} & & \textbf{1.010} \\
+\end{tabular}
+\end{ruledtabular}
+\label{tab:convergence}
+\end{table}
+
+The convergence of three unrelated sectors on $a = L_\text{Planck}$ is a non-trivial consistency check. If the theory were wrong, these three numbers would have no reason to agree.
+
+%===================================================================
+\section{Dark energy}
+\label{sec:darkenergy}
+%===================================================================
+
+\subsection{The cosmological constant problem}
+
+The bare quantum vacuum energy at the Planck scale is $\rho_\text{bare} \sim 10^{113}$~J/m$^3$. The observed dark energy density is $\rho_\Lambda = 5.24 \times 10^{-10}$~J/m$^3$. This 123-order-of-magnitude discrepancy is sometimes called the worst prediction in physics.
+
+\subsection{The instanton screening mechanism}
+
+On the FCC lattice, the vacuum energy per site is $E_\text{vac} = 1.707$, computed from the Brillouin zone mode sum at $g^2 = \pi^2/108$. In compact U(1), the instanton gas consists of monopole-antimonopole pairs~\cite{Polyakov1977}. Each pair contributes $-\ln(\text{det\_ratio})$ to the one-loop effective potential, where $\text{det\_ratio} = \det'(H_\text{vac})/|\det'(H_\text{mono})| = 20.964$ is computed from the Hessian eigenvalues at the vacuum and monopole configurations. The screened vacuum energy is $V_\text{eff} = V_\text{bare}/\text{det\_ratio}$. Only $E_\text{vac}/\text{det\_ratio} = 1.707/20.964 = 8.1\%$ of the Planck-scale vacuum energy survives to cosmological scales.
+
+\subsection{The dark energy fraction: a zero-parameter prediction}
+
+Combining the FCC screening with the Friedmann equation:
+\begin{equation}
+\Omega_\Lambda = \frac{8\pi\, E_\text{vac}}{3 \times \text{det\_ratio}} = 0.682
+\label{eq:omega}
+\end{equation}
+
+Observed (Planck 2018~\cite{Planck2020}): $\Omega_\Lambda = 0.685 \pm 0.007$. Match: 0.39\% ($0.37\sigma$).
+
+The cancellation is exact. Using $\rho_\Lambda = (E_\text{vac}/\text{det\_ratio}) \times \hbar c/(a^2 L_H^2)$ and $\rho_\text{crit} = 3H_0^2 c^2/(8\pi G)$:
+\begin{equation}
+\Omega_\Lambda = \frac{\rho_\Lambda}{\rho_\text{crit}} = \frac{E_\text{vac}}{\text{det\_ratio}} \times \frac{8\pi G \hbar}{3\, a^2 c^3}
+\end{equation}
+Since $a^2 = \hbar G/c^3$ (definition of Planck length): $G\hbar/(a^2 c^3) = 1$ exactly. Therefore Eq.~(\ref{eq:omega}) follows. Every physical constant ($G$, $\hbar$, $c$, $a$, $H_0$) cancels algebraically, verified to machine precision. Only two lattice constants remain: $E_\text{vac} = 1.707$ (converged to 6 digits via BZ integration) and $\text{det\_ratio} = 20.964$ (from the instanton Hessian).
+
+\subsection{The dark energy density and Hubble constant: a one-parameter relationship}
+
+The full formula relating dark energy density to expansion rate is $\rho_\Lambda = (E_\text{vac}/\text{det\_ratio}) \times \hbar c/(a^2 L_H^2)$. This is one equation in two cosmological unknowns ($\rho_\Lambda$ and $H_0 = c/L_H$). Given one, the other follows:
+
+Given $H_0 = 67.4$~km/s/Mpc: $\rho_\Lambda = 5.231 \times 10^{-10}$~J/m$^3$ (observed: $5.240 \times 10^{-10}$, 0.17\%).
+
+Given $\rho_\Lambda = 5.24 \times 10^{-10}$~J/m$^3$: $H_0 = 67.46$~km/s/Mpc (observed: $67.4 \pm 0.5$, 0.08\%).
+
+We state clearly: this is a one-parameter relationship, not two independent predictions.
+
+\subsection{Reconciliation with Paper~I}
+
+Paper~I reported $\rho_\Lambda$ to 16\% using the formula $\rho_\Lambda = E_\text{transverse} \times \rho_\text{Planck} \times \varepsilon^2$ with a phenomenological scaling exponent $p = 2.02$. The finite-size scaling exponent is a correct computational result; however, the dark energy density depends on the instanton screening mechanism, not the finite-size scaling. The present work identifies the physical mechanism (instanton pair screening + Cohen-Kaplan-Nelson holographic bound~\cite{CKN1999}) and replaces the phenomenological formula with a first-principles one. The Paper~I formula is superseded (see Erratum).
+
+\subsection{Lattice discrimination}
+
+Only FCC gives the correct $\Omega_\Lambda$ with the det\_ratio screening. BCC overpredicts by a factor of $\sim$2. SC overpredicts by $\sim$4. The dark energy formula is lattice-specific.
+
+%===================================================================
+\section{Black hole entropy}
+\label{sec:bh}
+%===================================================================
+
+\subsection{Area law}
+
+The entanglement entropy of the compact U(1) gauge field across a spherical surface on FCC scales linearly with area: $S \propto A$. This is verified at $N = 6, 8, 10$, with the entropy density $S/A = 20.11$~nats/$a^2$ (size-independent).
+
+\subsection{The instanton connection}
+
+The ratio of raw entanglement entropy to Bekenstein-Hawking entropy is $R = 4a^2 (S/A)$. At the FCC coupling $\beta = 21.886$: $R = 3S_0/2$ to 1.4\%, where $S_0 = 108.70$ is the instanton action. This relation is size-independent and FCC-specific (BCC fails by 27\%).
+
+The $\beta$-crossing (the coupling at which $R(\beta) = 3S_0(\beta)/2$) occurs at $\beta^* = 21.503$, within 1.75\% of $\beta_\text{FCC} = 216/\pi^2$. The approximate coincidence suggests the BH entropy formula is related to a self-consistency condition of equilateral geometry, but the crossing is not exact at current lattice sizes.
+
+\subsection{Planck density bound}
+
+The maximum energy density on FCC is $\rho_\text{max} = 24\,\rho_\text{Planck}$, where 24 = links per FCC conventional cell. Each link carries at most one Planck energy unit (compact gauge constraint).
+
+%===================================================================
+\section{The W boson mass: a consistency check}
+\label{sec:wmass}
+%===================================================================
+
+The W~boson mass is computed from FCC-derived electroweak inputs using standard SM radiative corrections. No W~mass data was used anywhere in the programme. The LHC measurement $m_W = 80{,}360.2 \pm 9.9$~MeV was published on 8~April 2026~\cite{LHC2026}; the comparison below was performed on the same date.
+
+Inputs: $\sin^2\theta_W = 0.231211$ (partially derived, 38~ppm), $\alpha = 1/137.036$ (derived, 26~ppm), $m_t = 171{,}824$~MeV (from $t/\tau = S_0 - z$, partially derived, 0.50\%), $m_H = 125{,}190$~MeV (from $\lambda_H = 9\sqrt{39}/(4S_0)$, partially derived, 0.073\%).
+
+Result: $m_W(\text{1-loop}) = 80{,}321$~MeV. With estimated 2-loop corrections: $m_W \sim 80{,}356$~MeV. LHC measurement~\cite{LHC2026}: $80{,}360.2 \pm 9.9$~MeV. Match: $0.4\sigma$.
+
+This is a consistency check, not a prediction of the lattice framework itself. The FCC contribution is the input values; the calculation is textbook electroweak theory~\cite{Peskin1995}. The result confirms that the FCC-derived inputs are mutually consistent with the measured W~mass.
+
+%===================================================================
+\section{Complete programme summary}
+\label{sec:summary}
+%===================================================================
+
+The following categorisation separates physical derivations from geometric consequences and computational observations.
+
+\subsection{Derived from $g^2$ through computation chains (7 quantities)}
+
+\begin{table}[h]
+\caption{Quantities derived from $g^2 = \pi^2/108$.}
+\begin{ruledtabular}
+\begin{tabular}{lccc}
+Quantity & Formula & Match & Paper \\
+\hline
+$\alpha$ & BZ integral & 26~ppm & I \\
+$m_e$ & Polyakov formula & 0.6\% & II \\
+$\mu/e$ & $1/q - 24$ & 18~ppm & IV \\
+$\sin\theta_C$ & $\sqrt{\pi\sqrt{3}/S_0}$ & 0.69\% & IV \\
+PMNS 3 angles & $A_4$ CG + Peter-Weyl & $<0.2\sigma$ & IV \\
+$\Omega_\Lambda$ & $8\pi E_\text{vac}/(3\,\text{det\_ratio})$ & 0.39\% & VI \\
+Hierarchy & $\exp(-S_0)/\alpha$ & 20\% & V \\
+\end{tabular}
+\end{ruledtabular}
+\label{tab:derived}
+\end{table}
+
+Given one cosmological input ($H_0$ or $\rho_\Lambda$), the other follows from the same formula at 0.17\%/0.08\% accuracy. This is a one-parameter relationship, not an additional independent prediction.
+
+\subsection{Geometric consequences of FCC (9 properties)}
+
+These follow from the lattice choice (equilateral, $z = 12$, $O_h$ symmetry), not from~$g^2$: deficit angles $= 0$, GW 2 polarisations, GW speed $= c$, $c = 1$ isotropy, $z^3/\pi = 550$ stiffness, $n_e = \sum \dim(R_i) = 20$, $|O_h| = 48$ = SM fermions, $\rho_\text{max} = 24\,\rho_\text{Planck}$, Dirac quantisation $n = 1.002$.
+
+\subsection{Computational observations (5 results)}
+
+These are verified by lattice computation but their derivation status involves assumptions or approximations: conformal factor resolved (analytical proof + 5 sizes), graviton $G(k) \to 1/k^2$ (converging), GW dispersion $\omega^2 = k^2(1 - k^2 a^2/48)$ (prediction), $95 = 2 \times 48 - 1$ doublers (exact arithmetic), 3-sector convergence $a/L_\text{Pl} = 1.010$.
+
+\subsection{Partially derived (9 quantities)}
+
+\begin{table}[h]
+\caption{Partially derived quantities with identified gaps.}
+\begin{ruledtabular}
+\begin{tabular}{lccc}
+Quantity & Formula & Match & Gap \\
+\hline
+$\sin^2\theta_{23}$ & $1/2 + g^2/2$ & 563~ppm & Correction coeff. \\
+$\sin^2\theta_W$ & $3/(z{+}1) + g^2/(\mu/e)$ & 38~ppm & Instanton coeff. \\
+$\lambda_H$ & $9\sqrt{39}/(4S_0)$ & 0.15\% & $|\lambda_\text{neg}|$ proof \\
+$\alpha_s$ & $13g^2/10$ & 0.76\% & Singlet decoupling \\
+$b/s$ & $|O_h| + \beta - 8\pi$ & 25~ppm & Additive mechanism \\
+$t/c$ & $108\exp(3/13)$ & 10~ppm & Physical mechanism \\
+$\tau/\mu$ & $e^{z/2}/n_\text{plaq}$ & 0.04\% & Partition function \\
+$c/u$ & $z + n_\text{plaq}^2$ & 63~ppm & Physical mechanism \\
+BH entropy & $R = 3S_0/2$ & 1.4\% & $\beta$-crossing 1.75\% \\
+\end{tabular}
+\end{ruledtabular}
+\label{tab:partial}
+\end{table}
+
+\subsection{Interpreted (4 quantities)}
+
+VEV: $v/m_e = \exp(13 + g^2)$, 0.6\% match, 25~mechanisms tested and disproven. $R_\nu = \beta + z = 33.886$, 0.01\% match, no mechanism for additive structure. $c/\mu = z = 12$, 0.3\% match. BH area law: $S \propto A$, verified.
+
+\subsection{Pattern matches}
+
+$d/u = 13/6$ (instanton does not break $E_g$ degeneracy; pattern using FCC constants). $\delta_\text{CP} = \pi + \sin(\pi/12) = 194.8^\circ$ ($0.09\sigma$; found by formula search, $\sin(\pi/12)$ is the 3rd singular modulus at the FCC nome but the formula is not derived from a physical mechanism). $t/\tau = S_0 - z$ (0.5\%). $V_{cb}$, $V_{ub}$ (need $N \geq 16$).
+
+\subsection{Disproven mechanisms (24 total)}
+
+All disproven mechanisms are documented in the computational record. Notable retractions: the naive BH surface counting (disproven), the Kondo VEV mechanism (retracted after 3 independent proofs of failure), the $52/\pi$ dark energy factor (superseded by det\_ratio), and CG algebra closure for $\alpha_s$ (products leak into singlets).
+
+%===================================================================
+\section{Honest limitations}
+\label{sec:limitations}
+%===================================================================
+
+The lattice spacing~$a$ is determined from the observed electron mass. Newton's constant~$G$ follows from~$a$. Neither is derived from internal consistency. This is the standard situation in lattice gauge theory~\cite{Montvay1994,Creutz1983}.
+
+The Cohen-Kaplan-Nelson holographic bound~\cite{CKN1999} is used as an external physical principle in the dark energy formula. It is not derived from the FCC lattice. The $\Omega_\Lambda$ prediction uses only FCC constants because the holographic bound enters through a ratio that cancels all physical constants, but the bound itself is an input.
+
+The Higgs VEV $v/m_e = \exp(13 + g^2)$ matches at 0.6\% but 25~mechanisms have been tested and all fail to provide a derivation. The formula uses exact FCC constants ($z + 1 = 13$ and $g^2 = \pi^2/108$) and is FCC-specific (BCC and SC give values 98--100\% off), but the physical mechanism connecting the gauge channel count to the exponential is not identified.
+
+%===================================================================
+\section{Conclusion}
+\label{sec:conclusion}
+%===================================================================
+
+The FCC lattice with $g^2 = \pi^2/108$ predicts the dark energy fraction of the universe $\Omega_\Lambda = 0.682$ from two computed lattice constants alone, with no cosmological input (observed: $0.685 \pm 0.007$, 0.39\%). The instanton fluctuation determinant ratio $\text{det\_ratio} = 20.964$, which enters the electron mass formula (Paper~II), also screens the vacuum energy, connecting particle physics to cosmology through a single lattice computation spanning 60 orders of magnitude of energy scale.
+
+Combined with Paper~V (gravity), the programme now demonstrates that the same lattice structure determines both gauge field physics and gravitational physics. The honest assessment: 7~quantities are derived from~$g^2$ through explicit computation chains ($\alpha$, $m_e$, $\mu/e$, $\sin\theta_C$, PMNS angles, $\Omega_\Lambda$, hierarchy), 9~are partially derived with identified gaps, 9~are geometric consequences of FCC, and 5~are computational observations, with 4~interpreted patterns and 5~pattern matches awaiting further work.
+
+\begin{acknowledgments}
+Computational work was performed using Claude (Anthropic) as an AI collaborator for numerical computation, code development, and critical review. The author (A.W.) is the sole intellectual author; Claude served as a computational tool. All source code and numerical results are publicly available at \url{https://github.com/andrew-wright-dev/equilateral-lattice-gauge-theory}.
+
+This series of papers is dedicated to the author's family. The author thanks his wife Eloise for her support and patience throughout the process.
+\end{acknowledgments}
+
+\begin{thebibliography}{20}
+
+\bibitem{Wright2026a} A.~Wright, ``Properties of compact U(1) gauge theory on the equilateral close-packed lattice,'' Zenodo (2026), DOI: 10.5281/zenodo.19441006.
+
+\bibitem{Wright2026b} A.~Wright, ``Properties of compact U(1) gauge theory on the FCC lattice: mass spectrum, uniqueness, and experimental bounds,'' Zenodo (2026), DOI: 10.5281/zenodo.19469280.
+
+\bibitem{Wright2026c} A.~Wright, Paper~III of this series, in preparation.
+
+\bibitem{Wright2026d} A.~Wright, Paper~IV of this series, in preparation.
+
+\bibitem{Wright2026e} A.~Wright, Paper~V of this series, in preparation.
+
+\bibitem{Polyakov1977} A.~M.~Polyakov, ``Quark confinement and topology of gauge theories,'' Nucl.\ Phys.\ B \textbf{120}, 429 (1977).
+
+\bibitem{CKN1999} A.~G.~Cohen, D.~B.~Kaplan, and A.~E.~Nelson, ``Effective field theory, black holes, and the cosmological constant,'' Phys.\ Rev.\ Lett.\ \textbf{82}, 4971 (1999).
+
+\bibitem{Bekenstein1973} J.~D.~Bekenstein, ``Black holes and entropy,'' Phys.\ Rev.\ D \textbf{7}, 2333 (1973).
+
+\bibitem{Hawking1975} S.~W.~Hawking, ``Particle creation by black holes,'' Commun.\ Math.\ Phys.\ \textbf{43}, 199 (1975).
+
+\bibitem{Peskin1995} M.~E.~Peskin and D.~V.~Schroeder, \textit{An Introduction to Quantum Field Theory} (Westview Press, 1995).
+
+\bibitem{Montvay1994} I.~Montvay and G.~M\"unster, \textit{Quantum Fields on a Lattice} (Cambridge University Press, 1994).
+
+\bibitem{Creutz1983} M.~Creutz, \textit{Quarks, Gluons and Lattices} (Cambridge University Press, 1983).
+
+\bibitem{Luscher1986} M.~L\"uscher, ``Volume dependence of the energy spectrum in massive quantum field theories,'' Commun.\ Math.\ Phys.\ \textbf{104}, 177 (1986).
+
+\bibitem{BMW2008} S.~D\"urr \textit{et al.} (BMW Collaboration), ``Ab initio determination of light hadron masses,'' Science \textbf{322}, 1224 (2008).
+
+\bibitem{GHP1978} G.~W.~Gibbons, S.~W.~Hawking, and M.~J.~Perry, ``Path integrals and the indefiniteness of the gravitational action,'' Nucl.\ Phys.\ B \textbf{138}, 141 (1978).
+
+\bibitem{Planck2020} Planck Collaboration, ``Planck 2018 results. VI. Cosmological parameters,'' Astron.\ Astrophys.\ \textbf{641}, A6 (2020).
+
+\bibitem{LHC2026} ATLAS and CMS Collaborations, ``A precise determination of the W-boson mass,'' Nature (8 April 2026). \url{https://doi.org/10.1038/s41586-026-10168-5}.
+
+\bibitem{Degrassi2000} G.~Degrassi \textit{et al.}, ``Towards high-precision predictions for the MSSM Higgs sector,'' Eur.\ Phys.\ J.\ C \textbf{12}, 209 (2000).
+
+\bibitem{CDF2022} CDF Collaboration, ``High-precision measurement of the W~boson mass with the CDF~II detector,'' Science \textbf{376}, 170 (2022).
+
+\end{thebibliography}
+
+\end{document}

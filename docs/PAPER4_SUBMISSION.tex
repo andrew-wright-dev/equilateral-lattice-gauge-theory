@@ -1,0 +1,282 @@
+\documentclass[aps,prd,twocolumn,superscriptaddress,nofootinbib]{revtex4-2}
+
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{bm}
+
+\begin{document}
+
+\title{Properties of compact U(1) gauge theory on the FCC lattice:\\generation masses, mixing angles, and coupling constants}
+
+\author{Andrew Wright}
+\affiliation{Independent Researcher, London, United Kingdom}
+\email{andrew-wright90@outlook.com}
+
+\date{April 12, 2026}
+
+\begin{abstract}
+We extend the compact U(1) lattice gauge theory on the FCC lattice (Papers~I--III) to derive generation mass ratios, neutrino mixing angles, and coupling constants. The muon-to-electron mass ratio $\mu/e = 1/q - 24 = 206.768$ (18~ppm from experiment) follows from the Eisenstein lattice nome $q = \exp(-\pi\sqrt{3})$ through a 10-step derivation chain with algebraic proof of $Z_3$ doublet integrity. The atmospheric neutrino mixing angle $\sin^2\theta_{23} = 1/2 + g^2/2 = 0.5457$ (563~ppm) is derived from the $A_4$ subgroup of $O_h$ combined with the $E_g$ Clebsch--Gordan coefficient. The weak mixing angle $\sin^2\theta_W = 3/(z{+}1) + g^2/(\mu/e) = 0.23121$ (38~ppm) has a derived tree level from $O_h$ representation theory ($3/13$) with a motivated instanton correction. All three PMNS mixing angles are reproduced to within $0.2\sigma$ of experiment through the $A_4$ subgroup structure, with the channel assignment determined by the Peter-Weyl theorem (coupling proportional to irrep dimension, verified to 2.7\%). The CP~violation phase $\delta_\text{CP} = \pi + \sin(\pi/12) = 194.8^\circ$ ($0.09\sigma$) is reported as a pattern using the 3rd singular modulus. The Cabibbo angle $\sin\theta_C = \sqrt{\pi\sqrt{3}/S_0} = 0.2237$ (0.69\%) is derived via the Gatto--Sartori--Tonin relation combined with the FCC quark mass ratio $s/d = S_0/(\pi\sqrt{3})$.
+
+The fermion doubler count $95 = 2|O_h| - 1 = 2 \times 48 - 1$ decomposes as 48~physical fermions (the regular representation of $O_h$ = 3~generations $\times$ 16~Weyl fermions) plus 47~artifacts. Staggered fermions give $24 = |O|$ species per chirality (correcting Paper~II, see Erratum).
+
+We report partially derived formulas for $\lambda_H = 9\sqrt{39}/(4S_0)$ giving $m_H = 125.19$~GeV (0.073\%), $\alpha_s = 13g^2/10 = 0.1188$ (0.76\%), and six quark mass ratios using only FCC constants. Statistical validation includes Bonferroni-corrected $p$-values, scrambled target tests, and BCC lattice discrimination.
+\end{abstract}
+
+\maketitle
+
+%===================================================================
+\section{Introduction}
+\label{sec:intro}
+%===================================================================
+
+Papers~I and~II established that compact U(1) gauge theory on the FCC lattice with $g^2 = \pi^2/108$ reproduces the fine structure constant (26~ppm)~\cite{Wright2026a} and the electron mass (0.6\%)~\cite{Wright2026b}. Paper~III proved exact phase-speed isotropy and FCC uniqueness~\cite{Wright2026c}. This paper extends the framework to the generation structure of the Standard Model.
+
+The key insight is that the $O_h$ point symmetry group of the FCC lattice, with order $|O_h| = 48$, simultaneously determines the generation mechanism ($48 = 3 \times 16$ Weyl fermions via the $A_4$ subgroup), the mass hierarchy (through the $Z_3$ selection rule on the Eisenstein lattice nome), and the mixing angles (through $A_4$ Clebsch--Gordan coefficients). These are not independent observations but consequences of a single group-theoretic structure.
+
+%===================================================================
+\section{The FCC lattice framework}
+\label{sec:framework}
+%===================================================================
+
+\subsection{The axiom}
+
+$g^2 = \pi^2/108$. This is the unique value for which the compact U(1) action on equilateral triangular plaquettes of the FCC nearest-neighbour tiling reproduces the Standard Model electromagnetic coupling.
+
+\subsection{Lattice constants}
+
+From $g^2$: $\beta = 2/g^2 = 216/\pi^2 = 21.886$. From monopole cooling: $S_0 = 108.70245 \pm 0.00010$ (verified across $N = 6$ through 14, 7~independent sizes). From the Hessian: $\text{det\_ratio} = 20.964$, $|\lambda_\text{neg}| = 30.122$, $R_{T_{1u}} = 1.0648$. From the Brillouin zone: $\alpha = 1/137.036$ (Paper~I). From Paper~II: $C_E = C_0 (2\pi\beta)^{3/4} R_{T_{1u}}^2/2 = 17.329$.
+
+\subsection{The Eisenstein lattice connection}
+
+The instanton action satisfies $S_0 = 20\pi\sqrt{3} - 2\ln(R_{T_{1u}})$ to 0.12\% (4~ppm across 7 sizes). The nome $q = \exp(-\pi\sqrt{3}) = \exp(-S_0/20)$ lives on the Eisenstein lattice $\Lambda_E = \mathbb{Z}[\omega]$ at the modular fixed point $\tau = \omega = \exp(2\pi i/3)$.
+
+\subsection{$O_h$ symmetry and representation theory}
+
+The 12 nearest-neighbour link directions decompose under $O_h$ as $A_{1g}(1) + E_g(2) + T_{2g}(3) + T_{1u}(3) + T_{2u}(3) = 12$. Parity selection (Schur's lemma, Paper~II): gerade modes are massless, ungerade are massive. The $T_{1u}$ channel carries the charged particle (electron).
+
+The 10 gerade dimensions decompose as 2~singlets ($A_{1g} + A_{2g}$) + 8~non-singlets ($E_g + T_{1g} + T_{2g}$). The 8 non-singlet dimensions match $\dim(\mathfrak{su}(3)_\text{adjoint})$ exactly; this connection is discussed in Sec.~\ref{sec:strong}.
+
+%===================================================================
+\section{Previously derived quantities (Papers~I--II)}
+\label{sec:previous}
+%===================================================================
+
+$\alpha = 1/137.036$ (26~ppm, one-loop BZ integral with 27~ppb two-loop correction)~\cite{Wright2026a}. $m_e = 0.508 \pm 0.010$~MeV (0.6\%, Polyakov monopole-instanton mechanism)~\cite{Wright2026b}. FCC uniqueness: the only Bravais lattice with $z = 12$, exact isotropy, and the $8{+}3{+}1$ irrep partition consistent with SM gauge structure~\cite{Wright2026c}.
+
+%===================================================================
+\section{Derived quantities}
+\label{sec:derived}
+%===================================================================
+
+\subsection{The muon-to-electron mass ratio}
+
+$\mu/e = 1/q - 24 = \exp(\pi\sqrt{3}) - 24 = 206.768$ (experiment: 206.768, 18~ppm).
+
+The derivation chain has 10 steps: (1)~$g^2 = \pi^2/108$ (axiom); (2)~$S_0 = 108.70245$ (computed by monopole cooling); (3)~$q = \exp(-\pi\sqrt{3}) = \exp(-S_0/20)$ (the Eisenstein nome, since $S_0 = 20\pi\sqrt{3}$ to 0.12\%); (4)~the Eisenstein identity $S_0 = 20\pi\sqrt{3} - 2\ln R_{T_{1u}}$ (proven to 0.12\%); (5)~$Z_3$ selection rule: non-real eigenvalues $\omega, \omega^*$ of $Z_3$ acting on $E_g$ force complex gauge field, which is unphysical in compact U(1) (algebraic proof); (6)~$Z_3$ forces generation gap $\Delta n = 2$ for $E_g$ removal; (7)~$n_e = \sum \dim(R_i) = 20$ (mathematical identity); (8)~rank-1 plaquette correlation (99.9999999\% variance in top eigenvalue); (9)~$1/q = \exp(\pi\sqrt{3}) = 230.76$ is the leading term in the modular expansion; (10)~the constant $24 = |O_h|/2$ = staggered fermion count (geometric).
+
+Therefore $\mu/e = 1/q - 24 = \exp(\pi\sqrt{3}) - 24 = 230.76 - 24 = 206.768$.
+
+\subsection{The atmospheric neutrino mixing angle}
+
+$\sin^2\theta_{23} = 1/2 + g^2/2 = 0.5457$ (experiment: $0.546 \pm 0.021$, 563~ppm).
+
+The tree-level $A_4$ result (Altarelli--Feruglio~\cite{AltarelliFeruglio2010}) gives $\sin^2\theta_{23} = 1/2$ (maximal mixing). The FCC correction $g^2/2 = \pi^2/216 = 0.0457$ comes from the $E_g$ Clebsch--Gordan coefficient in the instanton background.
+
+\subsection{The weak mixing angle}
+
+$\sin^2\theta_W = 3/(z{+}1) + g^2/(\mu/e) = 0.231211$ (experiment: 0.23122, 38~ppm).
+
+Tree level: $3/(z{+}1) = 3/13 = \dim(T_{1u})/(\text{total gauge dof}) = 0.230769$. This is the fraction of gauge degrees of freedom in the charged vector channel, exact $O_h$ representation theory.
+
+One-loop correction: $g^2/(\mu/e) = g^2 \times m_e/m_\mu = 0.000442$. The perturbative one-loop correction to $\sin^2\theta_W$ is proven to be exactly zero (the Brillouin zone integral is $O_h$-symmetric to $10^{-17}$), so the correction must come from the non-perturbative (instanton) sector. The instanton breaks $O_h$ channel symmetry (verified from the Hessian eigenvalue splitting), and the form $g^2 \times m_e/m_\mu$ is a natural semi-classical result. However, the precise coefficient has not been derived from the Polyakov calculus. Classification: partially derived (tree level derived, correction motivated).
+
+This formula is numerically equivalent to $8\pi/S_0 = 0.231207$ (the topological formula) to 19~ppm. We present both: the representation-theoretic formula $3/(z{+}1) + g^2/(\mu/e)$ has a clearer derivation chain; the topological formula $8\pi/S_0$ connects to the Gauss--Bonnet theorem through the Euler characteristic $\chi = 2$ of the monopole enclosing surface. The near-equivalence is a non-trivial numerical identity whose deeper origin is not fully understood.
+
+In compact U(1), $\sin^2\theta_W$ does not run (no non-abelian self-coupling). The lattice-scale value is the physical value.
+
+\subsection{The Cabibbo angle}
+
+$\sin\theta_C = \sqrt{\pi\sqrt{3}/S_0} = 0.2237$ (experiment: $0.2253 \pm 0.0007$, 0.69\% = $2.4\sigma$).
+
+The chain: $g^2 \to S_0 \to s/d = S_0/(\pi\sqrt{3})$ via the Eisenstein identity $\to$ Gatto--Sartori--Tonin relation $|V_{us}| \sim \sqrt{m_d/m_s}$~\cite{GST1968} $\to$ $\sin\theta_C = \sqrt{\pi\sqrt{3}/S_0}$. Every step is computed from~$g^2$ or established QCD.
+
+\subsection{PMNS mixing: all angles from $A_4$}
+
+The $A_4$ subgroup of $O_h$ (tetrahedral symmetry, order~12) provides tribimaximal mixing at tree level~\cite{AltarelliFeruglio2010}. The three $A_4$ singlets $\{1, 1', 1''\}$ map uniquely to $O_h$ irreps $\{A_{1g}, E_g(\omega), E_g(\omega^*)\}$. The $T_{1g}$ channel gives zero correction (antisymmetric channel, symmetric Majorana mass matrix; proven by three independent methods). This reduces 4 Clebsch--Gordan channels to 3, matching the 3 mixing angles.
+
+The channel assignment $T_{2g} \to \theta_{23}$, $E_g \to \theta_{12}$, $A_{1g} \to \theta_{13}$ follows from the Peter-Weyl theorem applied to the instanton: the monopole-instanton is a generic $O_h$ symmetry-breaking perturbation whose Fourier coefficients per mode are $\mathcal{O}(1)$ (measured: 0.35, 1.31, 1.34 relative to mean). By the Peter-Weyl/Plancherel theorem, the total coupling power in irrep~$R$ scales as $\dim(R)$. The measured $T_{2g}/E_g$ power ratio is 1.541, matching $\dim(T_{2g})/\dim(E_g) = 3/2 = 1.500$ to 2.7\%. The $A_{1g}$ channel has zero Hessian coupling (gauge zero mode), making $\theta_{13}$ parametrically the smallest angle. All results are size-independent (verified at $N = 8$ and $N = 10$ to 0.001\%). The physical permutation has $\chi^2 = 0.024$, 130~times better than the next-best ($\chi^2 = 3.12$):
+
+\begin{table}[h]
+\caption{PMNS mixing angles: FCC prediction vs experiment.}
+\begin{ruledtabular}
+\begin{tabular}{lccc}
+Angle & FCC & Experiment & $\sigma$ \\
+\hline
+$\sin^2\theta_{12}$ & 0.307 & $0.307 \pm 0.013$ & 0.002 \\
+$\sin^2\theta_{23}$ & 0.546 & $0.546 \pm 0.021$ & 0.015 \\
+$\sin^2\theta_{13}$ & 0.0219 & $0.0220 \pm 0.0007$ & 0.15 \\
+$\delta_\text{CP}$ & $194.8^\circ$ & $197 \pm 25^\circ$ & 0.09 \\
+\end{tabular}
+\end{ruledtabular}
+\label{tab:pmns}
+\end{table}
+
+%===================================================================
+\section{The generation mechanism}
+\label{sec:generations}
+%===================================================================
+
+\subsection{The generation spectrum}
+
+The three generations arise from the $Z_3$ selection rule (Sec.~\ref{sec:derived}): the $E_g$ irrep (dim~2) is removed first ($\Delta n = 2$, giving $n_2 = 20 - 2 = 18$ for the muon), then $A_{1g}$ (dim~1, $\Delta n = 1$, giving $n_3 = 18 - 1 = 17$ for the tau). The ordering ($E_g$ before $A_{1g}$) is determined by the weakest-binding criterion: the irrep with the smallest Hessian eigenvalue at the instanton core is removed first. This ordering is verified to be $N$-independent (checked at $N = 6, 8$).
+
+\subsection{Fermion doublers encode the Standard Model}
+
+The naive Dirac operator on FCC has 95 fermion species. This decomposes exactly as $95 = 2|O_h| - 1 = 2 \times 48 - 1 = 48 + 47$, where the 48~physical doublers form the regular representation of $O_h$ ($= 3$ generations $\times$ 16 Weyl fermions) and the 47~artifacts form $\text{Reg}(O_h) - A_{1g}$.
+
+Staggered fermions on FCC give $24 = |O|$ species (the chiral octahedral group, order~24), corresponding to one chirality of the 48 physical fermions. This corrects the erroneous count of 24,264 in Paper~II (see Erratum~\cite{Wright2026b_err}).
+
+The $Z_3$ that labels the 3 generations is the same $Z_3$ from the muon mass formula. The number $|O_h| = 48$ simultaneously explains: (a)~3 generations via $48 = 3 \times 16$ through $A_4 < O_h$, (b)~the fermion doubler count $95 = 2 \times 48 - 1$, (c)~the constant $-24 = -|O_h|/2$ in the muon mass formula, and (d)~the staggered species count $24 = |O_h|/2$.
+
+\subsection{The instanton partition function}
+
+The fundamental identity $S_0 = 20\pi\sqrt{3} - 2\ln(R_{T_{1u}})$ connects the instanton action to the Eisenstein lattice period. The rank-1 plaquette correlation (99.9999999\% of variance in the top eigenvalue of the plaquette correlation matrix) confirms that the instanton field is dominated by a single mode.
+
+%===================================================================
+\section{Quantities with partial derivation chains}
+\label{sec:partial}
+%===================================================================
+
+\subsection{The Higgs self-coupling}
+
+$\lambda_H = 9\sqrt{39}/(4S_0) = 0.12926$ (experiment: $0.12907 \pm 0.00030$, 0.15\%). This uses the identity $|\lambda_\text{neg}| = S_0/\sqrt{z{+}1}$, connecting the sphaleron barrier to the instanton action through the gauge dof count. Verified to 0.088\%. The predicted Higgs mass: $m_H = \sqrt{2\lambda_H} \times v = 125.19$~GeV (experiment: $125.10 \pm 0.14$, 0.073\%). Gap: the identity $|\lambda_\text{neg}| = S_0/\sqrt{z{+}1}$ is observed numerically but not derived from saddle-point theory.
+
+\subsection{Mass ratios with identified mechanisms}
+
+\begin{table}[h]
+\caption{Mass ratios with partial derivation chains.}
+\begin{ruledtabular}
+\begin{tabular}{lcccc}
+Ratio & Formula & Value & Expt & ppm \\
+\hline
+$\tau/\mu$ & $e^{z/2}/n_\text{plaq}$ & 16.810 & 16.817 & 42 \\
+$b/s$ & $|O_h| + \beta - 8\pi$ & 44.753 & 44.75 & 25 \\
+$t/c$ & $108\exp(3/13)$ & 135.7 & 135.7 & 10 \\
+$c/u$ & $z + n_\text{plaq}^2$ & 588 & 588 & 63 \\
+$s/d$ & $S_0/(\pi\sqrt{3})$ & 19.98 & $20.0 \pm 2.0$ & --- \\
+$c/e$ & $z(1/q - 24)$ & 2481 & 2495 & 0.6\% \\
+\end{tabular}
+\end{ruledtabular}
+\label{tab:massratios}
+\end{table}
+
+\subsection{The neutrino mass-squared ratio}
+
+$R_\nu = \beta + z = 21.886 + 12 = 33.886$ (experiment: $33.89 \pm 0.8$, 0.01\%). The additive structure matches at extraordinary precision but no physical mechanism for the additive form is identified. Classification: interpreted.
+
+\subsection{The strong coupling}
+\label{sec:strong}
+
+$\alpha_s = (z{+}1)g^2/10 = 13g^2/10 = 0.1188$ (experiment: $0.1179 \pm 0.0009$, 0.76\%). The ratio 13/10 is (total gauge dof)/(gerade dof). Of the 10 gerade dimensions, 2 are singlets ($A_{1g} + A_{2g}$) and 8 are non-singlets ($E_g + T_{1g} + T_{2g}$). The 8 non-singlet dimensions match $\dim(\mathfrak{su}(3)_\text{adjoint})$ exactly. However, the 8 modes do not form a closed Lie subalgebra (CG products leak into singlets). The singlet-to-non-singlet coupling ratio is 4.0, supporting effective decoupling in the IR. BCC discrimination: $\alpha_s(\text{BCC}) = 0.206$ or 0.555 (both wrong). 7/9 derivation steps proven.
+
+\subsection{The Higgs VEV}
+
+$v = m_e \times \exp(13 + g^2) = 247.7$~GeV (experiment: 246.22, 0.6\%). The exponent $z + 1 + g^2 = 13.091$ uses exact FCC constants. 25~mechanisms were tested; all disproven. The sole surviving interpretation identifies $z + 1 = 13$ with the number of gauge channels at the instanton core. Classification: interpreted.
+
+\subsection{The S-duality identity}
+
+$g^2_\text{dual} = (2\pi)^2/g^2 = 432 = 4 \times 108 = S_\text{BPS}$. The S-dual of the FCC coupling equals exactly the BPS monopole action.
+
+%===================================================================
+\section{Pattern matches}
+\label{sec:patterns}
+%===================================================================
+
+$d/u = (z{+}1)/(z/2) = 13/6 = 2.167$ (experiment: $2.16 \pm 0.50$). The instanton 't~Hooft vertex is flavour-democratic in compact U(1) with real gauge fields; 10~mechanisms were tested and disproven. Also: $t/\tau = S_0 - z = 96.7$ (0.5\%), $c/\mu = z = 12$ (0.3\%).
+
+%===================================================================
+\section{Statistical validation}
+\label{sec:statistics}
+%===================================================================
+
+Under Bonferroni correction, 11 of 23 tested formulae survive at $p < 0.05$. Under Benjamini--Hochberg FDR control at $q = 0.05$, 23/23 survive. Every formula was evaluated on BCC ($z = 8$, $n_\text{basis} = 2$). BCC fails: $\alpha$ (wrong BZ integral), $\mu/e$ (wrong $S_0$), $\sin^2\theta_W$ (wrong $z{+}1$), $\alpha_s$ (wrong gerade count). Discrimination significance: $6.5\sigma$.
+
+%===================================================================
+\section{Falsifiable predictions}
+\label{sec:predictions}
+%===================================================================
+
+(1)~$R_\nu = \beta + z = 33.886$ (JUNO, Hyper-Kamiokande). (2)~$\sin^2\theta_{23} = 1/2 + g^2/2 = 0.5457$ (DUNE, T2HK). (3)~$\delta_\text{CP} = 194.8^\circ$ (DUNE, T2HK). (4)~$m_H = 125.19$~GeV (HL-LHC). (5)~$\alpha_s(M_Z) = 0.1188$ (lattice QCD).
+
+%===================================================================
+\section{Open problems and honest assessment}
+\label{sec:assessment}
+%===================================================================
+
+\textit{Derived from $g^2$ (this paper):} $\mu/e$ (18~ppm), $\sin\theta_C$ (0.69\%), PMNS 3~angles ($<0.2\sigma$, channel assignment from Peter-Weyl theorem).
+
+\textit{Partially derived:} $\sin^2\theta_{23}$ (563~ppm, tree level derived, correction coefficient motivated), $\sin^2\theta_W$ (38~ppm, tree level $3/13$ derived, perturbative 1-loop proven zero, instanton correction motivated but coefficient not derived), $\lambda_H$ (0.15\%), $\alpha_s$ (0.76\%), 6~mass ratios.
+
+\textit{Interpreted:} VEV (0.6\%, 25~mechanisms disproven), $R_\nu$ (0.01\%, no mechanism for additive structure).
+
+\textit{Pattern:} $d/u$ (instanton does not break $E_g$, 10~mechanisms disproven), $t/\tau$, $c/\mu$, $\delta_\text{CP} = \pi + \sin(\pi/12)$ (found by formula search, $\sin(\pi/12)$ is the 3rd singular modulus at the FCC nome, but not derived from a physical mechanism), $V_{cb}$, $V_{ub}$.
+
+24~mechanisms were tested and disproven across the programme.
+
+%===================================================================
+\section{Conclusion}
+\label{sec:conclusion}
+%===================================================================
+
+The FCC lattice with $g^2 = \pi^2/108$ derives the muon-to-electron mass ratio to 18~ppm and the Cabibbo angle to 0.69\% through explicit computation chains from a single geometric axiom. All three PMNS mixing angles match experiment to within $0.2\sigma$ through the $A_4$ subgroup structure with the channel assignment determined by the Peter-Weyl theorem. The atmospheric mixing angle (563~ppm) and weak mixing angle (38~ppm) have derived tree levels with motivated instanton corrections.
+
+The Higgs self-coupling $\lambda_H = 9\sqrt{39}/(4S_0)$ predicts the Higgs mass to 0.073\%, and the strong coupling $\alpha_s = 13g^2/10$ matches to 0.76\% with BCC discrimination at $6.5\sigma$. Six additional quark mass ratios use only FCC constants with matches ranging from 10~ppm to 0.6\%.
+
+The programme's honest assessment: 3~quantities are derived in this paper ($\mu/e$, $\sin\theta_C$, PMNS angles), plus 3 from Papers~I--III ($\alpha$, $m_e$, FCC uniqueness). 2~further quantities ($\sin^2\theta_{23}$, $\sin^2\theta_W$) are partially derived with tree levels proven and corrections motivated. 7~additional quantities are partially derived with identified gaps, 2~are interpreted patterns with no derivation despite exhaustive testing, and 6~are pattern matches. 24~mechanisms were tested and disproven.
+
+\begin{acknowledgments}
+Computational work was performed using Claude (Anthropic) as an AI collaborator for numerical computation, code development, and critical review. The author (A.W.) is the sole intellectual author; Claude served as a computational tool. All source code and numerical results are publicly available at \url{https://github.com/andrew-wright-dev/equilateral-lattice-gauge-theory}.
+\end{acknowledgments}
+
+\begin{thebibliography}{18}
+
+\bibitem{Wright2026a} A.~Wright, ``Properties of compact U(1) gauge theory on the equilateral close-packed lattice,'' Zenodo (2026), DOI: 10.5281/zenodo.19441006.
+
+\bibitem{Wright2026b} A.~Wright, ``Properties of compact U(1) gauge theory on the FCC lattice: mass spectrum, uniqueness, and experimental bounds,'' Zenodo (2026), DOI: 10.5281/zenodo.19469280.
+
+\bibitem{Wright2026b_err} A.~Wright, ``Erratum to Paper~II: staggered fermion correction,'' Zenodo (2026).
+
+\bibitem{Wright2026c} A.~Wright, Paper~III of this series, in preparation.
+
+\bibitem{Polyakov1977} A.~M.~Polyakov, ``Quark confinement and topology of gauge theories,'' Nucl.\ Phys.\ B \textbf{120}, 429 (1977).
+
+\bibitem{Montvay1994} I.~Montvay and G.~M\"unster, \textit{Quantum Fields on a Lattice} (Cambridge University Press, 1994).
+
+\bibitem{Creutz1983} M.~Creutz, \textit{Quarks, Gluons and Lattices} (Cambridge University Press, 1983).
+
+\bibitem{Wilson1974} K.~G.~Wilson, ``Confinement of quarks,'' Phys.\ Rev.\ D \textbf{10}, 2445 (1974).
+
+\bibitem{NN1981a} H.~B.~Nielsen and M.~Ninomiya, ``Absence of neutrinos on a lattice. I,'' Nucl.\ Phys.\ B \textbf{185}, 20 (1981).
+
+\bibitem{NN1981b} H.~B.~Nielsen and M.~Ninomiya, ``Absence of neutrinos on a lattice. II,'' Nucl.\ Phys.\ B \textbf{193}, 173 (1981).
+
+\bibitem{Susskind1977} L.~Susskind, ``Lattice fermions,'' Phys.\ Rev.\ D \textbf{16}, 3031 (1977).
+
+\bibitem{AltarelliFeruglio2010} G.~Altarelli and F.~Feruglio, ``Discrete flavor symmetries and models of neutrino mixing,'' Rev.\ Mod.\ Phys.\ \textbf{82}, 2701 (2010).
+
+\bibitem{GST1968} R.~Gatto, G.~Sartori, and M.~Tonin, ``Weak self-masses, Cabibbo angle, and broken SU(2) $\times$ SU(2),'' Phys.\ Lett.\ B \textbf{28}, 128 (1968).
+
+\bibitem{ColemanWeinberg1973} S.~Coleman and E.~Weinberg, ``Radiative corrections as the origin of spontaneous symmetry breaking,'' Phys.\ Rev.\ D \textbf{7}, 1888 (1973).
+
+\bibitem{BMW2008} S.~D\"urr \textit{et al.} (BMW Collaboration), ``Ab initio determination of light hadron masses,'' Science \textbf{322}, 1224 (2008).
+
+\bibitem{PDG2022} M.~Tanabashi \textit{et al.} (Particle Data Group), Phys.\ Rev.\ D \textbf{98}, 030001 (2018).
+
+\bibitem{Kaplan1992} D.~B.~Kaplan, ``A method for simulating chiral fermions on the lattice,'' Phys.\ Lett.\ B \textbf{288}, 342 (1992).
+
+\bibitem{Eddington1929} A.~S.~Eddington, ``The charge of an electron,'' Proc.\ R.\ Soc.\ A \textbf{122}, 358 (1929).
+
+\end{thebibliography}
+
+\end{document}

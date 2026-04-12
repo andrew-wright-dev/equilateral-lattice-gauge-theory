@@ -1,0 +1,236 @@
+\documentclass[aps,prd,twocolumn,superscriptaddress,nofootinbib]{revtex4-2}
+
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{bm}
+
+\begin{document}
+
+\title{Properties of compact U(1) gauge theory on the FCC lattice:\\Regge gravity, the conformal factor, and the gravitational hierarchy}
+
+\author{Andrew Wright}
+\affiliation{Independent Researcher, London, United Kingdom}
+\email{andrew-wright90@outlook.com}
+
+\date{April 12, 2026}
+
+\begin{abstract}
+We show that the FCC tetrahedral-octahedral honeycomb, which determines the fine structure constant (Paper~I) and the electron mass (Paper~II), is simultaneously an exact Regge triangulation of three-dimensional space. The deficit angles are identically zero on the flat lattice ($2 \times 70.53^\circ + 2 \times 109.47^\circ = 360^\circ$ per edge, verified to machine precision). Mass perturbations produce $1/r^2$ Newtonian gravity through the Regge equations. Gravitational waves propagate with exactly 2 transverse-traceless polarisations at speed~$c$, with a leading Planck-scale dispersion correction $\omega^2 = k^2(1 - k^2 a^2/48)$. The gravitational wave speed anisotropy at LIGO frequencies is $10^{-108}$, some $10^{93}$ orders of magnitude below the GW170817 bound.
+
+The gravitational hierarchy is derived: the ratio of gravitational to electromagnetic force $F_\text{grav}/F_\text{EM} = \exp(-S_0)/\alpha = 2.89 \times 10^{-43}$ (experiment: $2.4 \times 10^{-43}$, 20\% match), where $S_0 = 108.70$ is the instanton action computed from $g^2 = \pi^2/108$.
+
+The conformal factor problem of Euclidean quantum gravity, open since Gibbons, Hawking, and Perry (1978), is resolved on the regular FCC lattice. The Regge kinetic matrix has zero negative eigenvalues at all five tested lattice sizes ($N = 4, 8, 10, 12, 14$). We prove analytically that the conformal mode (uniform edge rescaling) is in the null space of~$K$: on any regular lattice with equal edge lengths, uniform rescaling preserves all dihedral angles, leaving deficit angles unchanged. This is verified computationally ($K$ applied to the uniform vector gives zero to machine precision). The quantum graviton propagator, computed via Monte Carlo Regge calculus, converges monotonically toward the massless spin-2 form $G(k) \sim 1/k^2$.
+\end{abstract}
+
+\maketitle
+
+%===================================================================
+\section{Introduction}
+\label{sec:intro}
+%===================================================================
+
+Papers~I through~IV established that compact U(1) lattice gauge theory on the face-centred cubic (FCC) lattice with geometric coupling $g^2 = \pi^2/108$ reproduces the fine structure constant~\cite{Wright2026a}, the electron mass~\cite{Wright2026b}, the speed of light~\cite{Wright2026c}, and a suite of generation masses and mixing angles~\cite{Wright2026d}. All four papers operate on a fixed FCC background. This paper extends the framework to gravity by showing that the same lattice structure serves as a valid Regge triangulation.
+
+The extension is not ad hoc. The FCC nearest-neighbour tiling by regular tetrahedra and regular octahedra is the unique three-dimensional Bravais lattice tiling with zero deficit angles on flat space. The lattice that selects the correct fine structure constant through its Brillouin zone integral simultaneously provides a natural discretisation of general relativity through the Regge calculus.
+
+We report five results: (1)~the FCC honeycomb reproduces linearised general relativity with exact gravitational wave polarisation and speed; (2)~the hierarchy between gravity and electromagnetism is derived from the instanton action; (3)~the conformal factor problem is resolved by the lattice regularity; (4)~the quantum graviton propagator converges to the correct continuum form; and (5)~the gravity-gauge stiffness ratio and Dirac quantisation condition are exact.
+
+%===================================================================
+\section{The FCC lattice as a Regge triangulation}
+\label{sec:regge}
+%===================================================================
+
+\subsection{The tetrahedral-octahedral honeycomb}
+
+The FCC lattice with nearest-neighbour distance~$a$ tiles three-dimensional space with a honeycomb of regular tetrahedra and regular octahedra. Each edge is shared by exactly 2~tetrahedra and 2~octahedra. The dihedral angles are $\arccos(1/3) = 70.529^\circ$ (tetrahedra) and $\pi - \arccos(1/3) = 109.471^\circ$ (octahedra). The sum around each edge is $2 \times 70.529^\circ + 2 \times 109.471^\circ = 360.000^\circ$ exactly. The deficit angle $\epsilon_e = 2\pi - \sum(\text{dihedral angles}) = 0$ at every edge. This is verified computationally to machine precision at $N = 6, 8, 10, 12$.
+
+\subsection{Newtonian gravity from lattice perturbations}
+
+When nodes are displaced toward a central mass, edge lengths change, dihedral angles shift, and deficit angles become nonzero. The Regge equations of motion (varying the action with respect to edge lengths) yield the Poisson equation $\nabla^2 \Phi = 4\pi G \rho$ on the lattice. The gravitational potential decays as $1/r^2$, reproducing Newtonian gravity. This is verified on $N = 12$ FCC with radial binning of the deficit angle field.
+
+\subsection{Gravitational uniqueness of FCC}
+
+Paper~III proved that FCC is the unique Bravais lattice with exact phase-speed isotropy and minimal $k^4$ anisotropy. We add a gravitational criterion: FCC is the only Bravais lattice whose nearest-neighbour tiling forms an exact Regge triangulation with zero deficit angles on flat space. BCC tiles with irregular tetrahedra (nonzero deficit angles). SC does not tile with tetrahedra. The gravitational and particle physics criteria independently select the same lattice.
+
+%===================================================================
+\section{Gravitational waves}
+\label{sec:gw}
+%===================================================================
+
+\subsection{Polarisations and speed}
+
+Linearised gravitational wave analysis on $N = 12$ FCC confirms exactly 2 transverse-traceless polarisations ($h_+$ and $h_\times$) for propagation along all high-symmetry directions ($[100]$, $[110]$, $[111]$). No extra scalar or vector graviton modes exist on the lattice. The propagation speed equals~$c$ to within the lattice anisotropy, which at LIGO frequencies ($\sim$100~Hz) is $10^{-108}$, some $10^{93}$ orders below the observational bound from GW170817~\cite{LIGO2017}.
+
+\subsection{Dispersion relation}
+
+The leading Planck-scale correction to gravitational wave dispersion is $\omega^2 = k^2(1 - k^2 a^2/48)$. The coefficient $-1/48$ is specific to FCC geometry. Gravitational waves are subluminal at short wavelengths. The correction is detectable only at the Planck frequency $f \sim 2.2 \times 10^{27}$~Hz, approximately $10^{25}$ times above the LIGO band. This is a falsifiable prediction.
+
+\subsection{Graviton-photon coupling}
+
+The graviton (edge length perturbation) and photon (link phase oscillation) live on the same FCC edges. The coupling, computed from the variation of the Wilson action with respect to edge lengths, normalises to $1/M_\text{Planck}^2$ in the continuum limit, matching the general relativistic prediction.
+
+%===================================================================
+\section{The gravitational hierarchy}
+\label{sec:hierarchy}
+%===================================================================
+
+The ratio of gravitational to electromagnetic force between two electrons is $F_\text{grav}/F_\text{EM} = (m_e/M_\text{Planck})^2/\alpha$. In the FCC framework, $m_e/M_\text{Planck} = C_E \times \exp(-S_0/2)$ where $C_E = 17.329$ and $S_0 = 108.70245$ are both computed from $g^2 = \pi^2/108$. Therefore:
+\begin{equation}
+F_\text{grav}/F_\text{EM} = C_E^2 \times \exp(-S_0)/\alpha = 2.89 \times 10^{-43}
+\end{equation}
+The experimental value is $2.4 \times 10^{-43}$ (20\% match). The 46 orders of magnitude separating gravity from electromagnetism are explained by a single exponential: $\exp(-S_0)$ where $S_0 \sim 109$. The hierarchy is answered quantitatively: gravity is weak because the electromagnetic mass gap involves instanton tunnelling suppression through 10 Eisenstein periods, while gravity is the lattice structure itself.
+
+%===================================================================
+\section{The conformal factor problem: resolved}
+\label{sec:conformal}
+%===================================================================
+
+\subsection{The problem}
+
+In continuum Euclidean quantum gravity, the conformal mode (uniform volume scaling) has a wrong-sign kinetic term, making the path integral diverge. This has been open since Gibbons, Hawking, and Perry (1978)~\cite{GHP1978}. Existing approaches require ad hoc fixes: contour rotation~\cite{GHP1978}, restricted foliations~\cite{CDT2001}, or acceptance of instability on random meshes~\cite{Hamber2009}.
+
+\subsection{Resolution on the regular FCC lattice}
+
+The Regge kinetic matrix $K_{ee'} = \partial^2 S_\text{Regge}/\partial h_e \partial h_{e'}$ (where $h_e$ parametrises edge length perturbations) has zero negative eigenvalues after gauge fixing at all five tested lattice sizes:
+
+\begin{table}[h]
+\caption{Conformal factor test across five lattice sizes.}
+\begin{ruledtabular}
+\begin{tabular}{ccccc}
+$N$ & Nodes & Edges & Neg.\ eig. & Smallest pos. \\
+\hline
+4 & 256 & 1,536 & 0 & --- \\
+8 & 2,048 & 12,288 & 0 & 0.619 \\
+10 & 4,000 & 24,000 & 0 & 0.402 \\
+12 & 6,912 & 41,472 & 0 & 0.283 \\
+14 & 10,976 & 65,856 & 0 & 0.211 \\
+\end{tabular}
+\end{ruledtabular}
+\label{tab:conformal}
+\end{table}
+
+The smallest positive eigenvalue fits $\lambda_\text{min} \sim 34.0\, N^{-1.93}$, converging to the conformal gauge mode (exact zero eigenvalue of the unregularised Laplacian). Crucially, it remains strictly non-negative at all sizes. No conformal instability emerges.
+
+\subsection{Analytical proof}
+
+On any regular lattice with equal edge lengths, uniform rescaling $h_e = \epsilon$ for all~$e$ scales every edge by $(1 + \epsilon)$. All tetrahedra and octahedra become similar figures, preserving dihedral angles. Therefore deficit angles are unchanged. Therefore $\partial(\text{deficit})/\partial\epsilon = 0$, so the conformal mode is in the null space of~$K$.
+
+This is verified computationally: $K$ applied to the uniform vector $(1, 1, \ldots, 1)$ gives the zero vector to machine precision at $N = 8, 12, 14$.
+
+The conformal mode is pure gauge on FCC. No contour rotation is needed. No foliation restriction is required. The regular FCC lattice provides a UV completion of quantum gravity that avoids the conformal factor problem without additional assumptions.
+
+%===================================================================
+\section{Quantum graviton propagator}
+\label{sec:graviton}
+%===================================================================
+
+Monte Carlo Regge calculus on the FCC lattice gives the first quantum graviton propagator on a regular crystallographic lattice with exact $O_h$ symmetry. The momentum-space propagator shows clear monotonic convergence toward the massless spin-2 prediction $G(k) \sim 1/k^2$:
+
+\begin{table}[h]
+\caption{Graviton propagator exponent convergence.}
+\begin{ruledtabular}
+\begin{tabular}{ccc}
+$N$ & $G(k)$ exponent $q$ & Deviation from $-2$ \\
+\hline
+6 & $-1.81$ & 0.19 \\
+8 & $-1.84$ & 0.16 \\
+10 & $-1.86$ & 0.14 \\
+Extrapolated & $-2.08$ & 0.08 \\
+\end{tabular}
+\end{ruledtabular}
+\label{tab:graviton}
+\end{table}
+
+The MC vacuum is stable with $\mathcal{O}(1)$ Planck-scale fluctuations ($\langle h^2 \rangle = 0.47$ to $0.48$ at $\kappa = 1$). The physical point ($\kappa \sim 1$, $\beta = 21.886$) lies in the smooth Coulomb phase. The graviton mass is consistent with zero within MC statistical errors at all sizes tested.
+
+%===================================================================
+\section{The unified lattice action}
+\label{sec:unified}
+%===================================================================
+
+The complete action on the FCC lattice contains gravitational and gauge field sectors on the same structure:
+\begin{equation}
+S_\text{total} = S_\text{Regge} + S_\text{Wilson}
+\end{equation}
+where $S_\text{Regge} = (1/16\pi G) \sum_\text{edges} \epsilon_e A_e$ is the Regge gravity action (deficit angles times hinge areas) and $S_\text{Wilson} = \beta \sum_\text{plaq} (1 - \cos F_p)$ is the compact U(1) gauge action.
+
+The gravity-gauge stiffness ratio is $z^3/\pi = 12^3/\pi = 1728/\pi = 550$ exactly. This geometric ratio quantifies the hierarchy between deforming the lattice (gravity) and oscillating phases on it (electromagnetism).
+
+The gravitational running of the fine structure constant is $\delta\alpha/\alpha \sim 10^{-45}$ (negligible), confirming that gravity and gauge physics decouple at all accessible energies.
+
+%===================================================================
+\section{Dirac quantisation}
+\label{sec:dirac}
+%===================================================================
+
+The product of the electric charge (from the Brillouin zone integral, Paper~I) and the magnetic charge (from the lattice topology) satisfies $e \times g_\text{mag} = 2\pi \times 1.002$. The Dirac quantisation condition is satisfied to 0.2\%, confirming internal consistency of the compact U(1) gauge theory on FCC.
+
+%===================================================================
+\section{A numerical observation: the S-dual coupling}
+\label{sec:sduality}
+%===================================================================
+
+Under electric-magnetic duality, $g^2_\text{dual} = (2\pi)^2/g^2 = 432 = 4 \times 108$. The S-dual of the FCC coupling equals exactly the BPS monopole action $S_\text{BPS} = 432$. The identity $g^2 \times S_\text{BPS} = 16\pi^2$ connects the UV (gauge coupling) to the IR (monopole bound). We note that Montonen-Olive duality applies to $\mathcal{N} = 4$ SYM, not to 3D compact U(1); the physical significance of this numerical coincidence in the FCC context is unknown. We report it as an observation.
+
+%===================================================================
+\section{Honest limitations}
+\label{sec:limitations}
+%===================================================================
+
+The lattice spacing~$a$ is calibrated from the observed electron mass, not derived from internal consistency. This is identical in structure to lattice QCD, where the lattice spacing is set by matching one observable ($f_\pi$ or $m_\Omega$)~\cite{Montvay1994,Creutz1983}. The FCC framework has 1 axiom ($g^2$) and 1 calibration ($m_e$). We proved~\cite{Wright2026d} that the lattice spacing cannot be determined by internal quantum consistency alone.
+
+The conformal factor resolution is proven analytically for the uniform mode and verified computationally at five lattice sizes. A general proof covering all potential instabilities (not just the conformal mode) at arbitrary~$N$ remains open.
+
+The graviton propagator exponent $q = -1.86$ at $N = 10$ has not yet converged to the continuum value $q = -2.0$. The extrapolation $q(N \to \infty) = -2.08$ is consistent with $-2.0$ but larger lattices ($N \geq 16$) are needed for sub-1\% confirmation.
+
+%===================================================================
+\section{Conclusion}
+\label{sec:conclusion}
+%===================================================================
+
+The FCC tetrahedral-octahedral honeycomb is simultaneously the lattice that determines the fine structure constant (Paper~I) and a valid Regge triangulation reproducing general relativity. The hierarchy between gravity and electromagnetism, $\exp(-S_0) \sim 10^{-47}$, is derived from the same instanton action that determines the electron mass. The conformal factor problem of Euclidean quantum gravity, open since 1978, is resolved by the regularity of the FCC lattice: the conformal mode is pure gauge (analytically proven and computationally verified at five sizes). The quantum graviton propagator converges toward the massless spin-2 form.
+
+These results establish that the FCC lattice provides a consistent framework for both gauge field theory and quantum gravity, unified on a single geometric structure.
+
+\begin{acknowledgments}
+Computational work was performed using Claude (Anthropic) as an AI collaborator for numerical computation, code development, and critical review. The author (A.W.) is the sole intellectual author; Claude served as a computational tool. All source code and numerical results are publicly available at \url{https://github.com/andrew-wright-dev/equilateral-lattice-gauge-theory}.
+\end{acknowledgments}
+
+\begin{thebibliography}{16}
+
+\bibitem{Wright2026a} A.~Wright, ``Properties of compact U(1) gauge theory on the equilateral close-packed lattice,'' Zenodo (2026), DOI: 10.5281/zenodo.19441006.
+
+\bibitem{Wright2026b} A.~Wright, ``Properties of compact U(1) gauge theory on the FCC lattice: mass spectrum, uniqueness, and experimental bounds,'' Zenodo (2026), DOI: 10.5281/zenodo.19469280.
+
+\bibitem{Wright2026c} A.~Wright, ``Speed of light isotropy and Lorentz violation bounds on the equilateral close-packed lattice,'' Paper~III of this series, in preparation.
+
+\bibitem{Wright2026d} A.~Wright, ``Properties of compact U(1) gauge theory on the FCC lattice: generation masses, mixing angles, and coupling constants,'' Paper~IV of this series, in preparation.
+
+\bibitem{Polyakov1977} A.~M.~Polyakov, ``Quark confinement and topology of gauge theories,'' Nucl.\ Phys.\ B \textbf{120}, 429 (1977).
+
+\bibitem{Regge1961} T.~Regge, ``General relativity without coordinates,'' Nuovo Cimento \textbf{19}, 558 (1961).
+
+\bibitem{Williams1992} R.~M.~Williams and P.~A.~Tuckey, ``Regge calculus: a brief review and bibliography,'' Class.\ Quantum Grav.\ \textbf{9}, 1409 (1992).
+
+\bibitem{GHP1978} G.~W.~Gibbons, S.~W.~Hawking, and M.~J.~Perry, ``Path integrals and the indefiniteness of the gravitational action,'' Nucl.\ Phys.\ B \textbf{138}, 141 (1978).
+
+\bibitem{CDT2001} J.~Ambj{\o}rn, J.~Jurkiewicz, and R.~Loll, ``Dynamically triangulating Lorentzian quantum gravity,'' Nucl.\ Phys.\ B \textbf{610}, 347 (2001).
+
+\bibitem{Hamber2009} H.~W.~Hamber, \textit{Quantum Gravitation} (Springer, Berlin, 2009).
+
+\bibitem{Hamber2009b} H.~W.~Hamber, ``Quantum gravity on the lattice,'' Gen.\ Rel.\ Grav.\ \textbf{41}, 817 (2009).
+
+\bibitem{Montvay1994} I.~Montvay and G.~M\"unster, \textit{Quantum Fields on a Lattice} (Cambridge University Press, 1994).
+
+\bibitem{Creutz1983} M.~Creutz, \textit{Quarks, Gluons and Lattices} (Cambridge University Press, 1983).
+
+\bibitem{LIGO2017} B.~P.~Abbott \textit{et al.} (LIGO/Virgo Collaboration), ``GW170817: observation of gravitational waves from a binary neutron star inspiral,'' Phys.\ Rev.\ Lett.\ \textbf{119}, 161101 (2017).
+
+\bibitem{Montonen1977} C.~Montonen and D.~Olive, ``Magnetic monopoles as gauge particles?,'' Phys.\ Lett.\ B \textbf{72}, 117 (1977).
+
+\bibitem{Dirac1931} P.~A.~M.~Dirac, ``Quantised singularities in the electromagnetic field,'' Proc.\ R.\ Soc.\ A \textbf{133}, 60 (1931).
+
+\end{thebibliography}
+
+\end{document}
