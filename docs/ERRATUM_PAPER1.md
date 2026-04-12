@@ -1,4 +1,4 @@
-# Erratum to Paper I: Dark Energy Formula
+# Erratum to Paper I: Dark Energy Formula (12 April 2026)
 
 ## Reference
 A. Wright, "Properties of compact U(1) gauge theory on the FCC lattice: the fine structure constant," Zenodo (2026), DOI: 10.5281/zenodo.19441006.
